@@ -1,0 +1,2550 @@
+Mods: {
+	MythicRelicsTerraria: {
+		Items: {
+			GiantHeart: {
+				DisplayName: Coração de Gigante
+				Tooltip:
+					'''
+					+40 de vida máxima e +6 de defesa
+					Imunidade a repulsão
+					Barreira emergencial de 20% da vida máxima; recarga de 90 s
+					'''
+			}
+
+			HermesBoots: {
+				DisplayName: Botas de Hermes
+				Tooltip:
+					'''
+					+10% de movimento e +20% de aceleração
+					Corrida aprimorada e saltos contínuos
+					Correio dos Deuses ainda em desenvolvimento
+					Baú compartilhado de 20 espaços por mundo; botão direito para abrir.
+					'''
+			}
+
+			NjordRing: {
+				DisplayName: Anel de Njord
+				Tooltip:
+					'''
+					Respiração aquática e natação
+					Movimento aprimorado e regeneração na água
+					Acelera a mineração debaixo d'água.
+					'''
+			}
+
+			MerlinRobe: {
+				DisplayName: Túnica de Merlin
+				Tooltip:
+					'''
+					+60 de mana máxima e +12% de dano mágico
+					Reduz o custo de mana em 15%
+					Ataca inimigos próximos automaticamente com 32 de dano base a cada 1.5 s.
+					'''
+			}
+
+			HerculesCuirass: {
+				DisplayName: Couraça de Hércules
+				Tooltip:
+					'''
+					+15 de defesa e imunidade a repulsão
+					Reduz o dano de contato de NPCs em 10%
+					Acertar gera projétil automático de 45 de dano base; recarga de 1.5 s.
+					'''
+			}
+
+			PhoenixFeather: {
+				DisplayName: Pena da Fênix
+				Tooltip:
+					'''
+					Evita dano fatal e restaura 30% da vida máxima fora do PvP
+					3 s de imunidade; recarga de 180 s
+					A recarga continua após desequipar, morrer ou sair
+					O renascimento dispara fogo contra inimigos a até 28 blocos.
+					'''
+			}
+
+			BaldurShield: {
+				DisplayName: Escudo do Imortal Baldur
+				Tooltip:
+					'''
+					+12 de defesa
+					Reduz o dano final recebido em 15%
+					Reduz golpes que causariam ao menos 25% da vida máxima em 25%.
+					Reduz a duração inicial de debuffs comuns elegíveis em 30%.
+					'''
+			}
+
+			SleipnirFootsteps: {
+				DisplayName: Pegadas de Sleipnir
+				Tooltip:
+					'''
+					Concede 2 saltos adicionais nativos.
+					+30% de velocidade horizontal no ar.
+					Aumenta a velocidade inicial do salto em 1 unidades.
+					Permite aderir e deslizar pelas paredes.
+					Imunidade a dano de queda.
+					Aterrissar após queda rápida gera projétil automático de 28 de dano base; recarga de 1.5 s.
+					'''
+			}
+
+			SusanooSandals: {
+				DisplayName: Sandálias de Susanoo
+				Tooltip:
+					'''
+					+15% de velocidade de movimento.
+					Correr gera projétil automático de 24 de dano base; recarga de 1 s.
+					Reflete flechas hostis vanilla comuns próximas; recarga de 2 s. Não reescreve ataques especiais de chefes.
+					Cinco acertos no mesmo alvo provocam uma descarga.
+					'''
+			}
+
+			NezhaWheels: {
+				DisplayName: Rodas de Vento e Fogo de Nezha
+				Tooltip:
+					'''
+					+25% de velocidade de movimento.
+					Correr gera projétil automático de 32 de dano base; recarga de 0.75 s.
+					Voar gera projétil automático de 30 de dano base; recarga de 1 s.
+					Aterrissar após queda rápida gera projétil automático de 42 de dano base; recarga de 2 s.
+					Imunidade a Em Chamas e Queimadura.
+					Correr dispara chamas da posição dos pés a cada 0.5 s.
+					'''
+			}
+
+			IcarusWings: {
+				DisplayName: Asas de Ícaro
+				Tooltip:
+					'''
+					Concede voo nativo por até 2.5 s; preserva asas mais duradouras.
+					+15% de velocidade horizontal no ar.
+					Imunidade a dano de queda.
+					Voar gera projétil automático de 22 de dano base; recarga de 1 s.
+					Segure salto para planar enquanto cai.
+					'''
+			}
+
+			ReinforcedIcarusWings: {
+				DisplayName: Asas Reforçadas de Ícaro
+				Tooltip:
+					'''
+					Reabastece automaticamente o tempo de voo enquanto equipado.
+					+40% de velocidade horizontal no ar.
+					Aumenta a velocidade inicial do salto em 2.5 unidades.
+					Imunidade a dano de queda.
+					Voar gera projétil automático de 60 de dano base; recarga de 0.583333 s.
+					Reflete flechas hostis vanilla comuns próximas; recarga de 2 s. Não reescreve ataques especiais de chefes.
+					Acelera a subida durante voo ativo.
+					'''
+			}
+
+			AriadneThread: {
+				DisplayName: Fio de Ariadne
+				Tooltip: Registra chão seguro e retorna em dano fatal, com 20% da vida; recarga de 180 s. Desativado durante chefes e PvP.
+			}
+
+			WukongSash: {
+				DisplayName: Faixa de Sun Wukong
+				Tooltip:
+					'''
+					+25% de tamanho para armas corpo a corpo compatíveis.
+					+10% de velocidade de ataque corpo a corpo.
+					+10% de velocidade de movimento.
+					Acertar gera projétil automático de 18 de dano base; recarga de 1.5 s.
+					'''
+			}
+
+			GaneshaBelt: {
+				DisplayName: Cinturão de Ganesha
+				Tooltip:
+					'''
+					Imunidade a repulsão.
+					Remove periodicamente debuffs comuns elegíveis; intervalo de 5 s. Não remove doenças de poções.
+					Imunidade a veneno, escuridão, confusão, silêncio, lentidão, fraqueza e sangramento.
+					Após purificar, protege contra os efeitos removidos por 2 s.
+					'''
+			}
+
+			BrokkBracelet: {
+				DisplayName: Bracelete de Brokk
+				Tooltip:
+					'''
+					Reduz o intervalo de mineração em 25%.
+					+3 blocos de alcance.
+					Botão direito configura área até 9×9 ou veios de até 160 blocos; respeita a picareta e blocos protegidos.
+					'''
+			}
+
+			SindriBracelet: {
+				DisplayName: Bracelete de Sindri
+				Tooltip:
+					'''
+					Destaca tesouros e habilita informações de minérios.
+					15% de chance de um minério ou gema adicional em blocos vanilla elegíveis.
+					'''
+			}
+
+			HephaestusGloves: {
+				DisplayName: Luvas de Hefesto
+				Tooltip:
+					'''
+					Reduz custos de reforja em 20%; descontos combinados têm teto de 50%.
+					15% de chance de economizar munição; Ártemis afeta somente flechas.
+					15% de chance de preservar poções e alimentos elegíveis; não preserva colocáveis ou invocadores.
+					Chance de preservar ingredientes de poções e munições, mantendo ao menos um; essas receitas não podem ser desfeitas no Shimmer.
+					'''
+			}
+
+			MagnesHeart: {
+				DisplayName: Coração de Magnes
+				Tooltip: Atrai itens, moedas, corações e mana em até 30 blocos.
+			}
+
+			MidasCrown: {
+				DisplayName: Coroa de Midas
+				Tooltip:
+					'''
+					+30% de valor monetário para inimigos abatidos pelo portador; exclui estátuas.
+					Acertos normais aplicam a marca elemental desta relíquia por 3 s.
+					'''
+			}
+
+			DemeterRing: {
+				DisplayName: Anel de Deméter
+				Tooltip:
+					'''
+					Colhe uma erva madura próxima a cada 2 s; replanta se houver semente no inventário.
+					Colher ervas florescentes concede uma erva adicional.
+					Uma erva imatura próxima amadurece a cada 5 s.
+					'''
+			}
+
+			FreyaNecklace: {
+				DisplayName: Colar de Freya
+				Tooltip:
+					'''
+					Habilita o desconto nativo nas lojas.
+					+15 de poder de pesca.
+					20% de chance de um exemplar extra da captura; exclui missões e criaturas.
+					'''
+			}
+
+			LakshmiLotus: {
+				DisplayName: Lótus de Lakshmi
+				Tooltip:
+					'''
+					+0.2 de sorte.
+					10% de chance de um minério ou gema adicional em blocos vanilla elegíveis.
+					Adiciona 10% à chance de minérios e gemas extras.
+					'''
+			}
+
+			LonoSeed: {
+				DisplayName: Semente de Lono
+				Tooltip:
+					'''
+					Colher uma erva madura recupera 5 de vida.
+					Cura 2 de vida do portador e aliados da mesma equipe próximos a cada 3 s.
+					Colheitas fornecem alimento e cura; recarga de 3 s.
+					'''
+			}
+
+			InariMantle: {
+				DisplayName: Manto de Inari
+				Tooltip:
+					'''
+					Raposa espiritual permanente e atração de recursos em 30 blocos.
+					Colhe uma erva madura próxima a cada 3 s; replanta se houver semente no inventário.
+					'''
+			}
+
+			FlamingGoldenEyes: {
+				DisplayName: Olhos Dourados Flamejantes
+				Tooltip:
+					'''
+					Reduz custos de reforja em 30%; descontos combinados têm teto de 50%.
+					Botão direito abre seleção de prefixos compatíveis, com cobrança em moedas do inventário.
+					'''
+			}
+
+			SeshatSeal: {
+				DisplayName: Selo de Seshat
+				Tooltip:
+					'''
+					+8% de dano da classe da arma empunhada quando ela tem um modificador.
+					Reduz custos de reforja em 10%; descontos combinados têm teto de 50%.
+					Botão direito aprimora um equipamento até +10, com custos crescentes. Armas: +2% de dano por nível; armaduras: +1 defesa; acessórios: defesa a cada dois níveis.
+					'''
+			}
+
+			HeimdallEye: {
+				DisplayName: Olho de Heimdall
+				Tooltip:
+					'''
+					Destaca criaturas e habilita o analisador de formas de vida.
+					Exibe vida, defesa e distância do inimigo próximo.
+					'''
+			}
+
+			ApolloEye: {
+				DisplayName: Olho de Apolo
+				Tooltip:
+					'''
+					Ilumina a área ao redor do portador.
+					Melhora a visão em ambientes escuros.
+					Ataca inimigos próximos automaticamente com 25 de dano base a cada 1.5 s.
+					'''
+			}
+
+			HorusEye: {
+				DisplayName: Olho de Hórus
+				Tooltip:
+					'''
+					Destaca tesouros e habilita informações de minérios.
+					Destaca armadilhas com o sistema nativo.
+					'''
+			}
+
+			ThothMonocle: {
+				DisplayName: Monóculo de Thoth
+				Tooltip:
+					'''
+					Habilita as informações dos acessórios informativos nativos.
+					Prolonga novos buffs positivos elegíveis em 25%, até 10 minutos.
+					Exibe vida, defesa e distância do inimigo próximo.
+					'''
+			}
+
+			OdinVision: {
+				DisplayName: Visão de Odin
+				Tooltip:
+					'''
+					Acertos marcam inimigos para receber 10% mais dano durante 4 s.
+					Exibe vida, defesa e distância do inimigo próximo.
+					'''
+			}
+
+			AthenaAegis: {
+				DisplayName: Égide de Atena
+				Tooltip:
+					'''
+					15% de chance de bloquear um golpe esquivável; recarga de 1.5 s.
+					Reflete flechas hostis vanilla comuns próximas; recarga de 2 s. Não reescreve ataques especiais de chefes.
+					Bloquear fortalece o próximo ataque em 20% por até 3 s.
+					'''
+			}
+
+			SphinxNemesis: {
+				DisplayName: Nêmesis da Esfinge
+				Tooltip:
+					'''
+					Acertar com 3 classes diferentes concede 15% de redução de dano até morrer.
+					Receber dano gera projétil automático de 28 de dano base; recarga de 2 s.
+					Três classes de dano distintas criam uma reserva de 15% da vida máxima; consome as runas e tem recarga.
+					'''
+			}
+
+			NuwaStone: {
+				DisplayName: Pedra de Nuwa
+				Tooltip:
+					'''
+					Reduz o dano em 15% após 5 s fora de combate.
+					+3 de vida por segundo após 5 s fora de combate.
+					Imunidade a Em Chamas e Queimadura.
+					Fora de combate, cria reserva de 15% da vida máxima por até 10 s; recarga de 10 s.
+					Reduz dano recebido enquanto afetado por queimadura, gelo, veneno ou eletricidade.
+					'''
+			}
+
+			IsisTear: {
+				DisplayName: Lágrima de Ísis
+				Tooltip:
+					'''
+					+20% de cura de itens de recuperação de vida.
+					+1 de vida por segundo, sujeito às regras de regeneração do Terraria.
+					Remove periodicamente debuffs comuns elegíveis; intervalo de 8 s. Não remove doenças de poções.
+					'''
+			}
+
+			GuanYuBreastplate: {
+				DisplayName: Peitoral de Guan Yu
+				Tooltip:
+					'''
+					12% de chance de bloquear um golpe esquivável; recarga de 1.5 s.
+					Bloquear fortalece o próximo ataque em 25% por até 3 s.
+					Receber dano gera projétil automático de 38 de dano base; recarga de 1.5 s.
+					'''
+			}
+
+			VishnuConch: {
+				DisplayName: Concha de Vishnu
+				Tooltip:
+					'''
+					Reduz o dano final recebido em 8%.
+					Cura 4 de vida do portador e aliados da mesma equipe próximos a cada 2 s.
+					Aliados da equipe próximos recebem 8% de resistência a dano.
+					'''
+			}
+
+			IshtarAmulet: {
+				DisplayName: Amuleto de Ishtar
+				Tooltip:
+					'''
+					Receber dano gera projétil automático de 35 de dano base; recarga de 1.5 s.
+					Reduz o dano em 10% após 5 s fora de combate.
+					Fora de combate, cria reserva de 12% da vida máxima por até 10 s; recarga de 8 s.
+					'''
+			}
+
+			EreshkigalMantle: {
+				DisplayName: Manto de Ereshkigal
+				Tooltip:
+					'''
+					Guarda até 20 almas de abates; consome uma para reduzir um golpe em 20% e recuperar vida.
+					Abates elegíveis recuperam 3 de vida; recarga de 2 s.
+					'''
+			}
+
+			KhepriScarab: {
+				DisplayName: Escaravelho de Khepri
+				Tooltip:
+					'''
+					Mantém 1 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+					10% de chance de esquivar de um golpe elegível; recarga de 4 s.
+					Evita um golpe que deixaria a vida abaixo de 15%; recarga de 30 s; exclui PvP e golpes inevitáveis.
+					'''
+			}
+
+			AmaterasuMirror: {
+				DisplayName: Espelho de Amaterasu
+				Tooltip:
+					'''
+					Reflete flechas hostis vanilla comuns próximas; recarga de 1.5 s. Não reescreve ataques especiais de chefes.
+					Receber dano gera projétil automático de 40 de dano base; recarga de 2 s.
+					'''
+			}
+
+			TezcatlipocaMirror: {
+				DisplayName: Espelho Fumegante de Tezcatlipoca
+				Tooltip:
+					'''
+					10% de chance de esquivar de um golpe elegível; recarga de 3 s.
+					Acertar gera projétil automático de 24 de dano base; recarga de 2 s.
+					'''
+			}
+
+			SekhmetJewel: {
+				DisplayName: Joia de Sekhmet
+				Tooltip:
+					'''
+					Acertos normais recuperam até 2 de vida a cada 2 s, respeitando a reserva de roubo de vida nativa.
+					Acertar gera projétil automático de 25 de dano base; recarga de 1.5 s.
+					Abates elegíveis recuperam 3 de vida; recarga de 2 s.
+					'''
+			}
+
+			FenrirFang: {
+				DisplayName: Presa de Fenrir
+				Tooltip:
+					'''
+					+12% de dano corpo a corpo.
+					Acertos normais aplicam a marca elemental desta relíquia por 3 s.
+					Acertar gera projétil automático de 25 de dano base; recarga de 1.33333 s.
+					'''
+			}
+
+			CerberusWrath: {
+				DisplayName: Cólera de Cérbero
+				Tooltip: Mantém 3 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+			}
+
+			KaliHands: {
+				DisplayName: Mãos de Kali
+				Tooltip:
+					'''
+					+15% de velocidade de ataque corpo a corpo.
+					Até 10 acertos acumulam +12% de dano corpo a corpo; receber dano quebra o combo.
+					Acertar gera projétil automático de 28 de dano base; recarga de 1 s.
+					'''
+			}
+
+			MauiBracelet: {
+				DisplayName: Bracelete de Maui
+				Tooltip:
+					'''
+					Acertos puxam inimigos comuns elegíveis em direção ao portador.
+					+6 de penetração de armadura.
+					Acertar gera projétil automático de 22 de dano base; recarga de 1.5 s.
+					+15% de dano contra alvos imunes a empurrões.
+					'''
+			}
+
+			CuchulainnHelm: {
+				DisplayName: Elmo de Cuchulainn
+				Tooltip: Vida perdida concede até +30% de dano corpo a corpo e metade desse bônus em velocidade de ataque.
+			}
+
+			AresBanner: {
+				DisplayName: Estandarte de Ares
+				Tooltip:
+					'''
+					+4% de dano corpo a corpo por inimigo próximo, até 8 inimigos.
+					Abates concedem +15% de dano por 5 s.
+					'''
+			}
+
+			ThorBelt: {
+				DisplayName: Cinturão de Thor
+				Tooltip: Um crítico gera projétil automático de 40 de dano base; recarga de 1 s.
+			}
+
+			SobekBelt: {
+				DisplayName: Cinto de Sobek
+				Tooltip:
+					'''
+					Ataca inimigos próximos automaticamente com 35 de dano base a cada 1.33333 s.
+					Remove a lentidão e concede +20% de velocidade horizontal na água.
+					'''
+			}
+
+			LughInsignia: {
+				DisplayName: Insígnia de Lugh
+				Tooltip:
+					'''
+					Até 10 acertos acumulam +12% de dano corpo a corpo; receber dano quebra o combo.
+					+6 pontos percentuais de chance crítica.
+					+8 de penetração de armadura.
+					Acertar gera projétil automático de 30 de dano base; recarga de 2 s.
+					'''
+			}
+
+			TlaltecuhtliHeart: {
+				DisplayName: Coração de Tlaltecuhtli
+				Tooltip:
+					'''
+					Aterrissar após queda rápida gera projétil automático de 60 de dano base; recarga de 2 s.
+					Acertar gera projétil automático de 38 de dano base; recarga de 2 s.
+					'''
+			}
+
+			EnkiSeal: {
+				DisplayName: Selo de Enki
+				Tooltip:
+					'''
+					+6 de bônus de regeneração de mana.
+					+15% de ritmo para recargas ofensivas elegíveis; teto combinado de 60%. Não acelera ressurreições.
+					Recuperar mana gera projétil automático de 30 de dano base; recarga de 1.5 s.
+					'''
+			}
+
+			ZeusNecklace: {
+				DisplayName: Colar de Zeus
+				Tooltip:
+					'''
+					Acertar gera projétil automático de 35 de dano base; recarga de 1.25 s.
+					Ataca inimigos próximos automaticamente com 30 de dano base a cada 2 s.
+					Acertos disparam eletricidade contra até três inimigos próximos do alvo.
+					'''
+			}
+
+			PoseidonFragment: {
+				DisplayName: Fragmento do Tridente de Poseidon
+				Tooltip:
+					'''
+					Acertar gera projétil automático de 35 de dano base; recarga de 1.5 s.
+					Ataca inimigos próximos automaticamente com 30 de dano base a cada 2.5 s.
+					'''
+			}
+
+			RaEye: {
+				DisplayName: Olho de Rá
+				Tooltip:
+					'''
+					Mantém 1 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+					Acertos normais aplicam a marca elemental desta relíquia por 3 s.
+					'''
+			}
+
+			DiachronicBracelet: {
+				DisplayName: Bracelete Diacrônico
+				Tooltip: Acertos criam explosão de 45 de dano base após 0,5 s; recarga de 1.5 s.
+			}
+
+			ChangeRing: {
+				DisplayName: Anel de Chang'e
+				Tooltip:
+					'''
+					+15% de dano durante a noite.
+					Ataca inimigos próximos automaticamente com 32 de dano base a cada 1.5 s.
+					'''
+			}
+
+			BrigidRing: {
+				DisplayName: Anel de Brigid
+				Tooltip:
+					'''
+					+15% de cura de itens de recuperação de vida.
+					Receber cura concede +12% de dano mágico por 3 s.
+					Ataca inimigos próximos automaticamente com 25 de dano base a cada 2.5 s.
+					'''
+			}
+
+			TlalocBracelet: {
+				DisplayName: Bracelete de Tlaloc
+				Tooltip:
+					'''
+					Ataca inimigos próximos automaticamente com 35 de dano base a cada 1.25 s.
+					+15% de dano mágico durante a chuva.
+					'''
+			}
+
+			QuetzalcoatlNecklace: {
+				DisplayName: Colar de Quetzalcóatl
+				Tooltip:
+					'''
+					Acertar gera projétil automático de 35 de dano base; recarga de 1.5 s.
+					Ataca inimigos próximos automaticamente com 25 de dano base a cada 2 s.
+					'''
+			}
+
+			RaijinCrown: {
+				DisplayName: Coroa de Raijin
+				Tooltip:
+					'''
+					A cada 10 acertos normais, libera uma descarga de 65 de dano base; recarga mínima de 2 s.
+					Acertos disparam eletricidade contra até três inimigos próximos do alvo.
+					'''
+			}
+
+			HuitzilopochtliTotem: {
+				DisplayName: Totem de Huitzilopochtli
+				Tooltip:
+					'''
+					Mantém 2 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+					Ilumina a área ao redor do portador.
+					'''
+			}
+
+			DagdaHarp: {
+				DisplayName: Harpa do Dagda
+				Tooltip:
+					'''
+					Alterna a cada 15 s: regeneração, dano, penetração e defesa.
+					Ataca inimigos próximos automaticamente com 28 de dano base a cada 2 s.
+					A estação ativa alterna cura, fogo, enfraquecimento e gelo.
+					'''
+			}
+
+			ShivaAshes: {
+				DisplayName: Cinzas de Shiva
+				Tooltip:
+					'''
+					Acertos criam explosão de 60 de dano base após 0,5 s; recarga de 1.5 s.
+					Um abate elegível gera projétil automático de 45 de dano base; recarga de 1.5 s.
+					Acertos disparam energia contra até três inimigos próximos.
+					'''
+			}
+
+			PeleHeart: {
+				DisplayName: Coração de Pele
+				Tooltip:
+					'''
+					Imunidade à lava e proteção de blocos quentes.
+					Imunidade a Em Chamas e Queimadura.
+					Aterrissar após queda rápida gera projétil automático de 45 de dano base; recarga de 1.5 s.
+					Ataca inimigos próximos automaticamente com 30 de dano base a cada 2 s.
+					'''
+			}
+
+			KanaloaConch: {
+				DisplayName: Concha de Kanaloa
+				Tooltip:
+					'''
+					Mantém 2 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+					Reflete flechas hostis vanilla comuns próximas; recarga de 3 s. Não reescreve ataques especiais de chefes.
+					'''
+			}
+
+			KaneSpring: {
+				DisplayName: Fonte de Kāne
+				Tooltip:
+					'''
+					Cura 6 de vida do portador e aliados da mesma equipe próximos a cada 3 s.
+					Recupera 8 de mana do portador e aliados da mesma equipe a cada 3 s.
+					'''
+			}
+
+			ShamashCrown: {
+				DisplayName: Coroa de Shamash
+				Tooltip:
+					'''
+					Acertos marcam inimigos para receber 10% mais dano durante 4 s.
+					Acertar gera projétil automático de 45 de dano base; recarga de 1.5 s.
+					'''
+			}
+
+			HadesRing: {
+				DisplayName: Anel de Hades
+				Tooltip:
+					'''
+					+1 slot de lacaio nativo.
+					+10% de dano de invocação.
+					Um abate elegível gera projétil automático de 25 de dano base; recarga de 1.5 s.
+					'''
+			}
+
+			AnubisMask: {
+				DisplayName: Máscara de Anúbis
+				Tooltip:
+					'''
+					Mantém 1 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+					Guarda até 20 almas de abates; consome uma para reduzir um golpe em 20% e recuperar vida.
+					'''
+			}
+
+			SolomonSeal: {
+				DisplayName: Selo de Salomão
+				Tooltip:
+					'''
+					+1 slot de sentinela nativa.
+					+10% de dano de invocação.
+					Mantém 1 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+					'''
+			}
+
+			MorriganCloak: {
+				DisplayName: Capa de Morrigan
+				Tooltip:
+					'''
+					Um abate elegível gera projétil automático de 35 de dano base; recarga de 1 s.
+					Abates concedem +12% de dano por 5 s.
+					'''
+			}
+
+			Gjallarhorn: {
+				DisplayName: Chifre de Gjallarhorn
+				Tooltip: Mantém 3 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+			}
+
+			HecateLantern: {
+				DisplayName: Lanterna de Hécate
+				Tooltip:
+					'''
+					Mantém 3 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+					Reduz o dano final recebido em 5%.
+					Cura 2 de vida do portador e aliados da mesma equipe próximos a cada 3 s.
+					Espíritos curam 3 de vida a cada 3 s.
+					'''
+			}
+
+			OsirisAnkh: {
+				DisplayName: Ankh de Osíris
+				Tooltip:
+					'''
+					Mantém 1 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+					Reduz o dano final recebido em 10%.
+					Fora de combate, cria reserva de 15% da vida máxima por até 10 s; recarga de 15 s.
+					'''
+			}
+
+			KitsuneScroll: {
+				DisplayName: Pergaminho dos Kitsune
+				Tooltip:
+					'''
+					Mantém 2 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+					Acertos normais aplicam a marca elemental desta relíquia por 3 s.
+					A raposa cresce com a variedade de criaturas derrotadas.
+					'''
+			}
+
+			MonkeyKingGourd: {
+				DisplayName: Cabaça do Rei Macaco
+				Tooltip: Mantém 3 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+			}
+
+			TartarusSeed: {
+				DisplayName: Semente do Tártaro
+				Tooltip: Reanima até cinco criaturas derrotadas e selecionadas pela interface. Aliados usam combate espectral limitado, sem copiar IA arbitrária.
+			}
+
+			GilgameshBelt: {
+				DisplayName: Cinto de Gilgamesh
+				Tooltip: Armas armazenadas atacam por portais. Ecos compatíveis usam seus projéteis; outros usam um adaptador. Mana e munição são consumidas. Botão direito configura até 20 armas.
+			}
+
+			OuroborosRing: {
+				DisplayName: Anel de Ouroboros
+				Tooltip:
+					'''
+					+20% de ritmo para recargas ofensivas elegíveis; teto combinado de 60%. Não acelera ressurreições.
+					Pode reduzir pela metade uma recarga ofensiva ativa; nunca reinicia ressurreições ou a si próprio.
+					'''
+			}
+
+			NyxCloak: {
+				DisplayName: Capa de Nyx
+				Tooltip: Invisibilidade após 5 s fora de combate, menos aggro e primeiro ataque 20% mais forte.
+			}
+
+			UzumeBell: {
+				DisplayName: Sino de Ame-no-Uzume
+				Tooltip:
+					'''
+					Remove periodicamente debuffs comuns elegíveis; intervalo de 5 s. Não remove doenças de poções.
+					Ataca inimigos próximos automaticamente com 28 de dano base a cada 2.5 s.
+					'''
+			}
+
+			AmaltheiaCornucopia: {
+				DisplayName: Cornucópia de Amalteia
+				Tooltip: Gera alimento e, quando necessário, coração/mana a cada 30 s; limita acúmulo no chão.
+			}
+
+			LokiCrown: {
+				DisplayName: Coroa de Loki
+				Tooltip: Botão direito seleciona uma criatura derrotada. Adapta aparência, salto, voo, defesa e imunidade à lava; mantém controles e colisão do jogador.
+			}
+
+			CronosRing: {
+				DisplayName: Anel de Cronos
+				Tooltip:
+					'''
+					Desacelera flechas hostis vanilla comuns próximas; preserva ataques especiais de chefes.
+					Acertar gera projétil automático de 30 de dano base; recarga de 2 s.
+					'''
+			}
+
+			AtumEssence: {
+				DisplayName: Essência de Atum
+				Tooltip: +10% de dano, velocidade de ataque, movimento e vida/mana básicas; sem retroalimentação recursiva.
+			}
+
+			DioscuriBond: {
+				DisplayName: Laço dos Dióscuros
+				Tooltip:
+					'''
+					Botão direito permite oferecer, aceitar ou cancelar vínculo. Portadores vinculados próximos recuperam 3 de vida a cada 3 s.
+					Compartilha buffs vanilla temporários elegíveis com o parceiro consentido próximo.
+					'''
+			}
+
+			ArtemisQuiver: {
+				DisplayName: Aljava de Ártemis
+				Tooltip:
+					'''
+					+12% de dano à distância.
+					20% de chance de economizar munição; Ártemis afeta somente flechas.
+					Disparar flechas gera projétil automático de 25 de dano base; recarga de 1 s.
+					'''
+			}
+
+			ErosBow: {
+				DisplayName: Arco de Eros
+				Tooltip: Acertos marcam o alvo; flechas elegíveis do portador ajustam sua trajetória em direção a ele.
+			}
+
+			HouYiBow: {
+				DisplayName: Arco de Hou Yi
+				Tooltip: Disparar flechas gera projétil automático de 45 de dano base; recarga de 1 s.
+			}
+
+			ArgosEye: {
+				DisplayName: Olho de Argos
+				Tooltip: Mantém 3 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+			}
+
+			MoiraiSpindle: {
+				DisplayName: Fuso das Moiras
+				Tooltip:
+					'''
+					+0.1 de sorte.
+					+6 pontos percentuais de chance crítica.
+					6% de chance de esquivar de um golpe elegível; recarga de 4 s.
+					Durante combate, concede breves bênçãos aleatórias de sorte ou dano.
+					'''
+			}
+
+			PandoraBox: {
+				DisplayName: Caixa de Pandora
+				Tooltip:
+					'''
+					Variante inicial: +25% de dano e -10 de defesa enquanto equipado.
+					Cada caixa criada recebe uma das quatro bênçãos acompanhadas de maldição; variante preservada no item.
+					'''
+			}
+
+			PrometheusFlame: {
+				DisplayName: Chama de Prometeu
+				Tooltip:
+					'''
+					+20% de dano durante combate e por 5 s após o último acerto.
+					Acertar gera projétil automático de 30 de dano base; recarga de 1.5 s.
+					'''
+			}
+
+			PrometheusChains: {
+				DisplayName: Correntes de Prometeu
+				Tooltip:
+					'''
+					Acertos aplicam Icor e freiam inimigos comuns elegíveis; chefes preservam sua movimentação.
+					Acertar gera projétil automático de 28 de dano base; recarga de 2 s.
+					'''
+			}
+
+			OrpheusLyre: {
+				DisplayName: Lira de Orfeu
+				Tooltip:
+					'''
+					Ataca inimigos próximos automaticamente com 35 de dano base a cada 2 s.
+					Cura 4 de vida do portador e aliados da mesma equipe próximos a cada 3 s.
+					'''
+			}
+
+			ThanatosScythe: {
+				DisplayName: Foice de Tânatos
+				Tooltip: Executa inimigos comuns isolados abaixo de 10% de vida; +15% de dano contra chefes abaixo de 25%. Nunca executa chefes.
+			}
+
+			PersephoneVeil: {
+				DisplayName: Véu de Perséfone
+				Tooltip:
+					'''
+					Alterna a cada 10 s entre regeneração e bônus mágico.
+					Ataca inimigos próximos automaticamente com 30 de dano base a cada 2 s.
+					'''
+			}
+
+			KairosHourglass: {
+				DisplayName: Ampulheta de Kairós
+				Tooltip:
+					'''
+					+15% de ritmo para recargas ofensivas elegíveis; teto combinado de 60%. Não acelera ressurreições.
+					Combate acumula até cinco segundos de cargas; acelera recargas ofensivas elegíveis e ajuda a regenerar mana.
+					'''
+			}
+
+			JormungandrFang: {
+				DisplayName: Presa de Jörmungandr
+				Tooltip:
+					'''
+					Mantém 1 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+					Acertar gera projétil automático de 45 de dano base; recarga de 2 s.
+					'''
+			}
+
+			LeviathanScales: {
+				DisplayName: Escamas de Leviatã
+				Tooltip:
+					'''
+					Reduz o dano final recebido em 8%.
+					Remove a lentidão e concede +20% de velocidade horizontal na água.
+					Mantém 2 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+					'''
+			}
+
+			HolyGrail: {
+				DisplayName: Cálice do Santo Graal
+				Tooltip: Guarda metade da cura excedente de poções, até metade da vida máxima; libera até 25 de vida a cada 2 s abaixo de 50% de vida.
+			}
+
+			Ananta: {
+				DisplayName: Ananta
+				Tooltip: Até 5 slots nativos extras por progressão; exige Ananta em um slot nativo comum. Não permite Ananta dentro dos slots extras.
+			}
+
+			TsukumogamiArmor: {
+				DisplayName: Armadura Tsukumogami
+				Tooltip:
+					'''
+					Concede 20% da defesa das peças de armadura vestidas como defesa adicional.
+					Botão direito consome armaduras com confirmação e registra seus dados. Ative até uma peça por posição; transfere defesa, hooks de equipamento e bônus do conjunto selecionado.
+					'''
+			}
+
+			TsukumogamiSword: {
+				DisplayName: Espada Tsukumogami
+				Tooltip:
+					'''
+					+10% de dano da classe da arma empunhada.
+					Acertar gera projétil automático de 30 de dano base; recarga de 2 s.
+					Botão direito consome armas com confirmação; selecione até três memórias. Acertos geram ecos de dano reduzido, com custo de mana/munição e limite de projéteis.
+					'''
+			}
+
+			TritonTrident: {
+				DisplayName: Tridente de Tritão
+				Tooltip:
+					'''
+					Mantém 2 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+					Ataca inimigos próximos automaticamente com 35 de dano base a cada 2 s.
+					'''
+			}
+		}
+
+		Effects: {
+			GiantLife: {
+				Name: Vitalidade gigante
+				Description: +40 de vida máxima.
+			}
+
+			GiantDefense: {
+				Name: Pele gigante
+				Description: +6 de defesa.
+			}
+
+			GiantKnockback: {
+				Name: Firmeza gigante
+				Description: Imunidade a repulsão.
+			}
+
+			GiantBarrier: {
+				Name: Barreira emergencial
+				Description: Ao cruzar 20% de vida, absorve dano equivalente a 20% da vida máxima. Dura até 10 s; recarga de 90 s. Não funciona em PvP.
+			}
+
+			HermesMovement: {
+				Name: Passos divinos
+				Description: +10% de velocidade de movimento.
+			}
+
+			HermesRunning: {
+				Name: Corrida divina
+				Description: Velocidade básica de corrida de 6 blocos de velocidade interna; preserva botas mais rápidas.
+			}
+
+			HermesAcceleration: {
+				Name: Aceleração divina
+				Description: +20% de aceleração de corrida.
+			}
+
+			HermesTerrain: {
+				Name: Passos constantes
+				Description: Permite saltos contínuos com o controle normal de pulo.
+			}
+
+			NjordBreathing: {
+				Name: Respiração aquática
+				Description: Permite respirar debaixo d'água.
+			}
+
+			NjordSwimming: {
+				Name: Natação livre
+				Description: Permite nadar usando os controles normais.
+			}
+
+			NjordLiquidMovement: {
+				Name: Correntes de Njord
+				Description: Remove a lentidão da água e aumenta a velocidade horizontal em água em 30%.
+			}
+
+			NjordRegeneration: {
+				Name: Águas restauradoras
+				Description: +1 de vida por segundo enquanto submerso em água, sujeito à regeneração normal do Terraria.
+			}
+
+			MerlinMana: {
+				Name: Reserva arcana
+				Description: +60 de mana máxima.
+			}
+
+			MerlinDamage: {
+				Name: Poder arcano
+				Description: +12% de dano mágico.
+			}
+
+			MerlinEconomy: {
+				Name: Economia arcana
+				Description: Reduz o custo de mana em 15%.
+			}
+
+			HerculesDefense: {
+				Name: Couraça heroica
+				Description: +15 de defesa.
+			}
+
+			HerculesKnockback: {
+				Name: Firmeza heroica
+				Description: Imunidade a repulsão.
+			}
+
+			HerculesContactResistance: {
+				Name: Resistência a contato
+				Description: Reduz em 10% o dano de contato de NPCs.
+			}
+
+			PhoenixRebirth: {
+				Name: Renascimento
+				Description: Evita dano fatal fora do PvP e restaura 30% da vida máxima. 3 s de imunidade; recarga de 180 s, preservada ao sair.
+			}
+
+			BaldurDefense: {
+				Name: Defesa imortal
+				Description: +12 de defesa.
+			}
+
+			BaldurResistance: {
+				Name: Resistência imortal
+				Description: Reduz o dano final recebido em 15%.
+			}
+
+			SleipnirFootsteps_ExtraJumps: {
+				Name: Saltos extras
+				Description: Concede 2 saltos adicionais nativos.
+			}
+
+			SleipnirFootsteps_AirSpeed: {
+				Name: Velocidade aérea
+				Description: +30% de velocidade horizontal no ar.
+			}
+
+			SleipnirFootsteps_JumpBoost: {
+				Name: Salto elevado
+				Description: Aumenta a velocidade inicial do salto em 1 unidades.
+			}
+
+			SleipnirFootsteps_WallSlide: {
+				Name: Deslize de parede
+				Description: Permite aderir e deslizar pelas paredes.
+			}
+
+			SleipnirFootsteps_FallImmunity: {
+				Name: Queda segura
+				Description: Imunidade a dano de queda.
+			}
+
+			SleipnirFootsteps_LandingShot: {
+				Name: Impacto de aterrissagem
+				Description: Aterrissar após queda rápida gera projétil automático de 28 de dano base; recarga de 1.5 s.
+			}
+
+			SusanooSandals_MoveSpeed: {
+				Name: Movimento
+				Description: +15% de velocidade de movimento.
+			}
+
+			SusanooSandals_RunShot: {
+				Name: Rastro ofensivo
+				Description: Correr gera projétil automático de 24 de dano base; recarga de 1 s.
+			}
+
+			SusanooSandals_Reflect: {
+				Name: Reflexão elegível
+				Description: Reflete flechas hostis vanilla comuns próximas; recarga de 2 s. Não reescreve ataques especiais de chefes.
+			}
+
+			NezhaWheels_MoveSpeed: {
+				Name: Movimento
+				Description: +25% de velocidade de movimento.
+			}
+
+			NezhaWheels_RunShot: {
+				Name: Rastro ofensivo
+				Description: Correr gera projétil automático de 32 de dano base; recarga de 0.75 s.
+			}
+
+			NezhaWheels_FlyShot: {
+				Name: Ataque aéreo
+				Description: Voar gera projétil automático de 30 de dano base; recarga de 1 s.
+			}
+
+			NezhaWheels_LandingShot: {
+				Name: Impacto de aterrissagem
+				Description: Aterrissar após queda rápida gera projétil automático de 42 de dano base; recarga de 2 s.
+			}
+
+			NezhaWheels_FireImmunity: {
+				Name: Proteção térmica
+				Description: Imunidade a Em Chamas e Queimadura.
+			}
+
+			IcarusWings_Wings: {
+				Name: Voo de Ícaro
+				Description: Concede voo nativo por até 2.5 s; preserva asas mais duradouras.
+			}
+
+			IcarusWings_AirSpeed: {
+				Name: Velocidade aérea
+				Description: +15% de velocidade horizontal no ar.
+			}
+
+			IcarusWings_FallImmunity: {
+				Name: Queda segura
+				Description: Imunidade a dano de queda.
+			}
+
+			IcarusWings_FlyShot: {
+				Name: Ataque aéreo
+				Description: Voar gera projétil automático de 22 de dano base; recarga de 1 s.
+			}
+
+			ReinforcedIcarusWings_InfiniteWings: {
+				Name: Voo infinito
+				Description: Reabastece automaticamente o tempo de voo enquanto equipado.
+			}
+
+			ReinforcedIcarusWings_AirSpeed: {
+				Name: Velocidade aérea
+				Description: +40% de velocidade horizontal no ar.
+			}
+
+			ReinforcedIcarusWings_JumpBoost: {
+				Name: Salto elevado
+				Description: Aumenta a velocidade inicial do salto em 2.5 unidades.
+			}
+
+			ReinforcedIcarusWings_FallImmunity: {
+				Name: Queda segura
+				Description: Imunidade a dano de queda.
+			}
+
+			ReinforcedIcarusWings_FlyShot: {
+				Name: Ataque aéreo
+				Description: Voar gera projétil automático de 60 de dano base; recarga de 0.583333 s.
+			}
+
+			ReinforcedIcarusWings_Reflect: {
+				Name: Reflexão elegível
+				Description: Reflete flechas hostis vanilla comuns próximas; recarga de 2 s. Não reescreve ataques especiais de chefes.
+			}
+
+			AriadneThread_SafeReturn: {
+				Name: Retorno de Ariadne
+				Description: Registra chão seguro e retorna em dano fatal, com 20% da vida; recarga de 180 s. Desativado durante chefes e PvP.
+			}
+
+			WukongSash_MeleeSize: {
+				Name: Alcance mítico
+				Description: +25% de tamanho para armas corpo a corpo compatíveis.
+			}
+
+			WukongSash_MeleeSpeed: {
+				Name: Rapidez corpo a corpo
+				Description: +10% de velocidade de ataque corpo a corpo.
+			}
+
+			WukongSash_MoveSpeed: {
+				Name: Movimento
+				Description: +10% de velocidade de movimento.
+			}
+
+			WukongSash_HitShot: {
+				Name: Ataque adicional
+				Description: Acertar gera projétil automático de 18 de dano base; recarga de 1.5 s.
+			}
+
+			GaneshaBelt_KnockbackImmunity: {
+				Name: Firmeza
+				Description: Imunidade a repulsão.
+			}
+
+			GaneshaBelt_Purify: {
+				Name: Purificação
+				Description: Remove periodicamente debuffs comuns elegíveis; intervalo de 5 s. Não remove doenças de poções.
+			}
+
+			BrokkBracelet_MiningSpeed: {
+				Name: Mineração divina
+				Description: Reduz o intervalo de mineração em 25%.
+			}
+
+			BrokkBracelet_Reach: {
+				Name: Alcance de construção
+				Description: +3 blocos de alcance.
+			}
+
+			SindriBracelet_TreasureSight: {
+				Name: Visão de tesouros
+				Description: Destaca tesouros e habilita informações de minérios.
+			}
+
+			SindriBracelet_OreBonus: {
+				Name: Prosperidade mineral
+				Description: 15% de chance de um minério ou gema adicional em blocos vanilla elegíveis.
+			}
+
+			HephaestusGloves_ReforgeDiscount: {
+				Name: Economia da forja
+				Description: Reduz custos de reforja em 20%; descontos combinados têm teto de 50%.
+			}
+
+			HephaestusGloves_AmmoEconomy: {
+				Name: Economia de munição
+				Description: 15% de chance de economizar munição; Ártemis afeta somente flechas.
+			}
+
+			MagnesHeart_PickupRange: {
+				Name: Magnetismo
+				Description: Atrai itens, moedas, corações e mana em até 30 blocos.
+			}
+
+			MidasCrown_CoinValue: {
+				Name: Riqueza de Midas
+				Description: +30% de valor monetário para inimigos abatidos pelo portador; exclui estátuas.
+			}
+
+			MidasCrown_DebuffHit: {
+				Name: Marca elemental
+				Description: Acertos normais aplicam a marca elemental desta relíquia por 3 s.
+			}
+
+			DemeterRing_HerbHarvest: {
+				Name: Colheita divina
+				Description: Colhe uma erva madura próxima a cada 2 s; replanta se houver semente no inventário.
+			}
+
+			FreyaNecklace_Discount: {
+				Name: Favor dos comerciantes
+				Description: Habilita o desconto nativo nas lojas.
+			}
+
+			FreyaNecklace_FishingPower: {
+				Name: Favor das águas
+				Description: +15 de poder de pesca.
+			}
+
+			LakshmiLotus_Luck: {
+				Name: Sorte divina
+				Description: +0.2 de sorte.
+			}
+
+			LakshmiLotus_OreBonus: {
+				Name: Prosperidade mineral
+				Description: 10% de chance de um minério ou gema adicional em blocos vanilla elegíveis.
+			}
+
+			LonoSeed_CropHealing: {
+				Name: Vitalidade da colheita
+				Description: Colher uma erva madura recupera 5 de vida.
+			}
+
+			LonoSeed_HealAura: {
+				Name: Aura restauradora
+				Description: Cura 2 de vida do portador e aliados da mesma equipe próximos a cada 3 s.
+			}
+
+			InariMantle_Collector: {
+				Name: Raposa coletora
+				Description: Raposa espiritual permanente e atração de recursos em 30 blocos.
+			}
+
+			InariMantle_HerbHarvest: {
+				Name: Colheita divina
+				Description: Colhe uma erva madura próxima a cada 3 s; replanta se houver semente no inventário.
+			}
+
+			FlamingGoldenEyes_ReforgeDiscount: {
+				Name: Economia da forja
+				Description: Reduz custos de reforja em 30%; descontos combinados têm teto de 50%.
+			}
+
+			SeshatSeal_PrefixPower: {
+				Name: Inscrição mítica
+				Description: +8% de dano da classe da arma empunhada quando ela tem um modificador.
+			}
+
+			SeshatSeal_ReforgeDiscount: {
+				Name: Economia da forja
+				Description: Reduz custos de reforja em 10%; descontos combinados têm teto de 50%.
+			}
+
+			HeimdallEye_CreatureSight: {
+				Name: Visão de criaturas
+				Description: Destaca criaturas e habilita o analisador de formas de vida.
+			}
+
+			ApolloEye_Light: {
+				Name: Luz divina
+				Description: Ilumina a área ao redor do portador.
+			}
+
+			ApolloEye_NightVision: {
+				Name: Visão noturna
+				Description: Melhora a visão em ambientes escuros.
+			}
+
+			ApolloEye_PeriodicShot: {
+				Name: Ataque periódico
+				Description: Ataca inimigos próximos automaticamente com 25 de dano base a cada 1.5 s.
+			}
+
+			HorusEye_TreasureSight: {
+				Name: Visão de tesouros
+				Description: Destaca tesouros e habilita informações de minérios.
+			}
+
+			HorusEye_TrapSight: {
+				Name: Visão de armadilhas
+				Description: Destaca armadilhas com o sistema nativo.
+			}
+
+			ThothMonocle_Information: {
+				Name: Conhecimento
+				Description: Habilita as informações dos acessórios informativos nativos.
+			}
+
+			ThothMonocle_BuffDuration: {
+				Name: Escrituras duradouras
+				Description: Prolonga novos buffs positivos elegíveis em 25%, até 10 minutos.
+			}
+
+			OdinVision_ExposeMark: {
+				Name: Marca de fraqueza
+				Description: Acertos marcam inimigos para receber 10% mais dano durante 4 s.
+			}
+
+			AthenaAegis_Block: {
+				Name: Bloqueio automático
+				Description: 15% de chance de bloquear um golpe esquivável; recarga de 1.5 s.
+			}
+
+			AthenaAegis_Reflect: {
+				Name: Reflexão elegível
+				Description: Reflete flechas hostis vanilla comuns próximas; recarga de 2 s. Não reescreve ataques especiais de chefes.
+			}
+
+			AthenaAegis_CounterPower: {
+				Name: Contra-ataque
+				Description: Bloquear fortalece o próximo ataque em 20% por até 3 s.
+			}
+
+			SphinxNemesis_DiversityWard: {
+				Name: Runas da diversidade
+				Description: Acertar com 3 classes diferentes concede 15% de redução de dano até morrer.
+			}
+
+			SphinxNemesis_ReactiveShot: {
+				Name: Retaliação
+				Description: Receber dano gera projétil automático de 28 de dano base; recarga de 2 s.
+			}
+
+			NuwaStone_RestWard: {
+				Name: Proteção restaurada
+				Description: Reduz o dano em 15% após 5 s fora de combate.
+			}
+
+			NuwaStone_RestRegeneration: {
+				Name: Repouso restaurador
+				Description: +3 de vida por segundo após 5 s fora de combate.
+			}
+
+			NuwaStone_FireImmunity: {
+				Name: Proteção térmica
+				Description: Imunidade a Em Chamas e Queimadura.
+			}
+
+			IsisTear_HealBoost: {
+				Name: Cura ampliada
+				Description: +20% de cura de itens de recuperação de vida.
+			}
+
+			IsisTear_LifeRegen: {
+				Name: Regeneração
+				Description: +1 de vida por segundo, sujeito às regras de regeneração do Terraria.
+			}
+
+			IsisTear_Purify: {
+				Name: Purificação
+				Description: Remove periodicamente debuffs comuns elegíveis; intervalo de 8 s. Não remove doenças de poções.
+			}
+
+			GuanYuBreastplate_Block: {
+				Name: Bloqueio automático
+				Description: 12% de chance de bloquear um golpe esquivável; recarga de 1.5 s.
+			}
+
+			GuanYuBreastplate_CounterPower: {
+				Name: Contra-ataque
+				Description: Bloquear fortalece o próximo ataque em 25% por até 3 s.
+			}
+
+			GuanYuBreastplate_ReactiveShot: {
+				Name: Retaliação
+				Description: Receber dano gera projétil automático de 38 de dano base; recarga de 1.5 s.
+			}
+
+			VishnuConch_DamageResistance: {
+				Name: Proteção divina
+				Description: Reduz o dano final recebido em 8%.
+			}
+
+			VishnuConch_HealAura: {
+				Name: Aura restauradora
+				Description: Cura 4 de vida do portador e aliados da mesma equipe próximos a cada 2 s.
+			}
+
+			IshtarAmulet_ReactiveShot: {
+				Name: Retaliação
+				Description: Receber dano gera projétil automático de 35 de dano base; recarga de 1.5 s.
+			}
+
+			IshtarAmulet_RestWard: {
+				Name: Proteção restaurada
+				Description: Reduz o dano em 10% após 5 s fora de combate.
+			}
+
+			EreshkigalMantle_SoulGuard: {
+				Name: Almas protetoras
+				Description: Guarda até 20 almas de abates; consome uma para reduzir um golpe em 20% e recuperar vida.
+			}
+
+			EreshkigalMantle_HealOnKill: {
+				Name: Cura de abates
+				Description: Abates elegíveis recuperam 3 de vida; recarga de 2 s.
+			}
+
+			KhepriScarab_Companions: {
+				Name: Companheiros espirituais
+				Description: Mantém 1 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+			}
+
+			KhepriScarab_Dodge: {
+				Name: Esquiva automática
+				Description: 10% de chance de esquivar de um golpe elegível; recarga de 4 s.
+			}
+
+			AmaterasuMirror_Reflect: {
+				Name: Reflexão elegível
+				Description: Reflete flechas hostis vanilla comuns próximas; recarga de 1.5 s. Não reescreve ataques especiais de chefes.
+			}
+
+			AmaterasuMirror_ReactiveShot: {
+				Name: Retaliação
+				Description: Receber dano gera projétil automático de 40 de dano base; recarga de 2 s.
+			}
+
+			TezcatlipocaMirror_Dodge: {
+				Name: Esquiva automática
+				Description: 10% de chance de esquivar de um golpe elegível; recarga de 3 s.
+			}
+
+			TezcatlipocaMirror_HitShot: {
+				Name: Ataque adicional
+				Description: Acertar gera projétil automático de 24 de dano base; recarga de 2 s.
+			}
+
+			SekhmetJewel_LifeSteal: {
+				Name: Sangue restaurador
+				Description: Acertos normais recuperam até 2 de vida a cada 2 s, respeitando a reserva de roubo de vida nativa.
+			}
+
+			SekhmetJewel_HitShot: {
+				Name: Ataque adicional
+				Description: Acertar gera projétil automático de 25 de dano base; recarga de 1.5 s.
+			}
+
+			SekhmetJewel_HealOnKill: {
+				Name: Cura de abates
+				Description: Abates elegíveis recuperam 3 de vida; recarga de 2 s.
+			}
+
+			FenrirFang_MeleeDamage: {
+				Name: Poder corpo a corpo
+				Description: +12% de dano corpo a corpo.
+			}
+
+			FenrirFang_DebuffHit: {
+				Name: Marca elemental
+				Description: Acertos normais aplicam a marca elemental desta relíquia por 3 s.
+			}
+
+			FenrirFang_HitShot: {
+				Name: Ataque adicional
+				Description: Acertar gera projétil automático de 25 de dano base; recarga de 1.33333 s.
+			}
+
+			CerberusWrath_Companions: {
+				Name: Companheiros espirituais
+				Description: Mantém 3 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+			}
+
+			KaliHands_MeleeSpeed: {
+				Name: Rapidez corpo a corpo
+				Description: +15% de velocidade de ataque corpo a corpo.
+			}
+
+			KaliHands_ComboPower: {
+				Name: Combo crescente
+				Description: Até 10 acertos acumulam +12% de dano corpo a corpo; receber dano quebra o combo.
+			}
+
+			KaliHands_HitShot: {
+				Name: Ataque adicional
+				Description: Acertar gera projétil automático de 28 de dano base; recarga de 1 s.
+			}
+
+			MauiBracelet_Pull: {
+				Name: Tração de Maui
+				Description: Acertos puxam inimigos comuns elegíveis em direção ao portador.
+			}
+
+			MauiBracelet_ArmorPenetration: {
+				Name: Golpes perfurantes
+				Description: +6 de penetração de armadura.
+			}
+
+			MauiBracelet_HitShot: {
+				Name: Ataque adicional
+				Description: Acertar gera projétil automático de 22 de dano base; recarga de 1.5 s.
+			}
+
+			CuchulainnHelm_LowLifeFrenzy: {
+				Name: Frenesi
+				Description: Vida perdida concede até +30% de dano corpo a corpo e metade desse bônus em velocidade de ataque.
+			}
+
+			AresBanner_CrowdPower: {
+				Name: Guerra crescente
+				Description: +4% de dano corpo a corpo por inimigo próximo, até 8 inimigos.
+			}
+
+			AresBanner_KillPower: {
+				Name: Ímpeto após abates
+				Description: Abates concedem +15% de dano por 5 s.
+			}
+
+			ThorBelt_CritShot: {
+				Name: Impacto crítico
+				Description: Um crítico gera projétil automático de 40 de dano base; recarga de 1 s.
+			}
+
+			SobekBelt_PeriodicShot: {
+				Name: Ataque periódico
+				Description: Ataca inimigos próximos automaticamente com 35 de dano base a cada 1.33333 s.
+			}
+
+			SobekBelt_WaterMove: {
+				Name: Movimento aquático
+				Description: Remove a lentidão e concede +20% de velocidade horizontal na água.
+			}
+
+			LughInsignia_ComboPower: {
+				Name: Combo crescente
+				Description: Até 10 acertos acumulam +12% de dano corpo a corpo; receber dano quebra o combo.
+			}
+
+			LughInsignia_Crit: {
+				Name: Precisão divina
+				Description: +6 pontos percentuais de chance crítica.
+			}
+
+			LughInsignia_ArmorPenetration: {
+				Name: Golpes perfurantes
+				Description: +8 de penetração de armadura.
+			}
+
+			LughInsignia_HitShot: {
+				Name: Ataque adicional
+				Description: Acertar gera projétil automático de 30 de dano base; recarga de 2 s.
+			}
+
+			TlaltecuhtliHeart_LandingShot: {
+				Name: Impacto de aterrissagem
+				Description: Aterrissar após queda rápida gera projétil automático de 60 de dano base; recarga de 2 s.
+			}
+
+			TlaltecuhtliHeart_HitShot: {
+				Name: Ataque adicional
+				Description: Acertar gera projétil automático de 38 de dano base; recarga de 2 s.
+			}
+
+			EnkiSeal_ManaRegen: {
+				Name: Regeneração arcana
+				Description: +6 de bônus de regeneração de mana.
+			}
+
+			EnkiSeal_TemporalRate: {
+				Name: Ritmo temporal
+				Description: +15% de ritmo para recargas ofensivas elegíveis; teto combinado de 60%. Não acelera ressurreições.
+			}
+
+			EnkiSeal_ManaRecoveryShot: {
+				Name: Eco de mana
+				Description: Recuperar mana gera projétil automático de 30 de dano base; recarga de 1.5 s.
+			}
+
+			ZeusNecklace_HitShot: {
+				Name: Ataque adicional
+				Description: Acertar gera projétil automático de 35 de dano base; recarga de 1.25 s.
+			}
+
+			ZeusNecklace_PeriodicShot: {
+				Name: Ataque periódico
+				Description: Ataca inimigos próximos automaticamente com 30 de dano base a cada 2 s.
+			}
+
+			PoseidonFragment_HitShot: {
+				Name: Ataque adicional
+				Description: Acertar gera projétil automático de 35 de dano base; recarga de 1.5 s.
+			}
+
+			PoseidonFragment_PeriodicShot: {
+				Name: Ataque periódico
+				Description: Ataca inimigos próximos automaticamente com 30 de dano base a cada 2.5 s.
+			}
+
+			RaEye_Companions: {
+				Name: Companheiros espirituais
+				Description: Mantém 1 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+			}
+
+			RaEye_DebuffHit: {
+				Name: Marca elemental
+				Description: Acertos normais aplicam a marca elemental desta relíquia por 3 s.
+			}
+
+			DiachronicBracelet_DelayedBlast: {
+				Name: Explosão retardada
+				Description: Acertos criam explosão de 45 de dano base após 0,5 s; recarga de 1.5 s.
+			}
+
+			ChangeRing_NightPower: {
+				Name: Favor lunar
+				Description: +15% de dano durante a noite.
+			}
+
+			ChangeRing_PeriodicShot: {
+				Name: Ataque periódico
+				Description: Ataca inimigos próximos automaticamente com 32 de dano base a cada 1.5 s.
+			}
+
+			BrigidRing_HealBoost: {
+				Name: Cura ampliada
+				Description: +15% de cura de itens de recuperação de vida.
+			}
+
+			BrigidRing_HealingPower: {
+				Name: Poder restaurado
+				Description: Receber cura concede +12% de dano mágico por 3 s.
+			}
+
+			BrigidRing_PeriodicShot: {
+				Name: Ataque periódico
+				Description: Ataca inimigos próximos automaticamente com 25 de dano base a cada 2.5 s.
+			}
+
+			TlalocBracelet_PeriodicShot: {
+				Name: Ataque periódico
+				Description: Ataca inimigos próximos automaticamente com 35 de dano base a cada 1.25 s.
+			}
+
+			TlalocBracelet_RainPower: {
+				Name: Favor da chuva
+				Description: +15% de dano mágico durante a chuva.
+			}
+
+			QuetzalcoatlNecklace_HitShot: {
+				Name: Ataque adicional
+				Description: Acertar gera projétil automático de 35 de dano base; recarga de 1.5 s.
+			}
+
+			QuetzalcoatlNecklace_PeriodicShot: {
+				Name: Ataque periódico
+				Description: Ataca inimigos próximos automaticamente com 25 de dano base a cada 2 s.
+			}
+
+			RaijinCrown_ChargeAttack: {
+				Name: Carga elétrica
+				Description: A cada 10 acertos normais, libera uma descarga de 65 de dano base; recarga mínima de 2 s.
+			}
+
+			HuitzilopochtliTotem_Companions: {
+				Name: Companheiros espirituais
+				Description: Mantém 2 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+			}
+
+			HuitzilopochtliTotem_Light: {
+				Name: Luz divina
+				Description: Ilumina a área ao redor do portador.
+			}
+
+			DagdaHarp_Seasons: {
+				Name: Quatro estações
+				Description: Alterna a cada 15 s: regeneração, dano, penetração e defesa.
+			}
+
+			DagdaHarp_PeriodicShot: {
+				Name: Ataque periódico
+				Description: Ataca inimigos próximos automaticamente com 28 de dano base a cada 2 s.
+			}
+
+			ShivaAshes_DelayedBlast: {
+				Name: Explosão retardada
+				Description: Acertos criam explosão de 60 de dano base após 0,5 s; recarga de 1.5 s.
+			}
+
+			ShivaAshes_KillShot: {
+				Name: Espírito de abate
+				Description: Um abate elegível gera projétil automático de 45 de dano base; recarga de 1.5 s.
+			}
+
+			PeleHeart_LavaImmunity: {
+				Name: Sangue vulcânico
+				Description: Imunidade à lava e proteção de blocos quentes.
+			}
+
+			PeleHeart_FireImmunity: {
+				Name: Proteção térmica
+				Description: Imunidade a Em Chamas e Queimadura.
+			}
+
+			PeleHeart_LandingShot: {
+				Name: Impacto de aterrissagem
+				Description: Aterrissar após queda rápida gera projétil automático de 45 de dano base; recarga de 1.5 s.
+			}
+
+			PeleHeart_PeriodicShot: {
+				Name: Ataque periódico
+				Description: Ataca inimigos próximos automaticamente com 30 de dano base a cada 2 s.
+			}
+
+			KanaloaConch_Companions: {
+				Name: Companheiros espirituais
+				Description: Mantém 2 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+			}
+
+			KanaloaConch_Reflect: {
+				Name: Reflexão elegível
+				Description: Reflete flechas hostis vanilla comuns próximas; recarga de 3 s. Não reescreve ataques especiais de chefes.
+			}
+
+			KaneSpring_HealAura: {
+				Name: Aura restauradora
+				Description: Cura 6 de vida do portador e aliados da mesma equipe próximos a cada 3 s.
+			}
+
+			KaneSpring_ManaAura: {
+				Name: Aura arcana
+				Description: Recupera 8 de mana do portador e aliados da mesma equipe a cada 3 s.
+			}
+
+			ShamashCrown_ExposeMark: {
+				Name: Marca de fraqueza
+				Description: Acertos marcam inimigos para receber 10% mais dano durante 4 s.
+			}
+
+			ShamashCrown_HitShot: {
+				Name: Ataque adicional
+				Description: Acertar gera projétil automático de 45 de dano base; recarga de 1.5 s.
+			}
+
+			HadesRing_Minions: {
+				Name: Legião ampliada
+				Description: +1 slot de lacaio nativo.
+			}
+
+			HadesRing_SummonDamage: {
+				Name: Poder de invocação
+				Description: +10% de dano de invocação.
+			}
+
+			HadesRing_KillShot: {
+				Name: Espírito de abate
+				Description: Um abate elegível gera projétil automático de 25 de dano base; recarga de 1.5 s.
+			}
+
+			AnubisMask_Companions: {
+				Name: Companheiros espirituais
+				Description: Mantém 1 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+			}
+
+			AnubisMask_SoulGuard: {
+				Name: Almas protetoras
+				Description: Guarda até 20 almas de abates; consome uma para reduzir um golpe em 20% e recuperar vida.
+			}
+
+			SolomonSeal_Sentries: {
+				Name: Sentinela ampliada
+				Description: +1 slot de sentinela nativa.
+			}
+
+			SolomonSeal_SummonDamage: {
+				Name: Poder de invocação
+				Description: +10% de dano de invocação.
+			}
+
+			SolomonSeal_Companions: {
+				Name: Companheiros espirituais
+				Description: Mantém 1 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+			}
+
+			MorriganCloak_KillShot: {
+				Name: Espírito de abate
+				Description: Um abate elegível gera projétil automático de 35 de dano base; recarga de 1 s.
+			}
+
+			MorriganCloak_KillPower: {
+				Name: Ímpeto após abates
+				Description: Abates concedem +12% de dano por 5 s.
+			}
+
+			Gjallarhorn_Companions: {
+				Name: Companheiros espirituais
+				Description: Mantém 3 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+			}
+
+			HecateLantern_Companions: {
+				Name: Companheiros espirituais
+				Description: Mantém 3 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+			}
+
+			HecateLantern_DamageResistance: {
+				Name: Proteção divina
+				Description: Reduz o dano final recebido em 5%.
+			}
+
+			HecateLantern_HealAura: {
+				Name: Aura restauradora
+				Description: Cura 2 de vida do portador e aliados da mesma equipe próximos a cada 3 s.
+			}
+
+			OsirisAnkh_Companions: {
+				Name: Companheiros espirituais
+				Description: Mantém 1 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+			}
+
+			OsirisAnkh_DamageResistance: {
+				Name: Proteção divina
+				Description: Reduz o dano final recebido em 10%.
+			}
+
+			KitsuneScroll_Companions: {
+				Name: Companheiros espirituais
+				Description: Mantém 2 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+			}
+
+			KitsuneScroll_DebuffHit: {
+				Name: Marca elemental
+				Description: Acertos normais aplicam a marca elemental desta relíquia por 3 s.
+			}
+
+			MonkeyKingGourd_Companions: {
+				Name: Companheiros espirituais
+				Description: Mantém 3 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+			}
+
+			TartarusSeed_CapturedLegion: {
+				Name: Legião selecionada
+				Description: Reanima até cinco criaturas derrotadas e selecionadas pela interface. Aliados usam combate espectral limitado, sem copiar IA arbitrária.
+			}
+
+			GilgameshBelt_ArsenalEcho: {
+				Name: Arsenal orbital
+				Description: Armas armazenadas atacam por portais. Ecos compatíveis usam seus projéteis; outros usam um adaptador. Mana e munição são consumidas. Botão direito configura até 20 armas.
+			}
+
+			OuroborosRing_TemporalRate: {
+				Name: Ritmo temporal
+				Description: +20% de ritmo para recargas ofensivas elegíveis; teto combinado de 60%. Não acelera ressurreições.
+			}
+
+			NyxCloak_StillStealth: {
+				Name: Manto da noite
+				Description: Invisibilidade após 5 s fora de combate, menos aggro e primeiro ataque 20% mais forte.
+			}
+
+			UzumeBell_Purify: {
+				Name: Purificação
+				Description: Remove periodicamente debuffs comuns elegíveis; intervalo de 5 s. Não remove doenças de poções.
+			}
+
+			UzumeBell_PeriodicShot: {
+				Name: Ataque periódico
+				Description: Ataca inimigos próximos automaticamente com 28 de dano base a cada 2.5 s.
+			}
+
+			AmaltheiaCornucopia_Provision: {
+				Name: Provisão divina
+				Description: Gera alimento e, quando necessário, coração/mana a cada 30 s; limita acúmulo no chão.
+			}
+
+			LokiCrown_Morph: {
+				Name: Metamorfose
+				Description: Botão direito seleciona uma criatura derrotada. Adapta aparência, salto, voo, defesa e imunidade à lava; mantém controles e colisão do jogador.
+			}
+
+			CronosRing_SlowProjectiles: {
+				Name: Campo temporal
+				Description: Desacelera flechas hostis vanilla comuns próximas; preserva ataques especiais de chefes.
+			}
+
+			CronosRing_HitShot: {
+				Name: Ataque adicional
+				Description: Acertar gera projétil automático de 30 de dano base; recarga de 2 s.
+			}
+
+			AtumEssence_Amplification: {
+				Name: Amplificação de Atum
+				Description: +10% de dano, velocidade de ataque, movimento e vida/mana básicas; sem retroalimentação recursiva.
+			}
+
+			DioscuriBond_ConsentBond: {
+				Name: Vínculo consentido
+				Description: Botão direito permite oferecer, aceitar ou cancelar vínculo. Portadores vinculados próximos recuperam 3 de vida a cada 3 s.
+			}
+
+			ArtemisQuiver_RangedDamage: {
+				Name: Poder à distância
+				Description: +12% de dano à distância.
+			}
+
+			ArtemisQuiver_AmmoEconomy: {
+				Name: Economia de munição
+				Description: 20% de chance de economizar munição; Ártemis afeta somente flechas.
+			}
+
+			ArtemisQuiver_ArrowShot: {
+				Name: Flecha divina
+				Description: Disparar flechas gera projétil automático de 25 de dano base; recarga de 1 s.
+			}
+
+			ErosBow_HomingMark: {
+				Name: Marca de Eros
+				Description: Acertos marcam o alvo; flechas elegíveis do portador ajustam sua trajetória em direção a ele.
+			}
+
+			HouYiBow_ArrowShot: {
+				Name: Flecha divina
+				Description: Disparar flechas gera projétil automático de 45 de dano base; recarga de 1 s.
+			}
+
+			ArgosEye_Companions: {
+				Name: Companheiros espirituais
+				Description: Mantém 3 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+			}
+
+			MoiraiSpindle_Luck: {
+				Name: Sorte divina
+				Description: +0.1 de sorte.
+			}
+
+			MoiraiSpindle_Crit: {
+				Name: Precisão divina
+				Description: +6 pontos percentuais de chance crítica.
+			}
+
+			MoiraiSpindle_Dodge: {
+				Name: Esquiva automática
+				Description: 6% de chance de esquivar de um golpe elegível; recarga de 4 s.
+			}
+
+			PandoraBox_PandoraPower: {
+				Name: Bênção e maldição
+				Description: Variante inicial: +25% de dano e -10 de defesa enquanto equipado.
+			}
+
+			PrometheusFlame_CombatFlame: {
+				Name: Chama de combate
+				Description: +20% de dano durante combate e por 5 s após o último acerto.
+			}
+
+			PrometheusFlame_HitShot: {
+				Name: Ataque adicional
+				Description: Acertar gera projétil automático de 30 de dano base; recarga de 1.5 s.
+			}
+
+			PrometheusChains_BindHit: {
+				Name: Correntes enfraquecedoras
+				Description: Acertos aplicam Icor e freiam inimigos comuns elegíveis; chefes preservam sua movimentação.
+			}
+
+			PrometheusChains_HitShot: {
+				Name: Ataque adicional
+				Description: Acertar gera projétil automático de 28 de dano base; recarga de 2 s.
+			}
+
+			OrpheusLyre_PeriodicShot: {
+				Name: Ataque periódico
+				Description: Ataca inimigos próximos automaticamente com 35 de dano base a cada 2 s.
+			}
+
+			OrpheusLyre_HealAura: {
+				Name: Aura restauradora
+				Description: Cura 4 de vida do portador e aliados da mesma equipe próximos a cada 3 s.
+			}
+
+			ThanatosScythe_Execute: {
+				Name: Colheita de Tânatos
+				Description: Executa inimigos comuns isolados abaixo de 10% de vida; +15% de dano contra chefes abaixo de 25%. Nunca executa chefes.
+			}
+
+			PersephoneVeil_SeasonSpirits: {
+				Name: Ciclo dos espíritos
+				Description: Alterna a cada 10 s entre regeneração e bônus mágico.
+			}
+
+			PersephoneVeil_PeriodicShot: {
+				Name: Ataque periódico
+				Description: Ataca inimigos próximos automaticamente com 30 de dano base a cada 2 s.
+			}
+
+			KairosHourglass_TemporalRate: {
+				Name: Ritmo temporal
+				Description: +15% de ritmo para recargas ofensivas elegíveis; teto combinado de 60%. Não acelera ressurreições.
+			}
+
+			JormungandrFang_Companions: {
+				Name: Companheiros espirituais
+				Description: Mantém 1 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+			}
+
+			JormungandrFang_HitShot: {
+				Name: Ataque adicional
+				Description: Acertar gera projétil automático de 45 de dano base; recarga de 2 s.
+			}
+
+			LeviathanScales_DamageResistance: {
+				Name: Proteção divina
+				Description: Reduz o dano final recebido em 8%.
+			}
+
+			LeviathanScales_WaterMove: {
+				Name: Movimento aquático
+				Description: Remove a lentidão e concede +20% de velocidade horizontal na água.
+			}
+
+			LeviathanScales_Companions: {
+				Name: Companheiros espirituais
+				Description: Mantém 2 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+			}
+
+			HolyGrail_OverhealReserve: {
+				Name: Reserva do Graal
+				Description: Guarda metade da cura excedente de poções, até metade da vida máxima; libera até 25 de vida a cada 2 s abaixo de 50% de vida.
+			}
+
+			Ananta_NativeSlots: {
+				Name: Expansão de Ananta
+				Description: Até 5 slots nativos extras por progressão; exige Ananta em um slot nativo comum. Não permite Ananta dentro dos slots extras.
+			}
+
+			TsukumogamiArmor_ArmorEcho: {
+				Name: Eco da armadura
+				Description: Concede 20% da defesa das peças de armadura vestidas como defesa adicional.
+			}
+
+			TsukumogamiSword_WeaponEcho: {
+				Name: Eco da arma
+				Description: +10% de dano da classe da arma empunhada.
+			}
+
+			TsukumogamiSword_HitShot: {
+				Name: Ataque adicional
+				Description: Acertar gera projétil automático de 30 de dano base; recarga de 2 s.
+			}
+
+			TritonTrident_Companions: {
+				Name: Companheiros espirituais
+				Description: Mantém 2 companheiro(s) automático(s) enquanto equipado; desaparecem ao desequipar.
+			}
+
+			TritonTrident_PeriodicShot: {
+				Name: Ataque periódico
+				Description: Ataca inimigos próximos automaticamente com 35 de dano base a cada 2 s.
+			}
+
+			HermesBoots_SharedStorage: {
+				Name: Correio dos Deuses
+				Description: Baú compartilhado de 20 espaços por mundo; botão direito para abrir.
+			}
+
+			SusanooSandals_LightningStack: {
+				Name: Marcas elétricas
+				Description: Cinco acertos no mesmo alvo provocam uma descarga.
+			}
+
+			NezhaWheels_FlameTrail: {
+				Name: Rastro flamejante
+				Description: Correr dispara chamas da posição dos pés a cada 0.5 s.
+			}
+
+			IcarusWings_Glide: {
+				Name: Planar
+				Description: Segure salto para planar enquanto cai.
+			}
+
+			ReinforcedIcarusWings_VerticalFlight: {
+				Name: Ascensão reforçada
+				Description: Acelera a subida durante voo ativo.
+			}
+
+			NjordRing_UnderwaterMining: {
+				Name: Mineração submersa
+				Description: Acelera a mineração debaixo d'água.
+			}
+
+			GaneshaBelt_ControlImmunity: {
+				Name: Firmeza de Ganesha
+				Description: Imunidade a veneno, escuridão, confusão, silêncio, lentidão, fraqueza e sangramento.
+			}
+
+			GaneshaBelt_PurityWard: {
+				Name: Pureza protegida
+				Description: Após purificar, protege contra os efeitos removidos por 2 s.
+			}
+
+			BrokkBracelet_AreaMining: {
+				Name: Escavação de Brokk
+				Description: Botão direito configura área até 9×9 ou veios de até 160 blocos; respeita a picareta e blocos protegidos.
+			}
+
+			HephaestusGloves_ConsumeEconomy: {
+				Name: Consumíveis preservados
+				Description: 15% de chance de preservar poções e alimentos elegíveis; não preserva colocáveis ou invocadores.
+			}
+
+			HephaestusGloves_CraftEconomy: {
+				Name: Fabricação econômica
+				Description: Chance de preservar ingredientes de poções e munições, mantendo ao menos um; essas receitas não podem ser desfeitas no Shimmer.
+			}
+
+			DemeterRing_HerbYield: {
+				Name: Ervas abundantes
+				Description: Colher ervas florescentes concede uma erva adicional.
+			}
+
+			DemeterRing_HerbGrowth: {
+				Name: Crescimento divino
+				Description: Uma erva imatura próxima amadurece a cada 5 s.
+			}
+
+			FreyaNecklace_FishingBonus: {
+				Name: Pesca abundante
+				Description: 20% de chance de um exemplar extra da captura; exclui missões e criaturas.
+			}
+
+			LakshmiLotus_ResourceLuck: {
+				Name: Prosperidade mineral
+				Description: Adiciona 10% à chance de minérios e gemas extras.
+			}
+
+			LonoSeed_CropProvision: {
+				Name: Oferenda da colheita
+				Description: Colheitas fornecem alimento e cura; recarga de 3 s.
+			}
+
+			FlamingGoldenEyes_ControlledReforge: {
+				Name: Forja controlada
+				Description: Botão direito abre seleção de prefixos compatíveis, com cobrança em moedas do inventário.
+			}
+
+			SeshatSeal_Inscription: {
+				Name: Inscrições de Seshat
+				Description: Botão direito aprimora um equipamento até +10, com custos crescentes. Armas: +2% de dano por nível; armaduras: +1 defesa; acessórios: defesa a cada dois níveis.
+			}
+
+			HeimdallEye_EnemyAnalysis: {
+				Name: Análise de inimigos
+				Description: Exibe vida, defesa e distância do inimigo próximo.
+			}
+
+			ThothMonocle_EnemyAnalysis: {
+				Name: Análise de inimigos
+				Description: Exibe vida, defesa e distância do inimigo próximo.
+			}
+
+			OdinVision_EnemyAnalysis: {
+				Name: Análise de inimigos
+				Description: Exibe vida, defesa e distância do inimigo próximo.
+			}
+
+			PhoenixFeather_ResurrectionBlast: {
+				Name: Explosão da Fênix
+				Description: O renascimento dispara fogo contra inimigos a até 28 blocos.
+			}
+
+			SphinxNemesis_RuneBarrier: {
+				Name: Barreira rúnica
+				Description: Três classes de dano distintas criam uma reserva de 15% da vida máxima; consome as runas e tem recarga.
+			}
+
+			NuwaStone_BarrierPool: {
+				Name: Barreira finita
+				Description: Fora de combate, cria reserva de 15% da vida máxima por até 10 s; recarga de 10 s.
+			}
+
+			NuwaStone_ElementResistance: {
+				Name: Resistência elemental
+				Description: Reduz dano recebido enquanto afetado por queimadura, gelo, veneno ou eletricidade.
+			}
+
+			HerculesCuirass_HitShot: {
+				Name: Ataque adicional
+				Description: Acertar gera projétil automático de 45 de dano base; recarga de 1.5 s.
+			}
+
+			VishnuConch_AllyWard: {
+				Name: Aura protetora
+				Description: Aliados da equipe próximos recebem 8% de resistência a dano.
+			}
+
+			IshtarAmulet_BarrierPool: {
+				Name: Barreira finita
+				Description: Fora de combate, cria reserva de 12% da vida máxima por até 10 s; recarga de 8 s.
+			}
+
+			KhepriScarab_EmergencyWard: {
+				Name: Escaravelho protetor
+				Description: Evita um golpe que deixaria a vida abaixo de 15%; recarga de 30 s; exclui PvP e golpes inevitáveis.
+			}
+
+			BaldurShield_HeavyGuard: {
+				Name: Proteção de Baldur
+				Description: Reduz golpes que causariam ao menos 25% da vida máxima em 25%.
+			}
+
+			BaldurShield_DebuffResistance: {
+				Name: Debuffs breves
+				Description: Reduz a duração inicial de debuffs comuns elegíveis em 30%.
+			}
+
+			MauiBracelet_HeavyTarget: {
+				Name: Força de Maui
+				Description: +15% de dano contra alvos imunes a empurrões.
+			}
+
+			MerlinRobe_PeriodicShot: {
+				Name: Ataque periódico
+				Description: Ataca inimigos próximos automaticamente com 32 de dano base a cada 1.5 s.
+			}
+
+			ZeusNecklace_ChainLightning: {
+				Name: Descarga encadeada
+				Description: Acertos disparam eletricidade contra até três inimigos próximos do alvo.
+			}
+
+			RaijinCrown_ChainLightning: {
+				Name: Descarga encadeada
+				Description: Acertos disparam eletricidade contra até três inimigos próximos do alvo.
+			}
+
+			DagdaHarp_SeasonAura: {
+				Name: Aura das estações
+				Description: A estação ativa alterna cura, fogo, enfraquecimento e gelo.
+			}
+
+			ShivaAshes_ChainBlast: {
+				Name: Explosão em cadeia
+				Description: Acertos disparam energia contra até três inimigos próximos.
+			}
+
+			HecateLantern_CompanionSupport: {
+				Name: Suporte espiritual
+				Description: Espíritos curam 3 de vida a cada 3 s.
+			}
+
+			OsirisAnkh_BarrierPool: {
+				Name: Barreira finita
+				Description: Fora de combate, cria reserva de 15% da vida máxima por até 10 s; recarga de 15 s.
+			}
+
+			KitsuneScroll_FoxEvolution: {
+				Name: Evolução da raposa
+				Description: A raposa cresce com a variedade de criaturas derrotadas.
+			}
+
+			OuroborosRing_ResetChance: {
+				Name: Ciclo de Ouroboros
+				Description: Pode reduzir pela metade uma recarga ofensiva ativa; nunca reinicia ressurreições ou a si próprio.
+			}
+
+			DioscuriBond_SharedBuffs: {
+				Name: Graças compartilhadas
+				Description: Compartilha buffs vanilla temporários elegíveis com o parceiro consentido próximo.
+			}
+
+			MoiraiSpindle_FortuneProc: {
+				Name: Fios do destino
+				Description: Durante combate, concede breves bênçãos aleatórias de sorte ou dano.
+			}
+
+			PandoraBox_PandoraVariant: {
+				Name: Destino de Pandora
+				Description: Cada caixa criada recebe uma das quatro bênçãos acompanhadas de maldição; variante preservada no item.
+			}
+
+			KairosHourglass_TemporalCharge: {
+				Name: Carga de Kairos
+				Description: Combate acumula até cinco segundos de cargas; acelera recargas ofensivas elegíveis e ajuda a regenerar mana.
+			}
+
+			TsukumogamiArmor_ArmorAssimilation: {
+				Name: Assimilação de armaduras
+				Description: Botão direito consome armaduras com confirmação e registra seus dados. Ative até uma peça por posição; transfere defesa, hooks de equipamento e bônus do conjunto selecionado.
+			}
+
+			TsukumogamiSword_WeaponAssimilation: {
+				Name: Assimilação de armas
+				Description: Botão direito consome armas com confirmação; selecione até três memórias. Acertos geram ecos de dano reduzido, com custo de mana/munição e limite de projéteis.
+			}
+		}
+
+		UI: {
+			Open: Relíquias
+			Title: Efeitos passivos — Mythic Relics
+			Search: Pesquisar relíquia ou efeito...
+			EnableVisible: Ativar exibidos
+			DisableVisible: Desativar exibidos
+			Defaults: Restaurar padrões
+			EquippedOnly: Somente equipados
+			AllRelics: Todas as relíquias
+			All: Todas as categorias
+			Defense: Defesa
+			Movement: Movimento
+			Utility: Utilidade
+			Magic: Magia
+			Visuals: Visuais
+			Particles: Partículas
+			Sounds: Sons
+			ServerDisabled: Desativado no servidor
+			Origins: Origens:
+			NoEffects: Nenhum efeito corresponde ao filtro.
+			Status: Fênix: {0} s  |  Gigante: {1} s  |  Barreira: {2}
+			MenuHint: Configure os efeitos no botão Relíquias do inventário.
+			Combat: Combate
+			Summoning: Invocação
+			Special: Especiais
+			Tier1: Após Olho de Cthulhu
+			Tier2: Após Esqueletron
+			Tier3: Hardmode
+			Tier4: Após os três chefes mecânicos
+			Tier5: Após Plantera
+			Tier6: Após Moon Lord
+			EvilBars: Barras de Demonita ou Carmim
+			MythrilBars: Barras de Mithril ou Oricalco
+			MorphTitle: Bestiário da Metamorfose
+			MorphNote: A forma é aplicada automaticamente ao equipar a Coroa de Loki.
+			LockedMorph: Derrote esta criatura para desbloquear
+			BondTitle: Vínculo Divino
+			NoBond: Nenhum vínculo
+			BondCurrent: Vinculado a:
+			AcceptBond: Aceitar vínculo de
+			OfferBond: Solicitar vínculo com
+			CancelBond: Cancelar vínculo/solicitação
+			AnantaSlot: Ananta — slot adicional {0}
+
+			Workbench: {
+				Hermes: Correio dos Deuses
+				Arsenal: Arsenal de Gilgamesh
+				Forge: Forja dos Olhos Dourados
+				Seshat: Inscrições de Seshat
+				Armor: Memórias da Armadura Viva
+				Weapon: Memórias da Espada Viva
+				Legion: Legião do Tártaro
+				Mining: Escavação de Brokk
+				Inventory: Selecione um espaço do inventário
+				Empty: Vazio
+				Ready: Pronto
+				Success: Operação concluída
+				Denied: Relíquia ausente ou efeito desativado
+				Stale: Conteúdo alterado; tente novamente
+				InvalidItem: Seleção inválida; confira item e destino
+				TooLarge: Dados excedem o limite do cofre
+				Incompatible: Modificador incompatível
+				NoMoney: Moedas insuficientes no inventário ou sem espaço para troco
+				Maximum: Limite atingido
+				AlreadyKnown: Este equipamento já foi assimilado
+				Retry: Sem resposta; abra novamente para sincronizar
+				Deposit: Depositar
+				Withdraw: Retirar
+				Toggle: Ativar/desativar
+				Mode: Comportamento
+				Mode0: Automático
+				Mode1: Ao atacar
+				Mode2: Melee
+				Mode3: Ranged
+				Mode4: Mágico
+				Price: Custo:
+				Copper: cobre
+				Reforge: Aplicar modificador
+				Upgrade: Aprimorar equipamento
+				UpgradeNote: Até +10 · armas: dano · armaduras: defesa
+				Level: Nível
+				Assimilate: Assimilar item selecionado…
+				ConfirmDestroy: CONFIRMAR: consumir e registrar item
+				AssimilateNote: A assimilação consome o item. Memórias são persistentes neste mundo.
+				LegionSlot: Configurar aliado
+				Width: Largura
+				Height: Altura
+				Area: Mineração em área
+				Veins: Escavar veios
+				Limit: Limite de blocos
+				MiningNote: Clique para alterar. A picareta e a proteção do mundo são respeitadas.
+			}
+
+			InscriptionLevel: Inscrição de Seshat +{0}
+			EnemyAnalysis: "{0} · Vida {1}/{2} · Defesa {3} · {4} blocos"
+		}
+
+		Configs: {
+			RelicConfig: {
+				DisplayName: Mythic Relics — regras do servidor
+
+				GiantHeartEnabled: {
+					Label: Habilitar Gigante
+					Tooltip: Permite os efeitos desta relíquia no servidor.
+				}
+
+				HermesEnabled: {
+					Label: Habilitar Hermes
+					Tooltip: Permite os efeitos desta relíquia no servidor.
+				}
+
+				NjordEnabled: {
+					Label: Habilitar Njord
+					Tooltip: Permite os efeitos desta relíquia no servidor.
+				}
+
+				MerlinEnabled: {
+					Label: Habilitar Merlin
+					Tooltip: Permite os efeitos desta relíquia no servidor.
+				}
+
+				HerculesEnabled: {
+					Label: Habilitar Hércules
+					Tooltip: Permite os efeitos desta relíquia no servidor.
+				}
+
+				PhoenixEnabled: {
+					Label: Habilitar Fênix
+					Tooltip: Permite os efeitos desta relíquia no servidor.
+				}
+
+				BaldurEnabled: {
+					Label: Habilitar Baldur
+					Tooltip: Permite os efeitos desta relíquia no servidor.
+				}
+
+				DisabledEffects: {
+					Label: Efeitos desativados
+					Tooltip: Identificadores individuais dos efeitos. Consulte ABILITY_CATALOG.md.
+				}
+
+				CatalogRelicsEnabled: {
+					Label: Habilitar as novas relíquias
+					Tooltip: Permite os efeitos das 102 relíquias adicionais.
+				}
+
+				DisabledRelics: {
+					Label: Relíquias desativadas
+					Tooltip: Nomes internos das relíquias bloqueadas pelo servidor.
+				}
+			}
+		}
+
+		Buffs: {
+			DivineExposure: {
+				DisplayName: Exposição divina
+				Description: Recebe 10% mais dano.
+			}
+
+			RelicBleeding: {
+				DisplayName: Sangramento mítico
+				Description: Perde vida continuamente.
+			}
+		}
+
+		Projectiles: {
+			RelicBolt.DisplayName: Poder de relíquia
+			RelicCompanion.DisplayName: Companheiro mítico
+		}
+	}
+}

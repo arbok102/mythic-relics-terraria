@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TMLPath Condition="'$(TMLPath)' == ''">E:\jogos\steamapps\common\tModLoader</TMLPath></PropertyGroup>
+  <Import Project="$(TMLPath)/tMLMod.targets" />
+  <PropertyGroup><TargetFramework>net8.0</TargetFramework><LangVersion>12.0</LangVersion><AssemblyName>MythicRelicsTerraria</AssemblyName></PropertyGroup>
+</Project>

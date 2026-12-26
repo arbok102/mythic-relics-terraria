@@ -1,0 +1,29 @@
+# Limitações da versão 0.3.0
+
+Os 109 itens possuem receitas e efeitos. As dez interfaces estão implementadas, incluindo as oito
+ausentes na versão 0.2.0. Isto ainda é uma versão de desenvolvimento, com diferenças em relação
+ao planejamento completo:
+
+- O arsenal e a espada viva reproduzem projéteis compatíveis e atributos das armas. Armas
+  canalizadas, sentries, minions e projéteis que dependem de estados especiais usam um adaptador.
+  Não há garantia de reprodução integral de hooks e ataques de qualquer outro mod.
+- Legião e metamorfose usam aparência e traços adaptados. Não copiam toda a IA e todas as
+  habilidades naturais de cada NPC. A colisão da metamorfose continua sendo a do jogador.
+- A armadura viva aplica benefícios de equipamento e o conjunto selecionado pelas APIs nativas.
+  Sets de outros mods que dependem de inventário, estados particulares ou ordem de hooks precisam
+  de validação individual. Até três peças e três memórias de armas podem ficar ativas.
+- Alguns poderes descritos no planejamento usam variantes simplificadas, incluindo papéis de
+  companheiros, evolução da raposa, vínculos e interações elementais. Os tooltips descrevem a
+  implementação atual. Não há paridade completa com todos os poderes narrativos do documento inicial.
+- Reflexão e desaceleração afetam uma whitelist de flechas hostis. Eros guia flechas vanilla elegíveis.
+- Texturas, receitas e balanceamento são provisórios. Fusões, as 18 Autoridades, Primordiais,
+  Onipotência e compatibilidades específicas com outros mods continuam planejadas.
+- Interfaces e Ananta ainda precisam de testes gráficos em resoluções diferentes, troca de loadout,
+  controle e multiplayer com dois clientes. As verificações headless exercitam APIs e transações,
+  sem provar ausência de problemas em partidas reais.
+- Cofres e memórias pertencem ao mundo e à identidade salva do personagem. Não são transferidos
+  automaticamente para outro mundo. UUIDs não autenticam clientes modificados.
+- Os limites de tamanho dos cofres podem recusar itens com dados excepcionalmente grandes.
+  Moedas de bancos e moedas de outros mods não pagam reforja/inscrições.
+- Alterações posteriores ao último salvamento podem ser perdidas após um crash, como no jogo base.
+- Não há áudio próprio. Efeitos sonoros/musicais descritos nos nomes são ondas visuais e dano/suporte.

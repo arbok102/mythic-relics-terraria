@@ -1,0 +1,2421 @@
+[
+  {
+    "number": 1,
+    "id": "HermesBoots",
+    "tier": 1,
+    "icon": "HermesBoots",
+    "rules": [
+      {
+        "kind": "SharedStorage",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "id": "SleipnirFootsteps",
+    "tier": 1,
+    "icon": "CloudinaBottle",
+    "rules": [
+      {
+        "kind": "ExtraJumps",
+        "value": 2,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "AirSpeed",
+        "value": 0.3,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "JumpBoost",
+        "value": 0.2,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "WallSlide",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "FallImmunity",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "LandingShot",
+        "value": 28,
+        "interval": 90,
+        "element": "Earth"
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "id": "SusanooSandals",
+    "tier": 2,
+    "icon": "LightningBoots",
+    "rules": [
+      {
+        "kind": "MoveSpeed",
+        "value": 0.15,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "RunShot",
+        "value": 24,
+        "interval": 60,
+        "element": "Wind"
+      },
+      {
+        "kind": "Reflect",
+        "value": 1,
+        "interval": 120,
+        "element": "Wind"
+      },
+      {
+        "kind": "LightningStack",
+        "value": 40,
+        "interval": 5,
+        "element": "Lightning"
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "id": "NezhaWheels",
+    "tier": 3,
+    "icon": "FlameWings",
+    "rules": [
+      {
+        "kind": "MoveSpeed",
+        "value": 0.25,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "RunShot",
+        "value": 32,
+        "interval": 45,
+        "element": "Fire"
+      },
+      {
+        "kind": "FlyShot",
+        "value": 30,
+        "interval": 60,
+        "element": "Fire"
+      },
+      {
+        "kind": "LandingShot",
+        "value": 42,
+        "interval": 120,
+        "element": "Fire"
+      },
+      {
+        "kind": "FireImmunity",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "FlameTrail",
+        "value": 28,
+        "interval": 30,
+        "element": "Fire"
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "id": "IcarusWings",
+    "tier": 2,
+    "icon": "AngelWings",
+    "rules": [
+      {
+        "kind": "Wings",
+        "value": 150,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "AirSpeed",
+        "value": 0.15,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "FallImmunity",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "FlyShot",
+        "value": 22,
+        "interval": 60,
+        "element": "Light"
+      },
+      {
+        "kind": "Glide",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "id": "ReinforcedIcarusWings",
+    "tier": 6,
+    "icon": "AngelWings",
+    "rules": [
+      {
+        "kind": "InfiniteWings",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "AirSpeed",
+        "value": 0.4,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "JumpBoost",
+        "value": 0.5,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "FallImmunity",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "FlyShot",
+        "value": 60,
+        "interval": 35,
+        "element": "Light"
+      },
+      {
+        "kind": "Reflect",
+        "value": 1,
+        "interval": 120,
+        "element": "Wind"
+      },
+      {
+        "kind": "VerticalFlight",
+        "value": 0.5,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "id": "AriadneThread",
+    "tier": 3,
+    "icon": "MagicMirror",
+    "rules": [
+      {
+        "kind": "SafeReturn",
+        "value": 0.2,
+        "interval": 10800,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "id": "NjordRing",
+    "tier": 1,
+    "icon": "FallenStar",
+    "rules": [
+      {
+        "kind": "UnderwaterMining",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "id": "WukongSash",
+    "tier": 2,
+    "icon": "TitanGlove",
+    "rules": [
+      {
+        "kind": "MeleeSize",
+        "value": 0.25,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "MeleeSpeed",
+        "value": 0.1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "MoveSpeed",
+        "value": 0.1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "HitShot",
+        "value": 18,
+        "interval": 90,
+        "element": "Illusion"
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "id": "GaneshaBelt",
+    "tier": 2,
+    "icon": "AnkhCharm",
+    "rules": [
+      {
+        "kind": "KnockbackImmunity",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "Purify",
+        "value": 1,
+        "interval": 300,
+        "element": "Arcane"
+      },
+      {
+        "kind": "ControlImmunity",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "PurityWard",
+        "value": 120,
+        "interval": 180,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 11,
+    "id": "BrokkBracelet",
+    "tier": 1,
+    "icon": "MiningHelmet",
+    "rules": [
+      {
+        "kind": "MiningSpeed",
+        "value": 0.25,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "Reach",
+        "value": 3,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "AreaMining",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 12,
+    "id": "SindriBracelet",
+    "tier": 1,
+    "icon": "MetalDetector",
+    "rules": [
+      {
+        "kind": "TreasureSight",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "OreBonus",
+        "value": 0.15,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 13,
+    "id": "HephaestusGloves",
+    "tier": 2,
+    "icon": "FireGauntlet",
+    "rules": [
+      {
+        "kind": "ReforgeDiscount",
+        "value": 0.2,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "AmmoEconomy",
+        "value": 0.15,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "ConsumeEconomy",
+        "value": 0.15,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "CraftEconomy",
+        "value": 0.1,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 14,
+    "id": "MagnesHeart",
+    "tier": 1,
+    "icon": "TreasureMagnet",
+    "rules": [
+      {
+        "kind": "PickupRange",
+        "value": 480,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 15,
+    "id": "MidasCrown",
+    "tier": 2,
+    "icon": "GoldCrown",
+    "rules": [
+      {
+        "kind": "CoinValue",
+        "value": 0.3,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "DebuffHit",
+        "value": 1,
+        "interval": 0,
+        "element": "Midas"
+      }
+    ]
+  },
+  {
+    "number": 16,
+    "id": "DemeterRing",
+    "tier": 1,
+    "icon": "StaffofRegrowth",
+    "rules": [
+      {
+        "kind": "HerbHarvest",
+        "value": 1,
+        "interval": 120,
+        "element": "Arcane"
+      },
+      {
+        "kind": "HerbYield",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "HerbGrowth",
+        "value": 1,
+        "interval": 300,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 17,
+    "id": "FreyaNecklace",
+    "tier": 1,
+    "icon": "AnglerEarring",
+    "rules": [
+      {
+        "kind": "Discount",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "FishingPower",
+        "value": 15,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "FishingBonus",
+        "value": 0.2,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 18,
+    "id": "LakshmiLotus",
+    "tier": 2,
+    "icon": "LuckyHorseshoe",
+    "rules": [
+      {
+        "kind": "Luck",
+        "value": 0.2,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "OreBonus",
+        "value": 0.1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "ResourceLuck",
+        "value": 0.1,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 19,
+    "id": "LonoSeed",
+    "tier": 1,
+    "icon": "StaffofRegrowth",
+    "rules": [
+      {
+        "kind": "CropHealing",
+        "value": 5,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "HealAura",
+        "value": 2,
+        "interval": 180,
+        "element": "Arcane"
+      },
+      {
+        "kind": "CropProvision",
+        "value": 1,
+        "interval": 180,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 20,
+    "id": "InariMantle",
+    "tier": 2,
+    "icon": "FoxMask",
+    "rules": [
+      {
+        "kind": "Collector",
+        "value": 480,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "HerbHarvest",
+        "value": 1,
+        "interval": 180,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 21,
+    "id": "FlamingGoldenEyes",
+    "tier": 4,
+    "icon": "DiscountCard",
+    "rules": [
+      {
+        "kind": "ReforgeDiscount",
+        "value": 0.3,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "ControlledReforge",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 22,
+    "id": "SeshatSeal",
+    "tier": 4,
+    "icon": "SorcererEmblem",
+    "rules": [
+      {
+        "kind": "PrefixPower",
+        "value": 0.08,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "ReforgeDiscount",
+        "value": 0.1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "Inscription",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 23,
+    "id": "HeimdallEye",
+    "tier": 1,
+    "icon": "LifeformAnalyzer",
+    "rules": [
+      {
+        "kind": "CreatureSight",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "EnemyAnalysis",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 24,
+    "id": "ApolloEye",
+    "tier": 2,
+    "icon": "ShinePotion",
+    "rules": [
+      {
+        "kind": "Light",
+        "value": 1.5,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "NightVision",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "PeriodicShot",
+        "value": 25,
+        "interval": 90,
+        "element": "Light"
+      }
+    ]
+  },
+  {
+    "number": 25,
+    "id": "HorusEye",
+    "tier": 2,
+    "icon": "SpelunkerPotion",
+    "rules": [
+      {
+        "kind": "TreasureSight",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "TrapSight",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 26,
+    "id": "ThothMonocle",
+    "tier": 3,
+    "icon": "CellPhone",
+    "rules": [
+      {
+        "kind": "Information",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "BuffDuration",
+        "value": 0.25,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "EnemyAnalysis",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 27,
+    "id": "OdinVision",
+    "tier": 4,
+    "icon": "RifleScope",
+    "rules": [
+      {
+        "kind": "ExposeMark",
+        "value": 0.1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "EnemyAnalysis",
+        "value": 2,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 28,
+    "id": "GiantHeart",
+    "tier": 1,
+    "icon": "FallenStar",
+    "rules": []
+  },
+  {
+    "number": 29,
+    "id": "PhoenixFeather",
+    "tier": 1,
+    "icon": "FallenStar",
+    "rules": [
+      {
+        "kind": "ResurrectionBlast",
+        "value": 100,
+        "interval": 0,
+        "element": "Fire"
+      }
+    ]
+  },
+  {
+    "number": 30,
+    "id": "AthenaAegis",
+    "tier": 3,
+    "icon": "CobaltShield",
+    "rules": [
+      {
+        "kind": "Block",
+        "value": 0.15,
+        "interval": 90,
+        "element": "Arcane"
+      },
+      {
+        "kind": "Reflect",
+        "value": 1,
+        "interval": 120,
+        "element": "Light"
+      },
+      {
+        "kind": "CounterPower",
+        "value": 0.2,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 31,
+    "id": "SphinxNemesis",
+    "tier": 3,
+    "icon": "AnkhShield",
+    "rules": [
+      {
+        "kind": "DiversityWard",
+        "value": 0.15,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "ReactiveShot",
+        "value": 28,
+        "interval": 120,
+        "element": "Arcane"
+      },
+      {
+        "kind": "RuneBarrier",
+        "value": 0.15,
+        "interval": 300,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 32,
+    "id": "NuwaStone",
+    "tier": 3,
+    "icon": "FrozenTurtleShell",
+    "rules": [
+      {
+        "kind": "RestWard",
+        "value": 0.15,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "RestRegeneration",
+        "value": 6,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "FireImmunity",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "BarrierPool",
+        "value": 0.15,
+        "interval": 600,
+        "element": "Arcane"
+      },
+      {
+        "kind": "ElementResistance",
+        "value": 0.15,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 33,
+    "id": "IsisTear",
+    "tier": 2,
+    "icon": "BandofRegeneration",
+    "rules": [
+      {
+        "kind": "HealBoost",
+        "value": 0.2,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "LifeRegen",
+        "value": 2,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "Purify",
+        "value": 1,
+        "interval": 480,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 34,
+    "id": "HerculesCuirass",
+    "tier": 1,
+    "icon": "FallenStar",
+    "rules": [
+      {
+        "kind": "HitShot",
+        "value": 45,
+        "interval": 90,
+        "element": "Earth"
+      }
+    ]
+  },
+  {
+    "number": 35,
+    "id": "GuanYuBreastplate",
+    "tier": 3,
+    "icon": "PaladinsShield",
+    "rules": [
+      {
+        "kind": "Block",
+        "value": 0.12,
+        "interval": 90,
+        "element": "Arcane"
+      },
+      {
+        "kind": "CounterPower",
+        "value": 0.25,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "ReactiveShot",
+        "value": 38,
+        "interval": 90,
+        "element": "Earth"
+      }
+    ]
+  },
+  {
+    "number": 36,
+    "id": "VishnuConch",
+    "tier": 3,
+    "icon": "PaladinsShield",
+    "rules": [
+      {
+        "kind": "DamageResistance",
+        "value": 0.08,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "HealAura",
+        "value": 4,
+        "interval": 120,
+        "element": "Arcane"
+      },
+      {
+        "kind": "AllyWard",
+        "value": 0.08,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 37,
+    "id": "IshtarAmulet",
+    "tier": 3,
+    "icon": "StarVeil",
+    "rules": [
+      {
+        "kind": "ReactiveShot",
+        "value": 35,
+        "interval": 90,
+        "element": "Star"
+      },
+      {
+        "kind": "RestWard",
+        "value": 0.1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "BarrierPool",
+        "value": 0.12,
+        "interval": 480,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 38,
+    "id": "EreshkigalMantle",
+    "tier": 4,
+    "icon": "SpectreMask",
+    "rules": [
+      {
+        "kind": "SoulGuard",
+        "value": 4,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "HealOnKill",
+        "value": 3,
+        "interval": 120,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 39,
+    "id": "KhepriScarab",
+    "tier": 3,
+    "icon": "HerculesBeetle",
+    "rules": [
+      {
+        "kind": "Companions",
+        "value": 1,
+        "interval": 75,
+        "element": "Earth"
+      },
+      {
+        "kind": "Dodge",
+        "value": 0.1,
+        "interval": 240,
+        "element": "Arcane"
+      },
+      {
+        "kind": "EmergencyWard",
+        "value": 0.15,
+        "interval": 1800,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 40,
+    "id": "BaldurShield",
+    "tier": 1,
+    "icon": "FallenStar",
+    "rules": [
+      {
+        "kind": "HeavyGuard",
+        "value": 0.25,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "DebuffResistance",
+        "value": 0.3,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 41,
+    "id": "AmaterasuMirror",
+    "tier": 4,
+    "icon": "MagicMirror",
+    "rules": [
+      {
+        "kind": "Reflect",
+        "value": 1,
+        "interval": 90,
+        "element": "Light"
+      },
+      {
+        "kind": "ReactiveShot",
+        "value": 40,
+        "interval": 120,
+        "element": "Light"
+      }
+    ]
+  },
+  {
+    "number": 42,
+    "id": "TezcatlipocaMirror",
+    "tier": 3,
+    "icon": "BlackBelt",
+    "rules": [
+      {
+        "kind": "Dodge",
+        "value": 0.1,
+        "interval": 180,
+        "element": "Arcane"
+      },
+      {
+        "kind": "HitShot",
+        "value": 24,
+        "interval": 120,
+        "element": "Illusion"
+      }
+    ]
+  },
+  {
+    "number": 43,
+    "id": "SekhmetJewel",
+    "tier": 3,
+    "icon": "CharmofMyths",
+    "rules": [
+      {
+        "kind": "LifeSteal",
+        "value": 2,
+        "interval": 120,
+        "element": "Arcane"
+      },
+      {
+        "kind": "HitShot",
+        "value": 25,
+        "interval": 90,
+        "element": "Blood"
+      },
+      {
+        "kind": "HealOnKill",
+        "value": 3,
+        "interval": 120,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 44,
+    "id": "FenrirFang",
+    "tier": 2,
+    "icon": "SharkToothNecklace",
+    "rules": [
+      {
+        "kind": "MeleeDamage",
+        "value": 0.12,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "DebuffHit",
+        "value": 1,
+        "interval": 0,
+        "element": "Blood"
+      },
+      {
+        "kind": "HitShot",
+        "value": 25,
+        "interval": 80,
+        "element": "Blood"
+      }
+    ]
+  },
+  {
+    "number": 45,
+    "id": "CerberusWrath",
+    "tier": 3,
+    "icon": "ImpStaff",
+    "rules": [
+      {
+        "kind": "Companions",
+        "value": 3,
+        "interval": 75,
+        "element": "Blood"
+      }
+    ]
+  },
+  {
+    "number": 46,
+    "id": "KaliHands",
+    "tier": 3,
+    "icon": "PowerGlove",
+    "rules": [
+      {
+        "kind": "MeleeSpeed",
+        "value": 0.15,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "ComboPower",
+        "value": 0.12,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "HitShot",
+        "value": 28,
+        "interval": 60,
+        "element": "Illusion"
+      }
+    ]
+  },
+  {
+    "number": 47,
+    "id": "MauiBracelet",
+    "tier": 2,
+    "icon": "GrapplingHook",
+    "rules": [
+      {
+        "kind": "Pull",
+        "value": 0.6,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "ArmorPenetration",
+        "value": 6,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "HitShot",
+        "value": 22,
+        "interval": 90,
+        "element": "Earth"
+      },
+      {
+        "kind": "HeavyTarget",
+        "value": 0.15,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 48,
+    "id": "CuchulainnHelm",
+    "tier": 3,
+    "icon": "BerserkerGlove",
+    "rules": [
+      {
+        "kind": "LowLifeFrenzy",
+        "value": 0.3,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 49,
+    "id": "AresBanner",
+    "tier": 3,
+    "icon": "WarriorEmblem",
+    "rules": [
+      {
+        "kind": "CrowdPower",
+        "value": 0.04,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "KillPower",
+        "value": 0.15,
+        "interval": 300,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 50,
+    "id": "ThorBelt",
+    "tier": 3,
+    "icon": "PowerGlove",
+    "rules": [
+      {
+        "kind": "CritShot",
+        "value": 40,
+        "interval": 60,
+        "element": "Lightning"
+      }
+    ]
+  },
+  {
+    "number": 51,
+    "id": "SobekBelt",
+    "tier": 3,
+    "icon": "NeptunesShell",
+    "rules": [
+      {
+        "kind": "PeriodicShot",
+        "value": 35,
+        "interval": 80,
+        "element": "Water"
+      },
+      {
+        "kind": "WaterMove",
+        "value": 0.2,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 52,
+    "id": "LughInsignia",
+    "tier": 3,
+    "icon": "AvengerEmblem",
+    "rules": [
+      {
+        "kind": "ComboPower",
+        "value": 0.12,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "Crit",
+        "value": 6,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "ArmorPenetration",
+        "value": 8,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "HitShot",
+        "value": 30,
+        "interval": 120,
+        "element": "Light"
+      }
+    ]
+  },
+  {
+    "number": 53,
+    "id": "TlaltecuhtliHeart",
+    "tier": 4,
+    "icon": "GolemFist",
+    "rules": [
+      {
+        "kind": "LandingShot",
+        "value": 60,
+        "interval": 120,
+        "element": "Earth"
+      },
+      {
+        "kind": "HitShot",
+        "value": 38,
+        "interval": 120,
+        "element": "Earth"
+      }
+    ]
+  },
+  {
+    "number": 54,
+    "id": "MerlinRobe",
+    "tier": 1,
+    "icon": "FallenStar",
+    "rules": [
+      {
+        "kind": "PeriodicShot",
+        "value": 32,
+        "interval": 90,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 55,
+    "id": "EnkiSeal",
+    "tier": 3,
+    "icon": "ManaRegenerationBand",
+    "rules": [
+      {
+        "kind": "ManaRegen",
+        "value": 6,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "TemporalRate",
+        "value": 0.15,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "ManaRecoveryShot",
+        "value": 30,
+        "interval": 90,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 56,
+    "id": "ZeusNecklace",
+    "tier": 3,
+    "icon": "NimbusRod",
+    "rules": [
+      {
+        "kind": "HitShot",
+        "value": 35,
+        "interval": 75,
+        "element": "Lightning"
+      },
+      {
+        "kind": "PeriodicShot",
+        "value": 30,
+        "interval": 120,
+        "element": "Lightning"
+      },
+      {
+        "kind": "ChainLightning",
+        "value": 30,
+        "interval": 90,
+        "element": "Lightning"
+      }
+    ]
+  },
+  {
+    "number": 57,
+    "id": "PoseidonFragment",
+    "tier": 3,
+    "icon": "Trident",
+    "rules": [
+      {
+        "kind": "HitShot",
+        "value": 35,
+        "interval": 90,
+        "element": "Water"
+      },
+      {
+        "kind": "PeriodicShot",
+        "value": 30,
+        "interval": 150,
+        "element": "Water"
+      }
+    ]
+  },
+  {
+    "number": 58,
+    "id": "RaEye",
+    "tier": 4,
+    "icon": "EyeoftheGolem",
+    "rules": [
+      {
+        "kind": "Companions",
+        "value": 1,
+        "interval": 60,
+        "element": "Light"
+      },
+      {
+        "kind": "DebuffHit",
+        "value": 1,
+        "interval": 0,
+        "element": "Fire"
+      }
+    ]
+  },
+  {
+    "number": 59,
+    "id": "DiachronicBracelet",
+    "tier": 4,
+    "icon": "FireGauntlet",
+    "rules": [
+      {
+        "kind": "DelayedBlast",
+        "value": 45,
+        "interval": 90,
+        "element": "Fire"
+      }
+    ]
+  },
+  {
+    "number": 60,
+    "id": "ChangeRing",
+    "tier": 3,
+    "icon": "MoonCharm",
+    "rules": [
+      {
+        "kind": "NightPower",
+        "value": 0.15,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "PeriodicShot",
+        "value": 32,
+        "interval": 90,
+        "element": "Moon"
+      }
+    ]
+  },
+  {
+    "number": 61,
+    "id": "BrigidRing",
+    "tier": 3,
+    "icon": "CharmofMyths",
+    "rules": [
+      {
+        "kind": "HealBoost",
+        "value": 0.15,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "HealingPower",
+        "value": 0.12,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "PeriodicShot",
+        "value": 25,
+        "interval": 150,
+        "element": "Fire"
+      }
+    ]
+  },
+  {
+    "number": 62,
+    "id": "TlalocBracelet",
+    "tier": 3,
+    "icon": "NimbusRod",
+    "rules": [
+      {
+        "kind": "PeriodicShot",
+        "value": 35,
+        "interval": 75,
+        "element": "Rain"
+      },
+      {
+        "kind": "RainPower",
+        "value": 0.15,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 63,
+    "id": "QuetzalcoatlNecklace",
+    "tier": 3,
+    "icon": "SkyFracture",
+    "rules": [
+      {
+        "kind": "HitShot",
+        "value": 35,
+        "interval": 90,
+        "element": "Wind"
+      },
+      {
+        "kind": "PeriodicShot",
+        "value": 25,
+        "interval": 120,
+        "element": "Wind"
+      }
+    ]
+  },
+  {
+    "number": 64,
+    "id": "RaijinCrown",
+    "tier": 4,
+    "icon": "ThunderStaff",
+    "rules": [
+      {
+        "kind": "ChargeAttack",
+        "value": 65,
+        "interval": 10,
+        "element": "Lightning"
+      },
+      {
+        "kind": "ChainLightning",
+        "value": 40,
+        "interval": 120,
+        "element": "Lightning"
+      }
+    ]
+  },
+  {
+    "number": 65,
+    "id": "HuitzilopochtliTotem",
+    "tier": 4,
+    "icon": "SunStone",
+    "rules": [
+      {
+        "kind": "Companions",
+        "value": 2,
+        "interval": 60,
+        "element": "Fire"
+      },
+      {
+        "kind": "Light",
+        "value": 1.2,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 66,
+    "id": "DagdaHarp",
+    "tier": 3,
+    "icon": "Harp",
+    "rules": [
+      {
+        "kind": "Seasons",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "PeriodicShot",
+        "value": 28,
+        "interval": 120,
+        "element": "Season"
+      },
+      {
+        "kind": "SeasonAura",
+        "value": 1,
+        "interval": 120,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 67,
+    "id": "ShivaAshes",
+    "tier": 5,
+    "icon": "InfernoFork",
+    "rules": [
+      {
+        "kind": "DelayedBlast",
+        "value": 60,
+        "interval": 90,
+        "element": "Arcane"
+      },
+      {
+        "kind": "KillShot",
+        "value": 45,
+        "interval": 90,
+        "element": "Arcane"
+      },
+      {
+        "kind": "ChainBlast",
+        "value": 45,
+        "interval": 90,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 68,
+    "id": "PeleHeart",
+    "tier": 3,
+    "icon": "LavaCharm",
+    "rules": [
+      {
+        "kind": "LavaImmunity",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "FireImmunity",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "LandingShot",
+        "value": 45,
+        "interval": 90,
+        "element": "Fire"
+      },
+      {
+        "kind": "PeriodicShot",
+        "value": 30,
+        "interval": 120,
+        "element": "Fire"
+      }
+    ]
+  },
+  {
+    "number": 69,
+    "id": "KanaloaConch",
+    "tier": 4,
+    "icon": "NeptunesShell",
+    "rules": [
+      {
+        "kind": "Companions",
+        "value": 2,
+        "interval": 75,
+        "element": "Water"
+      },
+      {
+        "kind": "Reflect",
+        "value": 1,
+        "interval": 180,
+        "element": "Water"
+      }
+    ]
+  },
+  {
+    "number": 70,
+    "id": "KaneSpring",
+    "tier": 3,
+    "icon": "LifeCrystal",
+    "rules": [
+      {
+        "kind": "HealAura",
+        "value": 6,
+        "interval": 180,
+        "element": "Arcane"
+      },
+      {
+        "kind": "ManaAura",
+        "value": 8,
+        "interval": 180,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 71,
+    "id": "ShamashCrown",
+    "tier": 4,
+    "icon": "SunStone",
+    "rules": [
+      {
+        "kind": "ExposeMark",
+        "value": 0.1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "HitShot",
+        "value": 45,
+        "interval": 90,
+        "element": "Light"
+      }
+    ]
+  },
+  {
+    "number": 72,
+    "id": "HadesRing",
+    "tier": 2,
+    "icon": "SummonerEmblem",
+    "rules": [
+      {
+        "kind": "Minions",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "SummonDamage",
+        "value": 0.1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "KillShot",
+        "value": 25,
+        "interval": 90,
+        "element": "Soul"
+      }
+    ]
+  },
+  {
+    "number": 73,
+    "id": "AnubisMask",
+    "tier": 3,
+    "icon": "PygmyNecklace",
+    "rules": [
+      {
+        "kind": "Companions",
+        "value": 1,
+        "interval": 60,
+        "element": "Soul"
+      },
+      {
+        "kind": "SoulGuard",
+        "value": 3,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 74,
+    "id": "SolomonSeal",
+    "tier": 3,
+    "icon": "PygmyNecklace",
+    "rules": [
+      {
+        "kind": "Sentries",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "SummonDamage",
+        "value": 0.1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "Companions",
+        "value": 1,
+        "interval": 90,
+        "element": "Fire"
+      }
+    ]
+  },
+  {
+    "number": 75,
+    "id": "MorriganCloak",
+    "tier": 3,
+    "icon": "RavenStaff",
+    "rules": [
+      {
+        "kind": "KillShot",
+        "value": 35,
+        "interval": 60,
+        "element": "Soul"
+      },
+      {
+        "kind": "KillPower",
+        "value": 0.12,
+        "interval": 300,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 76,
+    "id": "Gjallarhorn",
+    "tier": 5,
+    "icon": "AvengerEmblem",
+    "rules": [
+      {
+        "kind": "Companions",
+        "value": 3,
+        "interval": 65,
+        "element": "Light"
+      }
+    ]
+  },
+  {
+    "number": 77,
+    "id": "HecateLantern",
+    "tier": 3,
+    "icon": "MagicLantern",
+    "rules": [
+      {
+        "kind": "Companions",
+        "value": 3,
+        "interval": 75,
+        "element": "Arcane"
+      },
+      {
+        "kind": "DamageResistance",
+        "value": 0.05,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "HealAura",
+        "value": 2,
+        "interval": 180,
+        "element": "Arcane"
+      },
+      {
+        "kind": "CompanionSupport",
+        "value": 3,
+        "interval": 180,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 78,
+    "id": "OsirisAnkh",
+    "tier": 4,
+    "icon": "AnkhCharm",
+    "rules": [
+      {
+        "kind": "Companions",
+        "value": 1,
+        "interval": 90,
+        "element": "Soul"
+      },
+      {
+        "kind": "DamageResistance",
+        "value": 0.1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "BarrierPool",
+        "value": 0.15,
+        "interval": 900,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 79,
+    "id": "KitsuneScroll",
+    "tier": 3,
+    "icon": "FoxMask",
+    "rules": [
+      {
+        "kind": "Companions",
+        "value": 2,
+        "interval": 75,
+        "element": "Frost"
+      },
+      {
+        "kind": "DebuffHit",
+        "value": 1,
+        "interval": 0,
+        "element": "Frost"
+      },
+      {
+        "kind": "FoxEvolution",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 80,
+    "id": "MonkeyKingGourd",
+    "tier": 4,
+    "icon": "MoonCharm",
+    "rules": [
+      {
+        "kind": "Companions",
+        "value": 3,
+        "interval": 90,
+        "element": "Illusion"
+      }
+    ]
+  },
+  {
+    "number": 81,
+    "id": "TartarusSeed",
+    "tier": 4,
+    "icon": "NecromanticScroll",
+    "rules": [
+      {
+        "kind": "CapturedLegion",
+        "value": 5,
+        "interval": 90,
+        "element": "Soul"
+      }
+    ]
+  },
+  {
+    "number": 82,
+    "id": "GilgameshBelt",
+    "tier": 5,
+    "icon": "DestroyerEmblem",
+    "rules": [
+      {
+        "kind": "ArsenalEcho",
+        "value": 0.35,
+        "interval": 60,
+        "element": "Light"
+      }
+    ]
+  },
+  {
+    "number": 83,
+    "id": "OuroborosRing",
+    "tier": 5,
+    "icon": "CharmofMyths",
+    "rules": [
+      {
+        "kind": "TemporalRate",
+        "value": 0.2,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "ResetChance",
+        "value": 0.08,
+        "interval": 300,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 84,
+    "id": "NyxCloak",
+    "tier": 3,
+    "icon": "BlackBelt",
+    "rules": [
+      {
+        "kind": "StillStealth",
+        "value": 0.2,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 85,
+    "id": "UzumeBell",
+    "tier": 3,
+    "icon": "Bell",
+    "rules": [
+      {
+        "kind": "Purify",
+        "value": 1,
+        "interval": 300,
+        "element": "Arcane"
+      },
+      {
+        "kind": "PeriodicShot",
+        "value": 28,
+        "interval": 150,
+        "element": "Sound"
+      }
+    ]
+  },
+  {
+    "number": 86,
+    "id": "AmaltheiaCornucopia",
+    "tier": 2,
+    "icon": "Bowl",
+    "rules": [
+      {
+        "kind": "Provision",
+        "value": 1,
+        "interval": 1800,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 87,
+    "id": "LokiCrown",
+    "tier": 4,
+    "icon": "KingSlimeBossBag",
+    "rules": [
+      {
+        "kind": "Morph",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 88,
+    "id": "CronosRing",
+    "tier": 5,
+    "icon": "GoldWatch",
+    "rules": [
+      {
+        "kind": "SlowProjectiles",
+        "value": 0.2,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "HitShot",
+        "value": 30,
+        "interval": 120,
+        "element": "Illusion"
+      }
+    ]
+  },
+  {
+    "number": 89,
+    "id": "AtumEssence",
+    "tier": 6,
+    "icon": "CelestialStone",
+    "rules": [
+      {
+        "kind": "Amplification",
+        "value": 0.1,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 90,
+    "id": "DioscuriBond",
+    "tier": 3,
+    "icon": "LifeCrystal",
+    "rules": [
+      {
+        "kind": "ConsentBond",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "SharedBuffs",
+        "value": 1,
+        "interval": 180,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 91,
+    "id": "ArtemisQuiver",
+    "tier": 3,
+    "icon": "MagicQuiver",
+    "rules": [
+      {
+        "kind": "RangedDamage",
+        "value": 0.12,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "AmmoEconomy",
+        "value": 0.2,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "ArrowShot",
+        "value": 25,
+        "interval": 60,
+        "element": "Moon"
+      }
+    ]
+  },
+  {
+    "number": 92,
+    "id": "ErosBow",
+    "tier": 3,
+    "icon": "MagicQuiver",
+    "rules": [
+      {
+        "kind": "HomingMark",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 93,
+    "id": "HouYiBow",
+    "tier": 4,
+    "icon": "MagicQuiver",
+    "rules": [
+      {
+        "kind": "ArrowShot",
+        "value": 45,
+        "interval": 60,
+        "element": "Light"
+      }
+    ]
+  },
+  {
+    "number": 94,
+    "id": "ArgosEye",
+    "tier": 4,
+    "icon": "EyeoftheGolem",
+    "rules": [
+      {
+        "kind": "Companions",
+        "value": 3,
+        "interval": 90,
+        "element": "Light"
+      }
+    ]
+  },
+  {
+    "number": 95,
+    "id": "MoiraiSpindle",
+    "tier": 4,
+    "icon": "LuckyHorseshoe",
+    "rules": [
+      {
+        "kind": "Luck",
+        "value": 0.1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "Crit",
+        "value": 6,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "Dodge",
+        "value": 0.06,
+        "interval": 240,
+        "element": "Arcane"
+      },
+      {
+        "kind": "FortuneProc",
+        "value": 1,
+        "interval": 180,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 96,
+    "id": "PandoraBox",
+    "tier": 4,
+    "icon": "Present",
+    "rules": [
+      {
+        "kind": "PandoraPower",
+        "value": 0.25,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "PandoraVariant",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 97,
+    "id": "PrometheusFlame",
+    "tier": 3,
+    "icon": "FireGauntlet",
+    "rules": [
+      {
+        "kind": "CombatFlame",
+        "value": 0.2,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "HitShot",
+        "value": 30,
+        "interval": 90,
+        "element": "Fire"
+      }
+    ]
+  },
+  {
+    "number": 98,
+    "id": "PrometheusChains",
+    "tier": 4,
+    "icon": "Chain",
+    "rules": [
+      {
+        "kind": "BindHit",
+        "value": 0.12,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "HitShot",
+        "value": 28,
+        "interval": 120,
+        "element": "Earth"
+      }
+    ]
+  },
+  {
+    "number": 99,
+    "id": "OrpheusLyre",
+    "tier": 4,
+    "icon": "Harp",
+    "rules": [
+      {
+        "kind": "PeriodicShot",
+        "value": 35,
+        "interval": 120,
+        "element": "Sound"
+      },
+      {
+        "kind": "HealAura",
+        "value": 4,
+        "interval": 180,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 100,
+    "id": "ThanatosScythe",
+    "tier": 5,
+    "icon": "DeathSickle",
+    "rules": [
+      {
+        "kind": "Execute",
+        "value": 0.1,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 101,
+    "id": "PersephoneVeil",
+    "tier": 4,
+    "icon": "SpectreMask",
+    "rules": [
+      {
+        "kind": "SeasonSpirits",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "PeriodicShot",
+        "value": 30,
+        "interval": 120,
+        "element": "Soul"
+      }
+    ]
+  },
+  {
+    "number": 102,
+    "id": "KairosHourglass",
+    "tier": 5,
+    "icon": "GoldWatch",
+    "rules": [
+      {
+        "kind": "TemporalRate",
+        "value": 0.15,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "TemporalCharge",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 103,
+    "id": "JormungandrFang",
+    "tier": 5,
+    "icon": "OpticStaff",
+    "rules": [
+      {
+        "kind": "Companions",
+        "value": 1,
+        "interval": 50,
+        "element": "Venom"
+      },
+      {
+        "kind": "HitShot",
+        "value": 45,
+        "interval": 120,
+        "element": "Venom"
+      }
+    ]
+  },
+  {
+    "number": 104,
+    "id": "LeviathanScales",
+    "tier": 5,
+    "icon": "NeptunesShell",
+    "rules": [
+      {
+        "kind": "DamageResistance",
+        "value": 0.08,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "WaterMove",
+        "value": 0.2,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "Companions",
+        "value": 2,
+        "interval": 120,
+        "element": "Water"
+      }
+    ]
+  },
+  {
+    "number": 105,
+    "id": "HolyGrail",
+    "tier": 5,
+    "icon": "BottledHoney",
+    "rules": [
+      {
+        "kind": "OverhealReserve",
+        "value": 0.5,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 106,
+    "id": "Ananta",
+    "tier": 5,
+    "icon": "CelestialStone",
+    "rules": [
+      {
+        "kind": "NativeSlots",
+        "value": 5,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 107,
+    "id": "TsukumogamiArmor",
+    "tier": 4,
+    "icon": "HallowedHelmet",
+    "rules": [
+      {
+        "kind": "ArmorEcho",
+        "value": 0.2,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "ArmorAssimilation",
+        "value": 1,
+        "interval": 0,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 108,
+    "id": "TsukumogamiSword",
+    "tier": 4,
+    "icon": "EnchantedSword",
+    "rules": [
+      {
+        "kind": "WeaponEcho",
+        "value": 0.1,
+        "interval": 0,
+        "element": "Arcane"
+      },
+      {
+        "kind": "HitShot",
+        "value": 30,
+        "interval": 120,
+        "element": "Arcane"
+      },
+      {
+        "kind": "WeaponAssimilation",
+        "value": 1,
+        "interval": 60,
+        "element": "Arcane"
+      }
+    ]
+  },
+  {
+    "number": 109,
+    "id": "TritonTrident",
+    "tier": 4,
+    "icon": "Trident",
+    "rules": [
+      {
+        "kind": "Companions",
+        "value": 2,
+        "interval": 90,
+        "element": "Water"
+      },
+      {
+        "kind": "PeriodicShot",
+        "value": 35,
+        "interval": 120,
+        "element": "Water"
+      }
+    ]
+  }
+]

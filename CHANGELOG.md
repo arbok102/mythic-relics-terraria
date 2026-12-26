@@ -1,0 +1,55 @@
+# Changelog
+
+## 0.3.0 — interfaces e poderes ampliados
+
+- Adicionadas as oito interfaces ausentes; agora dez relíquias têm configuração por botão direito.
+- Hermes recebeu cofre compartilhado de 20 espaços; Gilgamesh armazena até 20 armas reais.
+- Olhos Dourados selecionam prefixos compatíveis; Seshat grava inscrições até +10 nos equipamentos.
+- Tsukumogami assimila equipamentos com confirmação de consumo e seleção de memórias persistentes.
+- Brokk configura área/veios com limites; Tártaro seleciona até cinco aliados; Loki usa o bestiário ampliado.
+- Registro ampliado para 279 efeitos, preservando os 232 números anteriores. Protocolo de rede v3.
+- Novos poderes de Merlin, Hércules, Fênix, Baldur, agricultura, economia, correntes elementais,
+  barreiras finitas, variantes de Pandora e cargas temporais. Companheiros têm ciclos próprios.
+- Servidor valida revisão, identidade do item e moedas antes das transações; preserva dados com ItemIO.
+- Criaturas e escolhas da legião usam nomes estáveis para sobreviver a mudanças na ordem dos mods.
+- Documentados adaptadores e limites; partida gráfica e multiplayer com dois clientes seguem pendentes.
+
+## 0.2.0 — catálogo disponível no jogo
+
+- Adicionadas as 102 relíquias ausentes: agora 109 itens registrados, com receitas, nomes PT-BR/EN-US
+  e descrições dos efeitos realmente implementados. Nomes das sete classes anteriores preservados.
+- Registro ampliado para 232 efeitos; flags e proveniência migradas para BigInteger limitado e protocolo v2.
+- Adicionados módulos de movimento/voo, detecção, coleta, agricultura, combate, projéteis, marcas e companheiros.
+- Projéteis gerados não disparam outros ataques de relíquias; criação no dono e limites por jogador.
+- Timers adicionais salvos por ID estável, replicados e protegidos por piso do servidor em reconexões.
+- Ananta usa até cinco ModAccessorySlot nativos por progresso e não pode ocupar os próprios slots extras.
+- Loki recebeu seleção inicial de formas; Dióscuros recebeu vínculo com aceite explícito e cancelamento.
+- Receitas novas aceitam barras equivalentes e condições de chefes; custos/texturas continuam provisórios.
+- Acrescentados testes de registro de todos os itens/receitas, clonagem, ItemIO, flags altas, timers,
+  buffs longos, slots e consentimento. Combate e sessão com dois clientes permanecem pendentes.
+
+Todos os itens estão disponíveis. Isso não declara concluídos os poderes avançados, oito interfaces
+restantes, inventários/assimilação, fusões ou compatibilidades. Consulte KNOWN_ISSUES.md.
+
+## 0.1.1 — núcleo e configuração
+
+- Preservado o protótipo com sete itens; criado backup e checkpoint Git antes das alterações.
+- Corrigida a ausência de ativação do Gigante através do registro de efeitos equipado.
+- Substituída a redução temporária pela reserva de barreira de 20% da vida máxima, com consumo e recarga.
+- Persistidas recargas da Fênix e do Gigante; remoção do item, morte e toggles não as zeram.
+- Adicionados ledger do servidor, protocolo versionado, validação de remetente e sequências de eventos.
+- Separados registro/proveniência, preferências, estatísticas, sobrevivência, persistência, rede e UI.
+- Integradas Fênix e Baldur à configuração do servidor; controle individual dos 21 efeitos atuais.
+- Adicionado menu global de inventário com busca, categorias, grupos e preferências persistentes.
+- Adicionadas localizações pt-BR e en-US para conteúdo e configuração atuais.
+- Acrescentados aceleração de Hermes, regeneração de Njord e resistência de contato de Hércules.
+- Adicionados testes C# reais, build no check configurado, diagnóstico tML e scripts reproduzíveis.
+- Registrados catálogo de 109 equipamentos, 18 Autoridades e requisitos completos do usuário.
+
+As sete relíquias permanecem parciais. Receitas e texturas são provisórias. Não há declaração de
+validação visual, combate ou multiplayer. Consulte PROJECT_STATUS.md e KNOWN_ISSUES.md.
+
+## 0.1.0 — protótipo preservado
+
+Sete acessórios com estatísticas iniciais, configuração parcial e renascimento em memória;
+compilação e empacotamento anteriores preservados nos logs originais da raiz.

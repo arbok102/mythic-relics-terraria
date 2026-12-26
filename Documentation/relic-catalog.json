@@ -1,0 +1,2747 @@
+[
+  {
+    "number": 1,
+    "id": "HermesBoots",
+    "name": "Botas de Hermes",
+    "category": "8.1. Mobilidade",
+    "planned_effects": [
+      "Corrida de aproximadamente 36 mph.",
+      "+20% de aceleração.",
+      "+10% de velocidade de movimento.",
+      "Melhor movimentação em terrenos irregulares.",
+      "Inventário compartilhado entre portadores.",
+      "Capacidade inicial sugerida de 20 slots.",
+      "Interface exclusiva."
+    ],
+    "progression": "Receita provisória anterior preservada",
+    "recipe": "Hermes Boots + 5 Gold Bars; Anvil",
+    "internal_interface": "Correio dos Deuses",
+    "interface_status": "Implementada; validação gráfica pendente",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "HermesMovement",
+      "HermesRunning",
+      "HermesAcceleration",
+      "HermesTerrain",
+      "HermesBoots_SharedStorage"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 2,
+    "id": "SleipnirFootsteps",
+    "name": "Pegadas de Sleipnir",
+    "category": "8.1. Mobilidade",
+    "planned_effects": [
+      "Dois saltos adicionais.",
+      "+30% de velocidade horizontal no ar.",
+      "+20% de altura de salto.",
+      "Deslizamento pelas paredes.",
+      "Imunidade a dano de queda.",
+      "Aterrissagens rápidas geram ondas de impacto."
+    ],
+    "progression": "Após Eye of Cthulhu",
+    "recipe": "12 barras de Ferro/Chumbo + 5 Fallen Stars + 2 Lens; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "SleipnirFootsteps_ExtraJumps",
+      "SleipnirFootsteps_AirSpeed",
+      "SleipnirFootsteps_JumpBoost",
+      "SleipnirFootsteps_WallSlide",
+      "SleipnirFootsteps_FallImmunity",
+      "SleipnirFootsteps_LandingShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 3,
+    "id": "SusanooSandals",
+    "name": "Sandálias de Susanoo",
+    "category": "8.1. Mobilidade",
+    "planned_effects": [
+      "+15% de velocidade de movimento.",
+      "Corrida gera lâminas de vento.",
+      "Lâminas aplicam marcas elétricas.",
+      "Marcas acumuladas provocam descargas.",
+      "Desvio de projéteis elegíveis."
+    ],
+    "progression": "Após Skeletron",
+    "recipe": "10 barras de Demonita/Crimtane + 25 Bones; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "SusanooSandals_MoveSpeed",
+      "SusanooSandals_RunShot",
+      "SusanooSandals_Reflect",
+      "SusanooSandals_LightningStack"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 4,
+    "id": "NezhaWheels",
+    "name": "Rodas de Vento e Fogo de Nezha",
+    "category": "8.1. Mobilidade",
+    "planned_effects": [
+      "Rodas flamejantes durante a corrida.",
+      "+25% de velocidade de movimento.",
+      "Rastros de fogo ofensivos.",
+      "Projéteis flamejantes durante voo.",
+      "Explosões ao aterrissar.",
+      "Resistência a calor e queimaduras elegíveis."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "NezhaWheels_MoveSpeed",
+      "NezhaWheels_RunShot",
+      "NezhaWheels_FlyShot",
+      "NezhaWheels_LandingShot",
+      "NezhaWheels_FireImmunity",
+      "NezhaWheels_FlameTrail"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 5,
+    "id": "IcarusWings",
+    "name": "Asas de Ícaro",
+    "category": "8.1. Mobilidade",
+    "planned_effects": [
+      "Voo limitado.",
+      "Aproximadamente 2,5 segundos de voo inicial.",
+      "Planar.",
+      "Imunidade a dano de queda.",
+      "+15% de velocidade aérea.",
+      "Penas douradas ofensivas durante voo."
+    ],
+    "progression": "Após Skeletron",
+    "recipe": "10 barras de Demonita/Crimtane + 25 Bones; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "IcarusWings_Wings",
+      "IcarusWings_AirSpeed",
+      "IcarusWings_FallImmunity",
+      "IcarusWings_FlyShot",
+      "IcarusWings_Glide"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 6,
+    "id": "ReinforcedIcarusWings",
+    "name": "Asas Reforçadas de Ícaro",
+    "category": "8.1. Mobilidade",
+    "planned_effects": [
+      "Evolução das Asas de Ícaro.",
+      "Voo infinito.",
+      "+40% de velocidade aérea.",
+      "+50% de aceleração vertical.",
+      "Penas douradas perseguidoras.",
+      "Correntes de vento protetoras.",
+      "Sem interface exclusiva."
+    ],
+    "progression": "Após Moon Lord",
+    "recipe": "10 Luminite Bars + 5 de cada fragmento lunar; Ancient Manipulator",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "ReinforcedIcarusWings_InfiniteWings",
+      "ReinforcedIcarusWings_AirSpeed",
+      "ReinforcedIcarusWings_JumpBoost",
+      "ReinforcedIcarusWings_FallImmunity",
+      "ReinforcedIcarusWings_FlyShot",
+      "ReinforcedIcarusWings_Reflect",
+      "ReinforcedIcarusWings_VerticalFlight"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 7,
+    "id": "AriadneThread",
+    "name": "Fio de Ariadne",
+    "category": "8.1. Mobilidade",
+    "planned_effects": [
+      "Registra posições seguras automaticamente.",
+      "Retorna à posição registrada ao receber dano fatal.",
+      "Recupera aproximadamente 20% da vida máxima.",
+      "Invulnerabilidade temporária.",
+      "Recarga inicial de 180 segundos.",
+      "Não permitir exploração abusiva de batalhas contra chefes."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "AriadneThread_SafeReturn"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 8,
+    "id": "NjordRing",
+    "name": "Anel de Njord",
+    "category": "8.1. Mobilidade",
+    "planned_effects": [
+      "Respiração ilimitada debaixo d'água.",
+      "Natação livre.",
+      "+30% de velocidade em líquidos.",
+      "Mineração submersa sem penalidade.",
+      "Regeneração adicional enquanto submerso."
+    ],
+    "progression": "Receita provisória anterior preservada",
+    "recipe": "Flipper + 5 Silver Bars; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "NjordBreathing",
+      "NjordSwimming",
+      "NjordLiquidMovement",
+      "NjordRegeneration",
+      "NjordRing_UnderwaterMining"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 9,
+    "id": "WukongSash",
+    "name": "Faixa de Sun Wukong",
+    "category": "8.1. Mobilidade",
+    "planned_effects": [
+      "+25% de tamanho de armas Melee compatíveis.",
+      "+10% de velocidade de ataque.",
+      "+10% de velocidade de movimento.",
+      "Clones ilusórios repetem ataques elegíveis."
+    ],
+    "progression": "Após Skeletron",
+    "recipe": "10 barras de Demonita/Crimtane + 25 Bones; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "WukongSash_MeleeSize",
+      "WukongSash_MeleeSpeed",
+      "WukongSash_MoveSpeed",
+      "WukongSash_HitShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 10,
+    "id": "GaneshaBelt",
+    "name": "Cinturão de Ganesha",
+    "category": "8.1. Mobilidade",
+    "planned_effects": [
+      "Imunidade a efeitos de controle elegíveis.",
+      "Resistência a empurrões.",
+      "Purificação periódica.",
+      "Proteção temporária contra efeitos removidos."
+    ],
+    "progression": "Após Skeletron",
+    "recipe": "10 barras de Demonita/Crimtane + 25 Bones; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "GaneshaBelt_KnockbackImmunity",
+      "GaneshaBelt_Purify",
+      "GaneshaBelt_ControlImmunity",
+      "GaneshaBelt_PurityWard"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 11,
+    "id": "BrokkBracelet",
+    "name": "Bracelete de Brokk",
+    "category": "8.2. Mineração, construção e economia",
+    "planned_effects": [
+      "+25% de velocidade de mineração.",
+      "+3 blocos de alcance.",
+      "Mineração em área.",
+      "Escavação de veios.",
+      "Interface exclusiva."
+    ],
+    "progression": "Após Eye of Cthulhu",
+    "recipe": "12 barras de Ferro/Chumbo + 5 Fallen Stars + 2 Lens; Anvil",
+    "internal_interface": "Mineração Divina",
+    "interface_status": "Implementada; validação gráfica pendente",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "BrokkBracelet_MiningSpeed",
+      "BrokkBracelet_Reach",
+      "BrokkBracelet_AreaMining"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 12,
+    "id": "SindriBracelet",
+    "name": "Bracelete de Sindri",
+    "category": "8.2. Mineração, construção e economia",
+    "planned_effects": [
+      "Chance de obter minérios adicionais.",
+      "Chance de obter gemas adicionais.",
+      "Detecção automática de minerais."
+    ],
+    "progression": "Após Eye of Cthulhu",
+    "recipe": "12 barras de Ferro/Chumbo + 5 Fallen Stars + 2 Lens; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "SindriBracelet_TreasureSight",
+      "SindriBracelet_OreBonus"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 13,
+    "id": "HephaestusGloves",
+    "name": "Luvas de Hefesto",
+    "category": "8.2. Mineração, construção e economia",
+    "planned_effects": [
+      "Redução de custo de reforja.",
+      "Economia de munição.",
+      "Chance de preservar consumíveis elegíveis.",
+      "Benefícios de fabricação compatíveis."
+    ],
+    "progression": "Após Skeletron",
+    "recipe": "10 barras de Demonita/Crimtane + 25 Bones; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "HephaestusGloves_ReforgeDiscount",
+      "HephaestusGloves_AmmoEconomy",
+      "HephaestusGloves_ConsumeEconomy",
+      "HephaestusGloves_CraftEconomy"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 14,
+    "id": "MagnesHeart",
+    "name": "Coração de Magnes",
+    "category": "8.2. Mineração, construção e economia",
+    "planned_effects": [
+      "Atrai itens.",
+      "Atrai moedas.",
+      "Atrai corações.",
+      "Atrai estrelas de mana.",
+      "Alcance inicial sugerido de 30 blocos.",
+      "Configuração pelo menu global."
+    ],
+    "progression": "Após Eye of Cthulhu",
+    "recipe": "12 barras de Ferro/Chumbo + 5 Fallen Stars + 2 Lens; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "MagnesHeart_PickupRange"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 15,
+    "id": "MidasCrown",
+    "name": "Coroa de Midas",
+    "category": "8.2. Mineração, construção e economia",
+    "planned_effects": [
+      "+30% de moedas obtidas.",
+      "Aplica efeito Midas.",
+      "Melhora recompensas monetárias elegíveis."
+    ],
+    "progression": "Após Skeletron",
+    "recipe": "10 barras de Demonita/Crimtane + 25 Bones; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "MidasCrown_CoinValue",
+      "MidasCrown_DebuffHit"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 16,
+    "id": "DemeterRing",
+    "name": "Anel de Deméter",
+    "category": "8.2. Mineração, construção e economia",
+    "planned_effects": [
+      "Aumento de rendimento de ervas.",
+      "Colheita automática.",
+      "Replantio automático.",
+      "Crescimento aprimorado de plantas elegíveis."
+    ],
+    "progression": "Após Eye of Cthulhu",
+    "recipe": "12 barras de Ferro/Chumbo + 5 Fallen Stars + 2 Lens; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "DemeterRing_HerbHarvest",
+      "DemeterRing_HerbYield",
+      "DemeterRing_HerbGrowth"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 17,
+    "id": "FreyaNecklace",
+    "name": "Colar de Freya",
+    "category": "8.2. Mineração, construção e economia",
+    "planned_effects": [
+      "Descontos em NPCs.",
+      "+15 de Fishing Power.",
+      "Chance de recompensas adicionais de pesca."
+    ],
+    "progression": "Após Eye of Cthulhu",
+    "recipe": "12 barras de Ferro/Chumbo + 5 Fallen Stars + 2 Lens; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "FreyaNecklace_Discount",
+      "FreyaNecklace_FishingPower",
+      "FreyaNecklace_FishingBonus"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 18,
+    "id": "LakshmiLotus",
+    "name": "Lótus de Lakshmi",
+    "category": "8.2. Mineração, construção e economia",
+    "planned_effects": [
+      "Aumento de Luck.",
+      "Chance adicional de recursos elegíveis.",
+      "Benefícios de prosperidade."
+    ],
+    "progression": "Após Skeletron",
+    "recipe": "10 barras de Demonita/Crimtane + 25 Bones; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "LakshmiLotus_Luck",
+      "LakshmiLotus_OreBonus",
+      "LakshmiLotus_ResourceLuck"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 19,
+    "id": "LonoSeed",
+    "name": "Semente de Lono",
+    "category": "8.2. Mineração, construção e economia",
+    "planned_effects": [
+      "Colheitas geram alimentos e orbes curativos.",
+      "Benefícios de agricultura.",
+      "Suporte automático para aliados."
+    ],
+    "progression": "Após Eye of Cthulhu",
+    "recipe": "12 barras de Ferro/Chumbo + 5 Fallen Stars + 2 Lens; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "LonoSeed_CropHealing",
+      "LonoSeed_HealAura",
+      "LonoSeed_CropProvision"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 20,
+    "id": "InariMantle",
+    "name": "Manto de Inari",
+    "category": "8.2. Mineração, construção e economia",
+    "planned_effects": [
+      "Raposa coletora permanente.",
+      "Coleta automática de recursos.",
+      "Auxílio em colheitas."
+    ],
+    "progression": "Após Skeletron",
+    "recipe": "10 barras de Demonita/Crimtane + 25 Bones; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "InariMantle_Collector",
+      "InariMantle_HerbHarvest"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 21,
+    "id": "FlamingGoldenEyes",
+    "name": "Olhos Dourados Flamejantes",
+    "category": "8.2. Mineração, construção e economia",
+    "planned_effects": [
+      "Seleção de modificadores compatíveis.",
+      "Reforja controlada.",
+      "Custos apropriados.",
+      "Interface exclusiva."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": "Forja Celestial",
+    "interface_status": "Implementada; validação gráfica pendente",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "FlamingGoldenEyes_ReforgeDiscount",
+      "FlamingGoldenEyes_ControlledReforge"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 22,
+    "id": "SeshatSeal",
+    "name": "Selo de Seshat",
+    "category": "8.2. Mineração, construção e economia",
+    "planned_effects": [
+      "Modificadores míticos.",
+      "Aprimoramentos de equipamentos.",
+      "Redução de custos.",
+      "Interface exclusiva."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": "Escrituras Divinas",
+    "interface_status": "Implementada; validação gráfica pendente",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "SeshatSeal_PrefixPower",
+      "SeshatSeal_ReforgeDiscount",
+      "SeshatSeal_Inscription"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 23,
+    "id": "HeimdallEye",
+    "name": "Olho de Heimdall",
+    "category": "8.3. Detecção e conhecimento",
+    "planned_effects": [
+      "Detecta criaturas através de paredes.",
+      "Exibe distância.",
+      "Alerta sobre inimigos raros."
+    ],
+    "progression": "Após Eye of Cthulhu",
+    "recipe": "12 barras de Ferro/Chumbo + 5 Fallen Stars + 2 Lens; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "HeimdallEye_CreatureSight",
+      "HeimdallEye_EnemyAnalysis"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 24,
+    "id": "ApolloEye",
+    "name": "Olho de Apolo",
+    "category": "8.3. Detecção e conhecimento",
+    "planned_effects": [
+      "Iluminação intensa.",
+      "Visão noturna.",
+      "Raios solares automáticos contra criaturas elegíveis."
+    ],
+    "progression": "Após Skeletron",
+    "recipe": "10 barras de Demonita/Crimtane + 25 Bones; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "ApolloEye_Light",
+      "ApolloEye_NightVision",
+      "ApolloEye_PeriodicShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 25,
+    "id": "HorusEye",
+    "name": "Olho de Hórus",
+    "category": "8.3. Detecção e conhecimento",
+    "planned_effects": [
+      "Detecta minérios.",
+      "Detecta baús.",
+      "Detecta armadilhas.",
+      "Detecta cristais de vida.",
+      "Detecta tesouros e objetos raros."
+    ],
+    "progression": "Após Skeletron",
+    "recipe": "10 barras de Demonita/Crimtane + 25 Bones; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "HorusEye_TreasureSight",
+      "HorusEye_TrapSight"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 26,
+    "id": "ThothMonocle",
+    "name": "Monóculo de Thoth",
+    "category": "8.3. Detecção e conhecimento",
+    "planned_effects": [
+      "Informações equivalentes aos acessórios informativos do Terraria.",
+      "Aumento de duração de buffs elegíveis.",
+      "Análise de inimigos."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "ThothMonocle_Information",
+      "ThothMonocle_BuffDuration",
+      "ThothMonocle_EnemyAnalysis"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 27,
+    "id": "OdinVision",
+    "name": "Visão de Odin",
+    "category": "8.3. Detecção e conhecimento",
+    "planned_effects": [
+      "Exibe defesa e resistências.",
+      "Identifica pontos fracos.",
+      "Marca inimigos.",
+      "Aumenta o dano recebido por alvos marcados."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "OdinVision_ExposeMark",
+      "OdinVision_EnemyAnalysis"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 28,
+    "id": "GiantHeart",
+    "name": "Coração de Gigante",
+    "category": "8.4. Defesa e sobrevivência",
+    "planned_effects": [
+      "+40 de vida máxima.",
+      "+6 de defesa.",
+      "Resistência a empurrões.",
+      "Escudo emergencial baseado na vida máxima."
+    ],
+    "progression": "Receita provisória anterior preservada",
+    "recipe": "Life Crystal + 5 Iron Bars; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "GiantLife",
+      "GiantDefense",
+      "GiantKnockback",
+      "GiantBarrier"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 29,
+    "id": "PhoenixFeather",
+    "name": "Pena da Fênix",
+    "category": "8.4. Defesa e sobrevivência",
+    "planned_effects": [
+      "Ressurreição automática.",
+      "Recupera aproximadamente 30% da vida.",
+      "Explosão flamejante.",
+      "Invulnerabilidade temporária.",
+      "Recarga interna."
+    ],
+    "progression": "Receita provisória anterior preservada",
+    "recipe": "Feather + 10 Hellstone Bars; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "PhoenixRebirth",
+      "PhoenixFeather_ResurrectionBlast"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 30,
+    "id": "AthenaAegis",
+    "name": "Égide de Atena",
+    "category": "8.4. Defesa e sobrevivência",
+    "planned_effects": [
+      "Chance de bloquear ataques elegíveis.",
+      "Reflexão de projéteis elegíveis.",
+      "Bloqueios fortalecem o próximo ataque."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "AthenaAegis_Block",
+      "AthenaAegis_Reflect",
+      "AthenaAegis_CounterPower"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 31,
+    "id": "SphinxNemesis",
+    "name": "Nêmesis da Esfinge",
+    "category": "8.4. Defesa e sobrevivência",
+    "planned_effects": [
+      "Diferentes tipos de ataques geram runas.",
+      "Runas acumuladas criam barreiras.",
+      "Benefícios de diversidade de combate."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "SphinxNemesis_DiversityWard",
+      "SphinxNemesis_ReactiveShot",
+      "SphinxNemesis_RuneBarrier"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 32,
+    "id": "NuwaStone",
+    "name": "Pedra de Nuwa",
+    "category": "8.4. Defesa e sobrevivência",
+    "planned_effects": [
+      "Barreira regenerativa.",
+      "Resistência elemental.",
+      "Regeneração após período sem receber dano."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "NuwaStone_RestWard",
+      "NuwaStone_RestRegeneration",
+      "NuwaStone_FireImmunity",
+      "NuwaStone_BarrierPool",
+      "NuwaStone_ElementResistance"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 33,
+    "id": "IsisTear",
+    "name": "Lágrima de Ísis",
+    "category": "8.4. Defesa e sobrevivência",
+    "planned_effects": [
+      "Aumento de cura recebida.",
+      "Regeneração.",
+      "Purificação periódica."
+    ],
+    "progression": "Após Skeletron",
+    "recipe": "10 barras de Demonita/Crimtane + 25 Bones; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "IsisTear_HealBoost",
+      "IsisTear_LifeRegen",
+      "IsisTear_Purify"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 34,
+    "id": "HerculesCuirass",
+    "name": "Couraça de Hércules",
+    "category": "8.4. Defesa e sobrevivência",
+    "planned_effects": [
+      "Aumento de defesa.",
+      "Imunidade a knockback.",
+      "Redução de dano de contato.",
+      "Ondas de choque automáticas."
+    ],
+    "progression": "Receita provisória anterior preservada",
+    "recipe": "Cobalt Shield + 10 Hallowed Bars; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "HerculesDefense",
+      "HerculesKnockback",
+      "HerculesContactResistance",
+      "HerculesCuirass_HitShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 35,
+    "id": "GuanYuBreastplate",
+    "name": "Peitoral de Guan Yu",
+    "category": "8.4. Defesa e sobrevivência",
+    "planned_effects": [
+      "Bloqueios parciais automáticos.",
+      "Contra-ataques fortalecidos.",
+      "Benefícios temporários após bloquear."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "GuanYuBreastplate_Block",
+      "GuanYuBreastplate_CounterPower",
+      "GuanYuBreastplate_ReactiveShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 36,
+    "id": "VishnuConch",
+    "name": "Concha de Vishnu",
+    "category": "8.4. Defesa e sobrevivência",
+    "planned_effects": [
+      "Aura protetora.",
+      "Redução de dano de aliados.",
+      "Regeneração compartilhada."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "VishnuConch_DamageResistance",
+      "VishnuConch_HealAura",
+      "VishnuConch_AllyWard"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 37,
+    "id": "IshtarAmulet",
+    "name": "Amuleto de Ishtar",
+    "category": "8.4. Defesa e sobrevivência",
+    "planned_effects": [
+      "Barreira ofensiva.",
+      "Explosão de projéteis estelares quando a barreira é destruída."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "IshtarAmulet_ReactiveShot",
+      "IshtarAmulet_RestWard",
+      "IshtarAmulet_BarrierPool"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 38,
+    "id": "EreshkigalMantle",
+    "name": "Manto de Ereshkigal",
+    "category": "8.4. Defesa e sobrevivência",
+    "planned_effects": [
+      "Armazena almas de inimigos.",
+      "Consome almas para absorver dano.",
+      "Recuperação de vida."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "EreshkigalMantle_SoulGuard",
+      "EreshkigalMantle_HealOnKill"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 39,
+    "id": "KhepriScarab",
+    "name": "Escaravelho de Khepri",
+    "category": "8.4. Defesa e sobrevivência",
+    "planned_effects": [
+      "Escaravelho protetor permanente.",
+      "Intercepta ataques elegíveis.",
+      "Proteção emergencial com recarga."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "KhepriScarab_Companions",
+      "KhepriScarab_Dodge",
+      "KhepriScarab_EmergencyWard"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 40,
+    "id": "BaldurShield",
+    "name": "Escudo do Imortal Baldur",
+    "category": "8.4. Defesa e sobrevivência",
+    "planned_effects": [
+      "Redução de dano.",
+      "Defesa adicional.",
+      "Proteção contra golpes fortes.",
+      "Redução de duração de debuffs elegíveis."
+    ],
+    "progression": "Receita provisória anterior preservada",
+    "recipe": "Paladin's Shield + 12 Chlorophyte Bars; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "BaldurDefense",
+      "BaldurResistance",
+      "BaldurShield_HeavyGuard",
+      "BaldurShield_DebuffResistance"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 41,
+    "id": "AmaterasuMirror",
+    "name": "Espelho de Amaterasu",
+    "category": "8.4. Defesa e sobrevivência",
+    "planned_effects": [
+      "Reflete projéteis elegíveis.",
+      "Converte projéteis refletidos em raios solares aliados."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "AmaterasuMirror_Reflect",
+      "AmaterasuMirror_ReactiveShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 42,
+    "id": "TezcatlipocaMirror",
+    "name": "Espelho Fumegante de Tezcatlipoca",
+    "category": "8.4. Defesa e sobrevivência",
+    "planned_effects": [
+      "Chance de esquiva.",
+      "Clones ilusórios.",
+      "Distração de inimigos.",
+      "Proteção temporária após esquivar."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "TezcatlipocaMirror_Dodge",
+      "TezcatlipocaMirror_HitShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 43,
+    "id": "SekhmetJewel",
+    "name": "Joia de Sekhmet",
+    "category": "8.5. Combate corpo a corpo",
+    "planned_effects": [
+      "Roubo de vida limitado.",
+      "Projéteis de sangue.",
+      "Marcas sanguíneas.",
+      "Cura após derrotar inimigos."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "SekhmetJewel_LifeSteal",
+      "SekhmetJewel_HitShot",
+      "SekhmetJewel_HealOnKill"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 44,
+    "id": "FenrirFang",
+    "name": "Presa de Fenrir",
+    "category": "8.5. Combate corpo a corpo",
+    "planned_effects": [
+      "Aumento de dano Melee.",
+      "Sangramento.",
+      "Mordidas espectrais.",
+      "Rugidos ofensivos automáticos."
+    ],
+    "progression": "Após Skeletron",
+    "recipe": "10 barras de Demonita/Crimtane + 25 Bones; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "FenrirFang_MeleeDamage",
+      "FenrirFang_DebuffHit",
+      "FenrirFang_HitShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 45,
+    "id": "CerberusWrath",
+    "name": "Cólera de Cérbero",
+    "category": "8.5. Combate corpo a corpo",
+    "planned_effects": [
+      "Três cabeças espectrais.",
+      "Mordidas adicionais.",
+      "Ataques automáticos com recargas próprias."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "CerberusWrath_Companions"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 46,
+    "id": "KaliHands",
+    "name": "Mãos de Kali",
+    "category": "8.5. Combate corpo a corpo",
+    "planned_effects": [
+      "Aumento de velocidade Melee.",
+      "Braços espectrais.",
+      "Repetição de ataques elegíveis.",
+      "Sistema de combos."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "KaliHands_MeleeSpeed",
+      "KaliHands_ComboPower",
+      "KaliHands_HitShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 47,
+    "id": "MauiBracelet",
+    "name": "Bracelete de Maui",
+    "category": "8.5. Combate corpo a corpo",
+    "planned_effects": [
+      "Puxa inimigos menores.",
+      "Dano adicional contra inimigos resistentes a empurrões.",
+      "Ganchos ofensivos automáticos."
+    ],
+    "progression": "Após Skeletron",
+    "recipe": "10 barras de Demonita/Crimtane + 25 Bones; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "MauiBracelet_Pull",
+      "MauiBracelet_ArmorPenetration",
+      "MauiBracelet_HitShot",
+      "MauiBracelet_HeavyTarget"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 48,
+    "id": "CuchulainnHelm",
+    "name": "Elmo de Cuchulainn",
+    "category": "8.5. Combate corpo a corpo",
+    "planned_effects": [
+      "Aumento de dano conforme a vida diminui.",
+      "Aumento de velocidade de ataque.",
+      "Frenesi automático."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "CuchulainnHelm_LowLifeFrenzy"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 49,
+    "id": "AresBanner",
+    "name": "Estandarte de Ares",
+    "category": "8.5. Combate corpo a corpo",
+    "planned_effects": [
+      "Dano adicional conforme quantidade de inimigos próximos.",
+      "Aura de guerra.",
+      "Benefícios após abates."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "AresBanner_CrowdPower",
+      "AresBanner_KillPower"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 50,
+    "id": "ThorBelt",
+    "name": "Cinturão de Thor",
+    "category": "8.5. Combate corpo a corpo",
+    "planned_effects": [
+      "Críticos geram martelos espectrais.",
+      "Ondas elétricas.",
+      "Impactos adicionais."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "ThorBelt_CritShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 51,
+    "id": "SobekBelt",
+    "name": "Cinto de Sobek",
+    "category": "8.5. Combate corpo a corpo",
+    "planned_effects": [
+      "Mandíbulas espectrais.",
+      "Ataques automáticos próximos ao jogador.",
+      "Benefícios adicionais em ambientes aquáticos."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "SobekBelt_PeriodicShot",
+      "SobekBelt_WaterMove"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 52,
+    "id": "LughInsignia",
+    "name": "Insígnia de Lugh",
+    "category": "8.5. Combate corpo a corpo",
+    "planned_effects": [
+      "Combos.",
+      "Críticos adicionais.",
+      "Penetração de armadura.",
+      "Golpes extras periódicos."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "LughInsignia_ComboPower",
+      "LughInsignia_Crit",
+      "LughInsignia_ArmorPenetration",
+      "LughInsignia_HitShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 53,
+    "id": "TlaltecuhtliHeart",
+    "name": "Coração de Tlaltecuhtli",
+    "category": "8.5. Combate corpo a corpo",
+    "planned_effects": [
+      "Terremotos.",
+      "Espinhos de pedra.",
+      "Ondas de impacto em ataques próximos ao solo."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "TlaltecuhtliHeart_LandingShot",
+      "TlaltecuhtliHeart_HitShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 54,
+    "id": "MerlinRobe",
+    "name": "Túnica de Merlin",
+    "category": "8.6. Magia e poderes elementais",
+    "planned_effects": [
+      "Mana máxima adicional.",
+      "Dano mágico adicional.",
+      "Redução de consumo de mana.",
+      "Orbes arcanos automáticos."
+    ],
+    "progression": "Receita provisória anterior preservada",
+    "recipe": "Mana Crystal + 8 Gold Bars; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "MerlinMana",
+      "MerlinDamage",
+      "MerlinEconomy",
+      "MerlinRobe_PeriodicShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 55,
+    "id": "EnkiSeal",
+    "name": "Selo de Enki",
+    "category": "8.6. Magia e poderes elementais",
+    "planned_effects": [
+      "Regeneração de mana.",
+      "Redução de recargas elegíveis.",
+      "Projéteis arcanos ao recuperar mana."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "EnkiSeal_ManaRegen",
+      "EnkiSeal_TemporalRate",
+      "EnkiSeal_ManaRecoveryShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 56,
+    "id": "ZeusNecklace",
+    "name": "Colar de Zeus",
+    "category": "8.6. Magia e poderes elementais",
+    "planned_effects": [
+      "Relâmpagos encadeados.",
+      "Descargas elétricas.",
+      "Tempestades automáticas."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "ZeusNecklace_HitShot",
+      "ZeusNecklace_PeriodicShot",
+      "ZeusNecklace_ChainLightning"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 57,
+    "id": "PoseidonFragment",
+    "name": "Fragmento do Tridente de Poseidon",
+    "category": "8.6. Magia e poderes elementais",
+    "planned_effects": [
+      "Ondas aquáticas.",
+      "Tridentes perseguidores.",
+      "Redemoinhos.",
+      "Marcas aquáticas."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "PoseidonFragment_HitShot",
+      "PoseidonFragment_PeriodicShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 58,
+    "id": "RaEye",
+    "name": "Olho de Rá",
+    "category": "8.6. Magia e poderes elementais",
+    "planned_effects": [
+      "Olho solar flutuante.",
+      "Lasers automáticos.",
+      "Queimadura solar."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "RaEye_Companions",
+      "RaEye_DebuffHit"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 59,
+    "id": "DiachronicBracelet",
+    "name": "Bracelete Diacrônico",
+    "category": "8.6. Magia e poderes elementais",
+    "planned_effects": [
+      "Marcas flamejantes.",
+      "Explosões temporais retardadas.",
+      "Propagação de efeitos elegíveis."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "DiachronicBracelet_DelayedBlast"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 60,
+    "id": "ChangeRing",
+    "name": "Anel de Chang'e",
+    "category": "8.6. Magia e poderes elementais",
+    "planned_effects": [
+      "Benefícios durante a noite.",
+      "Lâminas lunares.",
+      "Projéteis crescentes."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "ChangeRing_NightPower",
+      "ChangeRing_PeriodicShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 61,
+    "id": "BrigidRing",
+    "name": "Anel de Brigid",
+    "category": "8.6. Magia e poderes elementais",
+    "planned_effects": [
+      "Aumento de cura.",
+      "Chamas restauradoras.",
+      "Bônus mágico após receber cura."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "BrigidRing_HealBoost",
+      "BrigidRing_HealingPower",
+      "BrigidRing_PeriodicShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 62,
+    "id": "TlalocBracelet",
+    "name": "Bracelete de Tlaloc",
+    "category": "8.6. Magia e poderes elementais",
+    "planned_effects": [
+      "Nuvens perseguidoras.",
+      "Chuva ofensiva.",
+      "Relâmpagos.",
+      "Benefícios climáticos."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "TlalocBracelet_PeriodicShot",
+      "TlalocBracelet_RainPower"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 63,
+    "id": "QuetzalcoatlNecklace",
+    "name": "Colar de Quetzalcóatl",
+    "category": "8.6. Magia e poderes elementais",
+    "planned_effects": [
+      "Serpentes de vento.",
+      "Projéteis perfurantes.",
+      "Correntes de ar ofensivas."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "QuetzalcoatlNecklace_HitShot",
+      "QuetzalcoatlNecklace_PeriodicShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 64,
+    "id": "RaijinCrown",
+    "name": "Coroa de Raijin",
+    "category": "8.6. Magia e poderes elementais",
+    "planned_effects": [
+      "Acumula eletricidade durante ataques.",
+      "Libera tempestades ao atingir a carga necessária."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "RaijinCrown_ChargeAttack",
+      "RaijinCrown_ChainLightning"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 65,
+    "id": "HuitzilopochtliTotem",
+    "name": "Totem de Huitzilopochtli",
+    "category": "8.6. Magia e poderes elementais",
+    "planned_effects": [
+      "Sóis orbitais.",
+      "Aura solar.",
+      "Ataques flamejantes automáticos."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "HuitzilopochtliTotem_Companions",
+      "HuitzilopochtliTotem_Light"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 66,
+    "id": "DagdaHarp",
+    "name": "Harpa do Dagda",
+    "category": "8.6. Magia e poderes elementais",
+    "planned_effects": [
+      "Quatro estações.",
+      "Alternância automática.",
+      "Primavera: cura.",
+      "Verão: fogo e dano.",
+      "Outono: enfraquecimento.",
+      "Inverno: gelo e lentidão."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "DagdaHarp_Seasons",
+      "DagdaHarp_PeriodicShot",
+      "DagdaHarp_SeasonAura"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 67,
+    "id": "ShivaAshes",
+    "name": "Cinzas de Shiva",
+    "category": "8.6. Magia e poderes elementais",
+    "planned_effects": [
+      "Marcas destrutivas.",
+      "Explosões em cadeia.",
+      "Ondas de aniquilação automáticas."
+    ],
+    "progression": "Após Plantera",
+    "recipe": "15 Chlorophyte Bars + 5 Ectoplasm; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "ShivaAshes_DelayedBlast",
+      "ShivaAshes_KillShot",
+      "ShivaAshes_ChainBlast"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 68,
+    "id": "PeleHeart",
+    "name": "Coração de Pele",
+    "category": "8.6. Magia e poderes elementais",
+    "planned_effects": [
+      "Imunidade à lava.",
+      "Erupções vulcânicas.",
+      "Projéteis de magma."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "PeleHeart_LavaImmunity",
+      "PeleHeart_FireImmunity",
+      "PeleHeart_LandingShot",
+      "PeleHeart_PeriodicShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 69,
+    "id": "KanaloaConch",
+    "name": "Concha de Kanaloa",
+    "category": "8.6. Magia e poderes elementais",
+    "planned_effects": [
+      "Tentáculos aquáticos.",
+      "Ondas de pressão.",
+      "Interceptação de projéteis elegíveis."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "KanaloaConch_Companions",
+      "KanaloaConch_Reflect"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 70,
+    "id": "KaneSpring",
+    "name": "Fonte de Kāne",
+    "category": "8.6. Magia e poderes elementais",
+    "planned_effects": [
+      "Fontes curativas temporárias.",
+      "Recuperação de vida.",
+      "Recuperação de mana.",
+      "Suporte para aliados."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "KaneSpring_HealAura",
+      "KaneSpring_ManaAura"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 71,
+    "id": "ShamashCrown",
+    "name": "Coroa de Shamash",
+    "category": "8.6. Magia e poderes elementais",
+    "planned_effects": [
+      "Marcas de julgamento.",
+      "Colunas de luz.",
+      "Dano adicional contra inimigos marcados."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "ShamashCrown_ExposeMark",
+      "ShamashCrown_HitShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 72,
+    "id": "HadesRing",
+    "name": "Anel de Hades",
+    "category": "8.7. Invocações e companheiros",
+    "planned_effects": [
+      "Slot adicional de minion.",
+      "Dano de invocação adicional.",
+      "Almas ofensivas temporárias."
+    ],
+    "progression": "Após Skeletron",
+    "recipe": "10 barras de Demonita/Crimtane + 25 Bones; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "HadesRing_Minions",
+      "HadesRing_SummonDamage",
+      "HadesRing_KillShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 73,
+    "id": "AnubisMask",
+    "name": "Máscara de Anúbis",
+    "category": "8.7. Invocações e companheiros",
+    "planned_effects": [
+      "Guardião funerário permanente.",
+      "Coleta de almas.",
+      "Ataques automáticos."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "AnubisMask_Companions",
+      "AnubisMask_SoulGuard"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 74,
+    "id": "SolomonSeal",
+    "name": "Selo de Salomão",
+    "category": "8.7. Invocações e companheiros",
+    "planned_effects": [
+      "Slot adicional de sentry.",
+      "Fortalecimento de invocações.",
+      "Demônios auxiliares automáticos.",
+      "Sem interface exclusiva."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "SolomonSeal_Sentries",
+      "SolomonSeal_SummonDamage",
+      "SolomonSeal_Companions"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 75,
+    "id": "MorriganCloak",
+    "name": "Capa de Morrigan",
+    "category": "8.7. Invocações e companheiros",
+    "planned_effects": [
+      "Corvos espectrais após abates.",
+      "Corvos perseguem outros inimigos.",
+      "Benefícios temporários de combate."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "MorriganCloak_KillShot",
+      "MorriganCloak_KillPower"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 76,
+    "id": "Gjallarhorn",
+    "name": "Chifre de Gjallarhorn",
+    "category": "8.7. Invocações e companheiros",
+    "planned_effects": [
+      "Guerreiros de Asgard.",
+      "Arqueiros.",
+      "Valquírias.",
+      "Formação automática equilibrada.",
+      "Sem interface exclusiva."
+    ],
+    "progression": "Após Plantera",
+    "recipe": "15 Chlorophyte Bars + 5 Ectoplasm; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "Gjallarhorn_Companions"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 77,
+    "id": "HecateLantern",
+    "name": "Lanterna de Hécate",
+    "category": "8.7. Invocações e companheiros",
+    "planned_effects": [
+      "Espírito ofensivo.",
+      "Espírito defensivo.",
+      "Espírito de suporte.",
+      "Os três atuam automaticamente.",
+      "Sem interface exclusiva."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "HecateLantern_Companions",
+      "HecateLantern_DamageResistance",
+      "HecateLantern_HealAura",
+      "HecateLantern_CompanionSupport"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 78,
+    "id": "OsirisAnkh",
+    "name": "Ankh de Osíris",
+    "category": "8.7. Invocações e companheiros",
+    "planned_effects": [
+      "Guardião imortal.",
+      "Absorção parcial de dano.",
+      "Reconstrução automática após ser destruído."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "OsirisAnkh_Companions",
+      "OsirisAnkh_DamageResistance",
+      "OsirisAnkh_BarrierPool"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 79,
+    "id": "KitsuneScroll",
+    "name": "Pergaminho dos Kitsune",
+    "category": "8.7. Invocações e companheiros",
+    "planned_effects": [
+      "Raposas espirituais.",
+      "Fogo azul.",
+      "Evolução para raposa de nove caudas."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "KitsuneScroll_Companions",
+      "KitsuneScroll_DebuffHit",
+      "KitsuneScroll_FoxEvolution"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 80,
+    "id": "MonkeyKingGourd",
+    "name": "Cabaça do Rei Macaco",
+    "category": "8.7. Invocações e companheiros",
+    "planned_effects": [
+      "Até três clones.",
+      "Reproduzem ataques elegíveis.",
+      "Dano reduzido.",
+      "Não podem gerar outros clones recursivamente.",
+      "Sem interface exclusiva."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "MonkeyKingGourd_Companions"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 81,
+    "id": "TartarusSeed",
+    "name": "Semente do Tártaro",
+    "category": "8.7. Invocações e companheiros",
+    "planned_effects": [
+      "Registra criaturas derrotadas.",
+      "Reanima até cinco criaturas selecionadas.",
+      "Aliados espectrais.",
+      "Interface exclusiva."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": "Legião dos Condenados",
+    "interface_status": "Implementada; validação gráfica pendente",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "TartarusSeed_CapturedLegion"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 82,
+    "id": "GilgameshBelt",
+    "name": "Cinto de Gilgamesh",
+    "category": "8.7. Invocações e companheiros",
+    "planned_effects": [
+      "Arsenal interno.",
+      "Armazena armas reais.",
+      "Portais dourados.",
+      "Ataques automáticos.",
+      "Armas orbitais.",
+      "Comportamentos configuráveis.",
+      "Interface exclusiva."
+    ],
+    "progression": "Após Plantera",
+    "recipe": "15 Chlorophyte Bars + 5 Ectoplasm; Mythril Anvil",
+    "internal_interface": "Arsenal da Babilônia",
+    "interface_status": "Implementada; validação gráfica pendente",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "GilgameshBelt_ArsenalEcho"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 83,
+    "id": "OuroborosRing",
+    "name": "Anel de Ouroboros",
+    "category": "8.8. Relíquias especiais",
+    "planned_effects": [
+      "Redução de recargas internas.",
+      "Chance limitada de reiniciar efeitos elegíveis.",
+      "Proteção contra ciclos infinitos."
+    ],
+    "progression": "Após Plantera",
+    "recipe": "15 Chlorophyte Bars + 5 Ectoplasm; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "OuroborosRing_TemporalRate",
+      "OuroborosRing_ResetChance"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 84,
+    "id": "NyxCloak",
+    "name": "Capa de Nyx",
+    "category": "8.8. Relíquias especiais",
+    "planned_effects": [
+      "Invisibilidade fora de combate.",
+      "Redução de aggro.",
+      "Primeiro ataque fortalecido.",
+      "Efeitos de emboscada."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "NyxCloak_StillStealth"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 85,
+    "id": "UzumeBell",
+    "name": "Sino de Ame-no-Uzume",
+    "category": "8.8. Relíquias especiais",
+    "planned_effects": [
+      "Ondas sonoras periódicas.",
+      "Purificação de aliados.",
+      "Enfraquecimento de inimigos."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "UzumeBell_Purify",
+      "UzumeBell_PeriodicShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 86,
+    "id": "AmaltheiaCornucopia",
+    "name": "Cornucópia de Amalteia",
+    "category": "8.8. Relíquias especiais",
+    "planned_effects": [
+      "Geração automática de alimentos.",
+      "Corações.",
+      "Estrelas de mana.",
+      "Suporte de sobrevivência."
+    ],
+    "progression": "Após Skeletron",
+    "recipe": "10 barras de Demonita/Crimtane + 25 Bones; Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "AmaltheiaCornucopia_Provision"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 87,
+    "id": "LokiCrown",
+    "name": "Coroa de Loki",
+    "category": "8.8. Relíquias especiais",
+    "planned_effects": [
+      "Metamorfose na criatura selecionada.",
+      "Herança de características.",
+      "Habilidades naturais automáticas.",
+      "Interface exclusiva."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": "Bestiário da Metamorfose",
+    "interface_status": "Implementada; validação gráfica pendente",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "LokiCrown_Morph"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 88,
+    "id": "CronosRing",
+    "name": "Anel de Cronos",
+    "category": "8.8. Relíquias especiais",
+    "planned_effects": [
+      "Desacelera projéteis hostis elegíveis.",
+      "Cria ecos temporais de ataques.",
+      "Manipulação temporal controlada.",
+      "Compatibilidade com chefes sem quebrar suas mecânicas."
+    ],
+    "progression": "Após Plantera",
+    "recipe": "15 Chlorophyte Bars + 5 Ectoplasm; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "CronosRing_SlowProjectiles",
+      "CronosRing_HitShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 89,
+    "id": "AtumEssence",
+    "name": "Essência de Atum",
+    "category": "8.8. Relíquias especiais",
+    "planned_effects": [
+      "Amplifica atributos positivos.",
+      "Amplifica habilidades compatíveis.",
+      "Funciona automaticamente.",
+      "Sem interface exclusiva.",
+      "Não permitir amplificação recursiva."
+    ],
+    "progression": "Após Moon Lord",
+    "recipe": "10 Luminite Bars + 5 de cada fragmento lunar; Ancient Manipulator",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "AtumEssence_Amplification"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 90,
+    "id": "DioscuriBond",
+    "name": "Laço dos Dióscuros",
+    "category": "8.8. Relíquias especiais",
+    "planned_effects": [
+      "Vínculo entre jogadores.",
+      "Compartilhamento parcial de cura.",
+      "Compartilhamento de buffs elegíveis.",
+      "Interface exclusiva."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": "Vínculo Divino",
+    "interface_status": "Implementada; validação gráfica pendente",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "DioscuriBond_ConsentBond",
+      "DioscuriBond_SharedBuffs"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 91,
+    "id": "ArtemisQuiver",
+    "name": "Aljava de Ártemis",
+    "category": "Equipamentos especializados em Terraria",
+    "planned_effects": [
+      "Especialização Ranged.",
+      "Dano adicional.",
+      "Economia de flechas.",
+      "Flechas lunares adicionais."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "ArtemisQuiver_RangedDamage",
+      "ArtemisQuiver_AmmoEconomy",
+      "ArtemisQuiver_ArrowShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 92,
+    "id": "ErosBow",
+    "name": "Arco de Eros",
+    "category": "Equipamentos especializados em Terraria",
+    "planned_effects": [
+      "Projéteis aplicam marcas.",
+      "Marcas atraem projéteis aliados compatíveis."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "ErosBow_HomingMark"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 93,
+    "id": "HouYiBow",
+    "name": "Arco de Hou Yi",
+    "category": "Equipamentos especializados em Terraria",
+    "planned_effects": [
+      "Disparos geram flechas solares perfurantes."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "HouYiBow_ArrowShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 94,
+    "id": "ArgosEye",
+    "name": "Olho de Argos",
+    "category": "Equipamentos especializados em Terraria",
+    "planned_effects": [
+      "Olhos espectrais orbitais.",
+      "Lasers automáticos."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "ArgosEye_Companions"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 95,
+    "id": "MoiraiSpindle",
+    "name": "Fuso das Moiras",
+    "category": "Equipamentos especializados em Terraria",
+    "planned_effects": [
+      "Manipulação de probabilidades.",
+      "Críticos.",
+      "Esquivas.",
+      "Efeitos aleatórios elegíveis."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "MoiraiSpindle_Luck",
+      "MoiraiSpindle_Crit",
+      "MoiraiSpindle_Dodge",
+      "MoiraiSpindle_FortuneProc"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 96,
+    "id": "PandoraBox",
+    "name": "Caixa de Pandora",
+    "category": "Equipamentos especializados em Terraria",
+    "planned_effects": [
+      "Bênçãos poderosas acompanhadas de maldições.",
+      "Diferentes variantes determinam os efeitos.",
+      "Sem interface exclusiva."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "PandoraBox_PandoraPower",
+      "PandoraBox_PandoraVariant"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 97,
+    "id": "PrometheusFlame",
+    "name": "Chama de Prometeu",
+    "category": "Equipamentos especializados em Terraria",
+    "planned_effects": [
+      "Dano flamejante aumenta durante combate.",
+      "Chamas persistentes.",
+      "Projéteis adicionais."
+    ],
+    "progression": "Hardmode",
+    "recipe": "8 barras de Mythril/Orichalcum + 5 Souls of Light + 5 Souls of Night; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "PrometheusFlame_CombatFlame",
+      "PrometheusFlame_HitShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 98,
+    "id": "PrometheusChains",
+    "name": "Correntes de Prometeu",
+    "category": "Equipamentos especializados em Terraria",
+    "planned_effects": [
+      "Correntes espectrais prendem inimigos comuns.",
+      "Enfraquecem chefes sem interromper indevidamente suas mecânicas."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "PrometheusChains_BindHit",
+      "PrometheusChains_HitShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 99,
+    "id": "OrpheusLyre",
+    "name": "Lira de Orfeu",
+    "category": "Equipamentos especializados em Terraria",
+    "planned_effects": [
+      "Ondas musicais automáticas.",
+      "Cura.",
+      "Dano.",
+      "Suporte para aliados.",
+      "Compatibilidade opcional com Bard e Healer do Thorium."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "OrpheusLyre_PeriodicShot",
+      "OrpheusLyre_HealAura"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 100,
+    "id": "ThanatosScythe",
+    "name": "Foice de Tânatos",
+    "category": "Equipamentos especializados em Terraria",
+    "planned_effects": [
+      "Executa inimigos comuns com pouca vida.",
+      "Dano adicional contra chefes feridos.",
+      "Não executar chefes instantaneamente."
+    ],
+    "progression": "Após Plantera",
+    "recipe": "15 Chlorophyte Bars + 5 Ectoplasm; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "ThanatosScythe_Execute"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 101,
+    "id": "PersephoneVeil",
+    "name": "Véu de Perséfone",
+    "category": "Equipamentos especializados em Terraria",
+    "planned_effects": [
+      "Espíritos curativos.",
+      "Almas ofensivas.",
+      "Alternância automática."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "PersephoneVeil_SeasonSpirits",
+      "PersephoneVeil_PeriodicShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 102,
+    "id": "KairosHourglass",
+    "name": "Ampulheta de Kairós",
+    "category": "Equipamentos especializados em Terraria",
+    "planned_effects": [
+      "Acumula cargas temporais.",
+      "Acelera efeitos passivos elegíveis."
+    ],
+    "progression": "Após Plantera",
+    "recipe": "15 Chlorophyte Bars + 5 Ectoplasm; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "KairosHourglass_TemporalRate",
+      "KairosHourglass_TemporalCharge"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 103,
+    "id": "JormungandrFang",
+    "name": "Presa de Jörmungandr",
+    "category": "Equipamentos especializados em Terraria",
+    "planned_effects": [
+      "Serpente espectral permanente.",
+      "Ataques em área."
+    ],
+    "progression": "Após Plantera",
+    "recipe": "15 Chlorophyte Bars + 5 Ectoplasm; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "JormungandrFang_Companions",
+      "JormungandrFang_HitShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 104,
+    "id": "LeviathanScales",
+    "name": "Escamas de Leviatã",
+    "category": "Equipamentos especializados em Terraria",
+    "planned_effects": [
+      "Proteção aquática.",
+      "Tentáculos defensivos.",
+      "Resistência a dano elegível."
+    ],
+    "progression": "Após Plantera",
+    "recipe": "15 Chlorophyte Bars + 5 Ectoplasm; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "LeviathanScales_DamageResistance",
+      "LeviathanScales_WaterMove",
+      "LeviathanScales_Companions"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 105,
+    "id": "HolyGrail",
+    "name": "Cálice do Santo Graal",
+    "category": "Equipamentos especializados em Terraria",
+    "planned_effects": [
+      "Armazena parte da cura excedente.",
+      "Libera cura automaticamente quando necessário."
+    ],
+    "progression": "Após Plantera",
+    "recipe": "15 Chlorophyte Bars + 5 Ectoplasm; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "HolyGrail_OverhealReserve"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 106,
+    "id": "Ananta",
+    "name": "Ananta",
+    "category": "Equipamentos especializados em Terraria",
+    "planned_effects": [
+      "Desbloqueia slots adicionais de acessórios conforme progressão.",
+      "Teto inicial proposto de cinco slots adicionais.",
+      "Sem interface exclusiva.",
+      "Não permitir duplicação de slots ao combinar acessórios."
+    ],
+    "progression": "Após Plantera",
+    "recipe": "15 Chlorophyte Bars + 5 Ectoplasm; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "Ananta_NativeSlots"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 107,
+    "id": "TsukumogamiArmor",
+    "name": "Armadura Tsukumogami",
+    "category": "Equipamentos especializados em Terraria",
+    "planned_effects": [
+      "Armadura viva.",
+      "Assimila características de outras armaduras.",
+      "Interface exclusiva."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": "Assimilação de Armaduras",
+    "interface_status": "Implementada; validação gráfica pendente",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "TsukumogamiArmor_ArmorEcho",
+      "TsukumogamiArmor_ArmorAssimilation"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 108,
+    "id": "TsukumogamiSword",
+    "name": "Espada Tsukumogami",
+    "category": "Equipamentos especializados em Terraria",
+    "planned_effects": [
+      "Espada viva.",
+      "Assimila características de outras armas.",
+      "Interface exclusiva."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": "Assimilação de Armas",
+    "interface_status": "Implementada; validação gráfica pendente",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "TsukumogamiSword_WeaponEcho",
+      "TsukumogamiSword_HitShot",
+      "TsukumogamiSword_WeaponAssimilation"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  },
+  {
+    "number": 109,
+    "id": "TritonTrident",
+    "name": "Tridente de Tritão",
+    "category": "Equipamentos especializados em Terraria",
+    "planned_effects": [
+      "Invoca criaturas marinhas.",
+      "Redemoinhos.",
+      "Ataques aquáticos automáticos."
+    ],
+    "progression": "Após os três mecânicos",
+    "recipe": "12 Hallowed Bars + 5 Souls of Might; Mythril Anvil",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "TritonTrident_Companions",
+      "TritonTrident_PeriodicShot"
+    ],
+    "gameplay_test_status": "Pendente",
+    "multiplayer_validation": "Pendente",
+    "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+  }
+]

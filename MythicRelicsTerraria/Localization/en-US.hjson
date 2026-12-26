@@ -1,0 +1,2550 @@
+Mods: {
+	MythicRelicsTerraria: {
+		Items: {
+			GiantHeart: {
+				DisplayName: Giant Heart
+				Tooltip:
+					'''
+					+40 maximum life and +6 defense
+					Knockback immunity
+					Emergency barrier worth 20% maximum life; 90 s cooldown
+					'''
+			}
+
+			HermesBoots: {
+				DisplayName: Hermes' Boots
+				Tooltip:
+					'''
+					+10% movement and +20% acceleration
+					Improved running and continuous jumps
+					Mail of the Gods is still in development
+					Shared 20-slot world vault; right-click to open.
+					'''
+			}
+
+			NjordRing: {
+				DisplayName: Njord's Ring
+				Tooltip:
+					'''
+					Aquatic breathing and swimming
+					Improved movement and regeneration in water
+					Speeds up underwater mining.
+					'''
+			}
+
+			MerlinRobe: {
+				DisplayName: Merlin's Robe
+				Tooltip:
+					'''
+					+60 maximum mana and +12% magic damage
+					Reduces mana cost by 15%
+					Automatically attacks nearby enemies for 32 base damage every 1.5 s.
+					'''
+			}
+
+			HerculesCuirass: {
+				DisplayName: Hercules' Cuirass
+				Tooltip:
+					'''
+					+15 defense and knockback immunity
+					Reduces NPC contact damage by 10%
+					Hitting generates an automatic 45 base-damage projectile; 1.5 s cooldown.
+					'''
+			}
+
+			PhoenixFeather: {
+				DisplayName: Phoenix Feather
+				Tooltip:
+					'''
+					Prevents fatal damage and restores 30% maximum life outside PvP
+					3 s immunity; 180 s cooldown
+					Cooldown persists through unequipping, death and logout
+					Rebirth fires flames at enemies within 28 tiles.
+					'''
+			}
+
+			BaldurShield: {
+				DisplayName: Baldur's Immortal Shield
+				Tooltip:
+					'''
+					+12 defense
+					Reduces final incoming damage by 15%
+					Reduces hits worth at least 25% of maximum life by 25%.
+					Reduces initial duration of eligible common debuffs by 30%.
+					'''
+			}
+
+			SleipnirFootsteps: {
+				DisplayName: Sleipnir Footsteps
+				Tooltip:
+					'''
+					Grants 2 additional native jumps.
+					+30% horizontal air speed.
+					Adds 1 units to initial jump speed.
+					Allows wall clinging and sliding.
+					Fall damage immunity.
+					Landing after a fast fall generates an automatic 28 base-damage projectile; 1.5 s cooldown.
+					'''
+			}
+
+			SusanooSandals: {
+				DisplayName: Susanoo Sandals
+				Tooltip:
+					'''
+					+15% movement speed.
+					Running generates an automatic 24 base-damage projectile; 1 s cooldown.
+					Reflects nearby common vanilla hostile arrows; 2 s cooldown. Does not rewrite special boss attacks.
+					Five hits on the same target release a discharge.
+					'''
+			}
+
+			NezhaWheels: {
+				DisplayName: Nezha Wheels
+				Tooltip:
+					'''
+					+25% movement speed.
+					Running generates an automatic 32 base-damage projectile; 0.75 s cooldown.
+					Flying generates an automatic 30 base-damage projectile; 1 s cooldown.
+					Landing after a fast fall generates an automatic 42 base-damage projectile; 2 s cooldown.
+					Immunity to On Fire and Burning.
+					Running fires flames from your feet every 0.5 s.
+					'''
+			}
+
+			IcarusWings: {
+				DisplayName: Icarus Wings
+				Tooltip:
+					'''
+					Grants native flight for up to 2.5 s; preserves longer flight from other wings.
+					+15% horizontal air speed.
+					Fall damage immunity.
+					Flying generates an automatic 22 base-damage projectile; 1 s cooldown.
+					Hold jump to glide while falling.
+					'''
+			}
+
+			ReinforcedIcarusWings: {
+				DisplayName: Reinforced Icarus Wings
+				Tooltip:
+					'''
+					Automatically replenishes flight time while equipped.
+					+40% horizontal air speed.
+					Adds 2.5 units to initial jump speed.
+					Fall damage immunity.
+					Flying generates an automatic 60 base-damage projectile; 0.583333 s cooldown.
+					Reflects nearby common vanilla hostile arrows; 2 s cooldown. Does not rewrite special boss attacks.
+					Accelerates ascent during active flight.
+					'''
+			}
+
+			AriadneThread: {
+				DisplayName: Ariadne Thread
+				Tooltip: Records safe ground and returns on fatal damage with 20% life; 180 s cooldown. Disabled during bosses and PvP.
+			}
+
+			WukongSash: {
+				DisplayName: Wukong Sash
+				Tooltip:
+					'''
+					+25% size for compatible melee weapons.
+					+10% melee attack speed.
+					+10% movement speed.
+					Hitting generates an automatic 18 base-damage projectile; 1.5 s cooldown.
+					'''
+			}
+
+			GaneshaBelt: {
+				DisplayName: Ganesha Belt
+				Tooltip:
+					'''
+					Knockback immunity.
+					Periodically removes eligible common debuffs every 5 s. Does not remove potion sickness.
+					Immunity to poison, darkness, confusion, silence, slow, weakness and bleeding.
+					After cleansing, protects against removed effects for 2 s.
+					'''
+			}
+
+			BrokkBracelet: {
+				DisplayName: Brokk Bracelet
+				Tooltip:
+					'''
+					Reduces mining interval by 25%.
+					+3 blocks of reach.
+					Right-click configures up to 9×9 area or 160-tile veins; respects pickaxe power and protected tiles.
+					'''
+			}
+
+			SindriBracelet: {
+				DisplayName: Sindri Bracelet
+				Tooltip:
+					'''
+					Highlights treasures and enables ore information.
+					15% chance for an extra ore or gem from eligible vanilla tiles.
+					'''
+			}
+
+			HephaestusGloves: {
+				DisplayName: Hephaestus Gloves
+				Tooltip:
+					'''
+					Reduces reforge costs by 20%; combined reductions are capped at 50%.
+					15% ammo conservation chance; Artemis affects arrows only.
+					15% chance to preserve eligible potions and food; excludes placeables and summoners.
+					Chance to preserve potion and ammo ingredients, keeping at least one; those recipes cannot be shimmer-decrafted.
+					'''
+			}
+
+			MagnesHeart: {
+				DisplayName: Magnes Heart
+				Tooltip: Attracts items, coins, hearts and mana within 30 tiles.
+			}
+
+			MidasCrown: {
+				DisplayName: Midas Crown
+				Tooltip:
+					'''
+					+30% enemy coin value for the wearer's kills; excludes statue spawns.
+					Normal hits apply this relic's elemental debuff for 3 s.
+					'''
+			}
+
+			DemeterRing: {
+				DisplayName: Demeter Ring
+				Tooltip:
+					'''
+					Harvests one nearby mature herb every 2 s; replants using inventory seeds.
+					Harvesting blooming herbs grants one extra herb.
+					One nearby immature herb matures every 5 s.
+					'''
+			}
+
+			FreyaNecklace: {
+				DisplayName: Freya Necklace
+				Tooltip:
+					'''
+					Enables the native shop discount.
+					+15 fishing power.
+					20% chance for an extra caught item; excludes quests and creatures.
+					'''
+			}
+
+			LakshmiLotus: {
+				DisplayName: Lakshmi Lotus
+				Tooltip:
+					'''
+					+0.2 luck.
+					10% chance for an extra ore or gem from eligible vanilla tiles.
+					Adds 10% chance for extra ore and gems.
+					'''
+			}
+
+			LonoSeed: {
+				DisplayName: Lono Seed
+				Tooltip:
+					'''
+					Harvesting a mature herb restores 5 life.
+					Restores 2 life to the wearer and nearby same-team allies every 3 s.
+					Harvesting provides food and healing; 3 s cooldown.
+					'''
+			}
+
+			InariMantle: {
+				DisplayName: Inari Mantle
+				Tooltip:
+					'''
+					Permanent spirit fox and resource attraction within 30 tiles.
+					Harvests one nearby mature herb every 3 s; replants using inventory seeds.
+					'''
+			}
+
+			FlamingGoldenEyes: {
+				DisplayName: Flaming Golden Eyes
+				Tooltip:
+					'''
+					Reduces reforge costs by 30%; combined reductions are capped at 50%.
+					Right-click selects compatible prefixes, paid with inventory coins.
+					'''
+			}
+
+			SeshatSeal: {
+				DisplayName: Seshat Seal
+				Tooltip:
+					'''
+					+8% held-weapon class damage when the weapon has a prefix.
+					Reduces reforge costs by 10%; combined reductions are capped at 50%.
+					Right-click upgrades equipment to +10 at increasing cost. Weapons: +2% damage per level; armor: +1 defense; accessories: defense every two levels.
+					'''
+			}
+
+			HeimdallEye: {
+				DisplayName: Heimdall Eye
+				Tooltip:
+					'''
+					Highlights creatures and enables the lifeform analyzer.
+					Displays nearby enemy life, defense and distance.
+					'''
+			}
+
+			ApolloEye: {
+				DisplayName: Apollo Eye
+				Tooltip:
+					'''
+					Illuminates the area around the wearer.
+					Improves visibility in dark environments.
+					Automatically attacks nearby enemies for 25 base damage every 1.5 s.
+					'''
+			}
+
+			HorusEye: {
+				DisplayName: Horus Eye
+				Tooltip:
+					'''
+					Highlights treasures and enables ore information.
+					Highlights traps with the native system.
+					'''
+			}
+
+			ThothMonocle: {
+				DisplayName: Thoth Monocle
+				Tooltip:
+					'''
+					Enables native informational accessory readings.
+					Extends newly applied eligible positive buffs by 25%, up to 10 minutes.
+					Displays nearby enemy life, defense and distance.
+					'''
+			}
+
+			OdinVision: {
+				DisplayName: Odin Vision
+				Tooltip:
+					'''
+					Hits mark enemies to take 10% more damage for 4 s.
+					Displays nearby enemy life, defense and distance.
+					'''
+			}
+
+			AthenaAegis: {
+				DisplayName: Athena Aegis
+				Tooltip:
+					'''
+					15% chance to block a dodgeable hit; 1.5 s cooldown.
+					Reflects nearby common vanilla hostile arrows; 2 s cooldown. Does not rewrite special boss attacks.
+					Blocking empowers the next attack by 20% for up to 3 s.
+					'''
+			}
+
+			SphinxNemesis: {
+				DisplayName: Sphinx Nemesis
+				Tooltip:
+					'''
+					Hitting with 3 different classes grants 15% damage reduction until death.
+					Taking damage generates an automatic 28 base-damage projectile; 2 s cooldown.
+					Three different damage classes create a 15% maximum-life reserve; consumes runes and has a cooldown.
+					'''
+			}
+
+			NuwaStone: {
+				DisplayName: Nuwa Stone
+				Tooltip:
+					'''
+					Reduces damage by 15% after 5 seconds out of combat.
+					+3 life per second after 5 seconds out of combat.
+					Immunity to On Fire and Burning.
+					Out of combat, creates a 15% maximum-life reserve for up to 10 s; 10 s cooldown.
+					Reduces incoming damage while affected by burning, frost, poison or electricity.
+					'''
+			}
+
+			IsisTear: {
+				DisplayName: Isis Tear
+				Tooltip:
+					'''
+					+20% healing from life-recovery items.
+					+1 life per second, subject to Terraria's regeneration rules.
+					Periodically removes eligible common debuffs every 8 s. Does not remove potion sickness.
+					'''
+			}
+
+			GuanYuBreastplate: {
+				DisplayName: Guan Yu Breastplate
+				Tooltip:
+					'''
+					12% chance to block a dodgeable hit; 1.5 s cooldown.
+					Blocking empowers the next attack by 25% for up to 3 s.
+					Taking damage generates an automatic 38 base-damage projectile; 1.5 s cooldown.
+					'''
+			}
+
+			VishnuConch: {
+				DisplayName: Vishnu Conch
+				Tooltip:
+					'''
+					Reduces final incoming damage by 8%.
+					Restores 4 life to the wearer and nearby same-team allies every 2 s.
+					Nearby teammates receive 8% damage resistance.
+					'''
+			}
+
+			IshtarAmulet: {
+				DisplayName: Ishtar Amulet
+				Tooltip:
+					'''
+					Taking damage generates an automatic 35 base-damage projectile; 1.5 s cooldown.
+					Reduces damage by 10% after 5 seconds out of combat.
+					Out of combat, creates a 12% maximum-life reserve for up to 10 s; 8 s cooldown.
+					'''
+			}
+
+			EreshkigalMantle: {
+				DisplayName: Ereshkigal Mantle
+				Tooltip:
+					'''
+					Stores up to 20 souls from kills; consumes one to reduce a hit by 20% and restore life.
+					Eligible kills restore 3 life; 2 s cooldown.
+					'''
+			}
+
+			KhepriScarab: {
+				DisplayName: Khepri Scarab
+				Tooltip:
+					'''
+					Maintains 1 automatic companion(s) while equipped; they disappear when unequipped.
+					10% chance to dodge an eligible hit; 4 s cooldown.
+					Avoids a hit that would leave life below 15%; 30 s cooldown; excludes PvP and unavoidable hits.
+					'''
+			}
+
+			AmaterasuMirror: {
+				DisplayName: Amaterasu Mirror
+				Tooltip:
+					'''
+					Reflects nearby common vanilla hostile arrows; 1.5 s cooldown. Does not rewrite special boss attacks.
+					Taking damage generates an automatic 40 base-damage projectile; 2 s cooldown.
+					'''
+			}
+
+			TezcatlipocaMirror: {
+				DisplayName: Tezcatlipoca Mirror
+				Tooltip:
+					'''
+					10% chance to dodge an eligible hit; 3 s cooldown.
+					Hitting generates an automatic 24 base-damage projectile; 2 s cooldown.
+					'''
+			}
+
+			SekhmetJewel: {
+				DisplayName: Sekhmet Jewel
+				Tooltip:
+					'''
+					Normal hits restore up to 2 life every 2 s, respecting the native life-steal reserve.
+					Hitting generates an automatic 25 base-damage projectile; 1.5 s cooldown.
+					Eligible kills restore 3 life; 2 s cooldown.
+					'''
+			}
+
+			FenrirFang: {
+				DisplayName: Fenrir Fang
+				Tooltip:
+					'''
+					+12% melee damage.
+					Normal hits apply this relic's elemental debuff for 3 s.
+					Hitting generates an automatic 25 base-damage projectile; 1.33333 s cooldown.
+					'''
+			}
+
+			CerberusWrath: {
+				DisplayName: Cerberus Wrath
+				Tooltip: Maintains 3 automatic companion(s) while equipped; they disappear when unequipped.
+			}
+
+			KaliHands: {
+				DisplayName: Kali Hands
+				Tooltip:
+					'''
+					+15% melee attack speed.
+					Up to 10 hits accumulate +12% melee damage; taking damage breaks the combo.
+					Hitting generates an automatic 28 base-damage projectile; 1 s cooldown.
+					'''
+			}
+
+			MauiBracelet: {
+				DisplayName: Maui Bracelet
+				Tooltip:
+					'''
+					Hits pull eligible common enemies toward the wearer.
+					+6 armor penetration.
+					Hitting generates an automatic 22 base-damage projectile; 1.5 s cooldown.
+					+15% damage against knockback-immune targets.
+					'''
+			}
+
+			CuchulainnHelm: {
+				DisplayName: Cuchulainn Helm
+				Tooltip: Missing life grants up to +30% melee damage and half that bonus in attack speed.
+			}
+
+			AresBanner: {
+				DisplayName: Ares Banner
+				Tooltip:
+					'''
+					+4% melee damage per nearby enemy, up to 8 enemies.
+					Kills grant +15% damage for 5 s.
+					'''
+			}
+
+			ThorBelt: {
+				DisplayName: Thor Belt
+				Tooltip: A critical hit generates an automatic 40 base-damage projectile; 1 s cooldown.
+			}
+
+			SobekBelt: {
+				DisplayName: Sobek Belt
+				Tooltip:
+					'''
+					Automatically attacks nearby enemies for 35 base damage every 1.33333 s.
+					Removes water slowdown and grants +20% horizontal speed in water.
+					'''
+			}
+
+			LughInsignia: {
+				DisplayName: Lugh Insignia
+				Tooltip:
+					'''
+					Up to 10 hits accumulate +12% melee damage; taking damage breaks the combo.
+					+6 percentage points of critical chance.
+					+8 armor penetration.
+					Hitting generates an automatic 30 base-damage projectile; 2 s cooldown.
+					'''
+			}
+
+			TlaltecuhtliHeart: {
+				DisplayName: Tlaltecuhtli Heart
+				Tooltip:
+					'''
+					Landing after a fast fall generates an automatic 60 base-damage projectile; 2 s cooldown.
+					Hitting generates an automatic 38 base-damage projectile; 2 s cooldown.
+					'''
+			}
+
+			EnkiSeal: {
+				DisplayName: Enki Seal
+				Tooltip:
+					'''
+					+6 mana regeneration bonus.
+					+15% eligible offensive cooldown rate; combined cap 60%. Does not accelerate revivals.
+					Recovering mana generates an automatic 30 base-damage projectile; 1.5 s cooldown.
+					'''
+			}
+
+			ZeusNecklace: {
+				DisplayName: Zeus Necklace
+				Tooltip:
+					'''
+					Hitting generates an automatic 35 base-damage projectile; 1.25 s cooldown.
+					Automatically attacks nearby enemies for 30 base damage every 2 s.
+					Hits fire lightning at up to three enemies near the target.
+					'''
+			}
+
+			PoseidonFragment: {
+				DisplayName: Poseidon Fragment
+				Tooltip:
+					'''
+					Hitting generates an automatic 35 base-damage projectile; 1.5 s cooldown.
+					Automatically attacks nearby enemies for 30 base damage every 2.5 s.
+					'''
+			}
+
+			RaEye: {
+				DisplayName: Ra Eye
+				Tooltip:
+					'''
+					Maintains 1 automatic companion(s) while equipped; they disappear when unequipped.
+					Normal hits apply this relic's elemental debuff for 3 s.
+					'''
+			}
+
+			DiachronicBracelet: {
+				DisplayName: Diachronic Bracelet
+				Tooltip: Hits create a 45 base-damage explosion after 0.5 s; 1.5 s cooldown.
+			}
+
+			ChangeRing: {
+				DisplayName: Change Ring
+				Tooltip:
+					'''
+					+15% damage at night.
+					Automatically attacks nearby enemies for 32 base damage every 1.5 s.
+					'''
+			}
+
+			BrigidRing: {
+				DisplayName: Brigid Ring
+				Tooltip:
+					'''
+					+15% healing from life-recovery items.
+					Receiving healing grants +12% magic damage for 3 s.
+					Automatically attacks nearby enemies for 25 base damage every 2.5 s.
+					'''
+			}
+
+			TlalocBracelet: {
+				DisplayName: Tlaloc Bracelet
+				Tooltip:
+					'''
+					Automatically attacks nearby enemies for 35 base damage every 1.25 s.
+					+15% magic damage during rain.
+					'''
+			}
+
+			QuetzalcoatlNecklace: {
+				DisplayName: Quetzalcoatl Necklace
+				Tooltip:
+					'''
+					Hitting generates an automatic 35 base-damage projectile; 1.5 s cooldown.
+					Automatically attacks nearby enemies for 25 base damage every 2 s.
+					'''
+			}
+
+			RaijinCrown: {
+				DisplayName: Raijin Crown
+				Tooltip:
+					'''
+					Every 10 normal hits releases a 65 base-damage discharge; minimum 2 s cooldown.
+					Hits fire lightning at up to three enemies near the target.
+					'''
+			}
+
+			HuitzilopochtliTotem: {
+				DisplayName: Huitzilopochtli Totem
+				Tooltip:
+					'''
+					Maintains 2 automatic companion(s) while equipped; they disappear when unequipped.
+					Illuminates the area around the wearer.
+					'''
+			}
+
+			DagdaHarp: {
+				DisplayName: Dagda Harp
+				Tooltip:
+					'''
+					Cycles every 15 s: regeneration, damage, penetration and defense.
+					Automatically attacks nearby enemies for 28 base damage every 2 s.
+					The active season alternates healing, fire, weakening and frost.
+					'''
+			}
+
+			ShivaAshes: {
+				DisplayName: Shiva Ashes
+				Tooltip:
+					'''
+					Hits create a 60 base-damage explosion after 0.5 s; 1.5 s cooldown.
+					An eligible kill generates an automatic 45 base-damage projectile; 1.5 s cooldown.
+					Hits fire energy at up to three nearby enemies.
+					'''
+			}
+
+			PeleHeart: {
+				DisplayName: Pele Heart
+				Tooltip:
+					'''
+					Lava immunity and protection from hot blocks.
+					Immunity to On Fire and Burning.
+					Landing after a fast fall generates an automatic 45 base-damage projectile; 1.5 s cooldown.
+					Automatically attacks nearby enemies for 30 base damage every 2 s.
+					'''
+			}
+
+			KanaloaConch: {
+				DisplayName: Kanaloa Conch
+				Tooltip:
+					'''
+					Maintains 2 automatic companion(s) while equipped; they disappear when unequipped.
+					Reflects nearby common vanilla hostile arrows; 3 s cooldown. Does not rewrite special boss attacks.
+					'''
+			}
+
+			KaneSpring: {
+				DisplayName: Kane Spring
+				Tooltip:
+					'''
+					Restores 6 life to the wearer and nearby same-team allies every 3 s.
+					Restores 8 mana to the wearer and nearby same-team allies every 3 s.
+					'''
+			}
+
+			ShamashCrown: {
+				DisplayName: Shamash Crown
+				Tooltip:
+					'''
+					Hits mark enemies to take 10% more damage for 4 s.
+					Hitting generates an automatic 45 base-damage projectile; 1.5 s cooldown.
+					'''
+			}
+
+			HadesRing: {
+				DisplayName: Hades Ring
+				Tooltip:
+					'''
+					+1 native minion slot.
+					+10% summon damage.
+					An eligible kill generates an automatic 25 base-damage projectile; 1.5 s cooldown.
+					'''
+			}
+
+			AnubisMask: {
+				DisplayName: Anubis Mask
+				Tooltip:
+					'''
+					Maintains 1 automatic companion(s) while equipped; they disappear when unequipped.
+					Stores up to 20 souls from kills; consumes one to reduce a hit by 20% and restore life.
+					'''
+			}
+
+			SolomonSeal: {
+				DisplayName: Solomon Seal
+				Tooltip:
+					'''
+					+1 native sentry slot.
+					+10% summon damage.
+					Maintains 1 automatic companion(s) while equipped; they disappear when unequipped.
+					'''
+			}
+
+			MorriganCloak: {
+				DisplayName: Morrigan Cloak
+				Tooltip:
+					'''
+					An eligible kill generates an automatic 35 base-damage projectile; 1 s cooldown.
+					Kills grant +12% damage for 5 s.
+					'''
+			}
+
+			Gjallarhorn: {
+				DisplayName: Gjallarhorn
+				Tooltip: Maintains 3 automatic companion(s) while equipped; they disappear when unequipped.
+			}
+
+			HecateLantern: {
+				DisplayName: Hecate Lantern
+				Tooltip:
+					'''
+					Maintains 3 automatic companion(s) while equipped; they disappear when unequipped.
+					Reduces final incoming damage by 5%.
+					Restores 2 life to the wearer and nearby same-team allies every 3 s.
+					Spirits heal 3 life every 3 s.
+					'''
+			}
+
+			OsirisAnkh: {
+				DisplayName: Osiris Ankh
+				Tooltip:
+					'''
+					Maintains 1 automatic companion(s) while equipped; they disappear when unequipped.
+					Reduces final incoming damage by 10%.
+					Out of combat, creates a 15% maximum-life reserve for up to 10 s; 15 s cooldown.
+					'''
+			}
+
+			KitsuneScroll: {
+				DisplayName: Kitsune Scroll
+				Tooltip:
+					'''
+					Maintains 2 automatic companion(s) while equipped; they disappear when unequipped.
+					Normal hits apply this relic's elemental debuff for 3 s.
+					The fox grows with the variety of defeated creatures.
+					'''
+			}
+
+			MonkeyKingGourd: {
+				DisplayName: Monkey King Gourd
+				Tooltip: Maintains 3 automatic companion(s) while equipped; they disappear when unequipped.
+			}
+
+			TartarusSeed: {
+				DisplayName: Tartarus Seed
+				Tooltip: Reanimates up to five defeated creatures selected in the interface. Allies use bounded spectral combat, without arbitrary AI copying.
+			}
+
+			GilgameshBelt: {
+				DisplayName: Gilgamesh Belt
+				Tooltip: Stored weapons attack through portals. Compatible echoes use their projectiles; others use an adapter. Mana and ammo are consumed. Right-click configures up to 20 weapons.
+			}
+
+			OuroborosRing: {
+				DisplayName: Ouroboros Ring
+				Tooltip:
+					'''
+					+20% eligible offensive cooldown rate; combined cap 60%. Does not accelerate revivals.
+					May halve an active offensive cooldown; never resets resurrection or itself.
+					'''
+			}
+
+			NyxCloak: {
+				DisplayName: Nyx Cloak
+				Tooltip: Invisibility after 5 s out of combat, reduced aggro and a 20% stronger opening hit.
+			}
+
+			UzumeBell: {
+				DisplayName: Uzume Bell
+				Tooltip:
+					'''
+					Periodically removes eligible common debuffs every 5 s. Does not remove potion sickness.
+					Automatically attacks nearby enemies for 28 base damage every 2.5 s.
+					'''
+			}
+
+			AmaltheiaCornucopia: {
+				DisplayName: Amaltheia Cornucopia
+				Tooltip: Generates food and needed hearts/mana every 30 s; limits nearby ground pickups.
+			}
+
+			LokiCrown: {
+				DisplayName: Loki Crown
+				Tooltip: Right-click selects a defeated creature. Adapts appearance, jump, flight, defense and lava immunity; preserves player controls and collision.
+			}
+
+			CronosRing: {
+				DisplayName: Cronos Ring
+				Tooltip:
+					'''
+					Slows nearby common vanilla hostile arrows; preserves special boss attacks.
+					Hitting generates an automatic 30 base-damage projectile; 2 s cooldown.
+					'''
+			}
+
+			AtumEssence: {
+				DisplayName: Atum Essence
+				Tooltip: +10% damage, attack speed, movement and base life/mana; no recursive feedback.
+			}
+
+			DioscuriBond: {
+				DisplayName: Dioscuri Bond
+				Tooltip:
+					'''
+					Right-click to offer, accept or cancel a bond. Nearby bonded wearers restore 3 life every 3 s.
+					Shares eligible temporary vanilla buffs with the nearby consenting partner.
+					'''
+			}
+
+			ArtemisQuiver: {
+				DisplayName: Artemis Quiver
+				Tooltip:
+					'''
+					+12% ranged damage.
+					20% ammo conservation chance; Artemis affects arrows only.
+					Firing arrows generates an automatic 25 base-damage projectile; 1 s cooldown.
+					'''
+			}
+
+			ErosBow: {
+				DisplayName: Eros Bow
+				Tooltip: Hits mark a target; the wearer's eligible arrows steer toward it.
+			}
+
+			HouYiBow: {
+				DisplayName: Hou Yi Bow
+				Tooltip: Firing arrows generates an automatic 45 base-damage projectile; 1 s cooldown.
+			}
+
+			ArgosEye: {
+				DisplayName: Argos Eye
+				Tooltip: Maintains 3 automatic companion(s) while equipped; they disappear when unequipped.
+			}
+
+			MoiraiSpindle: {
+				DisplayName: Moirai Spindle
+				Tooltip:
+					'''
+					+0.1 luck.
+					+6 percentage points of critical chance.
+					6% chance to dodge an eligible hit; 4 s cooldown.
+					During combat, grants brief random luck or damage blessings.
+					'''
+			}
+
+			PandoraBox: {
+				DisplayName: Pandora Box
+				Tooltip:
+					'''
+					Initial variant: +25% damage and -10 defense while equipped.
+					Each crafted box receives one of four blessings with a curse; the variant is preserved on the item.
+					'''
+			}
+
+			PrometheusFlame: {
+				DisplayName: Prometheus Flame
+				Tooltip:
+					'''
+					+20% damage during combat and for 5 s after the last hit.
+					Hitting generates an automatic 30 base-damage projectile; 1.5 s cooldown.
+					'''
+			}
+
+			PrometheusChains: {
+				DisplayName: Prometheus Chains
+				Tooltip:
+					'''
+					Hits apply Ichor and slow eligible common enemies; bosses retain their movement.
+					Hitting generates an automatic 28 base-damage projectile; 2 s cooldown.
+					'''
+			}
+
+			OrpheusLyre: {
+				DisplayName: Orpheus Lyre
+				Tooltip:
+					'''
+					Automatically attacks nearby enemies for 35 base damage every 2 s.
+					Restores 4 life to the wearer and nearby same-team allies every 3 s.
+					'''
+			}
+
+			ThanatosScythe: {
+				DisplayName: Thanatos Scythe
+				Tooltip: Executes isolated common enemies below 10% life; +15% damage against bosses below 25%. Never executes bosses.
+			}
+
+			PersephoneVeil: {
+				DisplayName: Persephone Veil
+				Tooltip:
+					'''
+					Alternates every 10 s between regeneration and magic power.
+					Automatically attacks nearby enemies for 30 base damage every 2 s.
+					'''
+			}
+
+			KairosHourglass: {
+				DisplayName: Kairos Hourglass
+				Tooltip:
+					'''
+					+15% eligible offensive cooldown rate; combined cap 60%. Does not accelerate revivals.
+					Combat builds up to five seconds of charge; speeds up eligible offensive cooldowns and helps mana regeneration.
+					'''
+			}
+
+			JormungandrFang: {
+				DisplayName: Jormungandr Fang
+				Tooltip:
+					'''
+					Maintains 1 automatic companion(s) while equipped; they disappear when unequipped.
+					Hitting generates an automatic 45 base-damage projectile; 2 s cooldown.
+					'''
+			}
+
+			LeviathanScales: {
+				DisplayName: Leviathan Scales
+				Tooltip:
+					'''
+					Reduces final incoming damage by 8%.
+					Removes water slowdown and grants +20% horizontal speed in water.
+					Maintains 2 automatic companion(s) while equipped; they disappear when unequipped.
+					'''
+			}
+
+			HolyGrail: {
+				DisplayName: Holy Grail
+				Tooltip: Stores half of excess potion healing, up to half maximum life; releases up to 25 life every 2 s below 50% life.
+			}
+
+			Ananta: {
+				DisplayName: Ananta
+				Tooltip: Up to 5 extra native slots through progression; requires Ananta in a normal native slot. Ananta cannot occupy its own extra slots.
+			}
+
+			TsukumogamiArmor: {
+				DisplayName: Tsukumogami Armor
+				Tooltip:
+					'''
+					Grants 20% of worn armor pieces' defense as additional defense.
+					Right-click consumes armor with confirmation and records its data. Activate one piece per armor position; transfers defense, equip hooks and selected set bonuses.
+					'''
+			}
+
+			TsukumogamiSword: {
+				DisplayName: Tsukumogami Sword
+				Tooltip:
+					'''
+					+10% held-weapon class damage.
+					Hitting generates an automatic 30 base-damage projectile; 2 s cooldown.
+					Right-click consumes weapons with confirmation; select up to three memories. Hits create reduced-damage echoes, with mana/ammo costs and a projectile cap.
+					'''
+			}
+
+			TritonTrident: {
+				DisplayName: Triton Trident
+				Tooltip:
+					'''
+					Maintains 2 automatic companion(s) while equipped; they disappear when unequipped.
+					Automatically attacks nearby enemies for 35 base damage every 2 s.
+					'''
+			}
+		}
+
+		Effects: {
+			GiantLife: {
+				Name: Giant vitality
+				Description: +40 maximum life.
+			}
+
+			GiantDefense: {
+				Name: Giant hide
+				Description: +6 defense.
+			}
+
+			GiantKnockback: {
+				Name: Giant resolve
+				Description: Knockback immunity.
+			}
+
+			GiantBarrier: {
+				Name: Emergency barrier
+				Description: When a hit crosses 20% life, absorbs up to 20% maximum life for 10 s. 90 s cooldown. Disabled in PvP.
+			}
+
+			HermesMovement: {
+				Name: Divine footsteps
+				Description: +10% movement speed.
+			}
+
+			HermesRunning: {
+				Name: Divine sprint
+				Description: Base running speed of 6 internal velocity units; preserves faster boots.
+			}
+
+			HermesAcceleration: {
+				Name: Divine acceleration
+				Description: +20% running acceleration.
+			}
+
+			HermesTerrain: {
+				Name: Steady footsteps
+				Description: Allows continuous jumps with the normal jump control.
+			}
+
+			NjordBreathing: {
+				Name: Aquatic breathing
+				Description: Allows breathing underwater.
+			}
+
+			NjordSwimming: {
+				Name: Free swimming
+				Description: Allows swimming with normal controls.
+			}
+
+			NjordLiquidMovement: {
+				Name: Njord's currents
+				Description: Removes water slowdown and adds 30% horizontal speed in water.
+			}
+
+			NjordRegeneration: {
+				Name: Restorative waters
+				Description: +1 life per second while submerged in water, subject to Terraria's regeneration rules.
+			}
+
+			MerlinMana: {
+				Name: Arcane reserve
+				Description: +60 maximum mana.
+			}
+
+			MerlinDamage: {
+				Name: Arcane power
+				Description: +12% magic damage.
+			}
+
+			MerlinEconomy: {
+				Name: Arcane economy
+				Description: Reduces mana cost by 15%.
+			}
+
+			HerculesDefense: {
+				Name: Heroic cuirass
+				Description: +15 defense.
+			}
+
+			HerculesKnockback: {
+				Name: Heroic resolve
+				Description: Knockback immunity.
+			}
+
+			HerculesContactResistance: {
+				Name: Contact resistance
+				Description: Reduces NPC contact damage by 10%.
+			}
+
+			PhoenixRebirth: {
+				Name: Rebirth
+				Description: Prevents fatal damage outside PvP and restores 30% maximum life. 3 s immunity; 180 s cooldown persists after logout.
+			}
+
+			BaldurDefense: {
+				Name: Immortal defense
+				Description: +12 defense.
+			}
+
+			BaldurResistance: {
+				Name: Immortal resistance
+				Description: Reduces final incoming damage by 15%.
+			}
+
+			SleipnirFootsteps_ExtraJumps: {
+				Name: Extra jumps
+				Description: Grants 2 additional native jumps.
+			}
+
+			SleipnirFootsteps_AirSpeed: {
+				Name: Air speed
+				Description: +30% horizontal air speed.
+			}
+
+			SleipnirFootsteps_JumpBoost: {
+				Name: Jump boost
+				Description: Adds 1 units to initial jump speed.
+			}
+
+			SleipnirFootsteps_WallSlide: {
+				Name: Wall slide
+				Description: Allows wall clinging and sliding.
+			}
+
+			SleipnirFootsteps_FallImmunity: {
+				Name: Safe falling
+				Description: Fall damage immunity.
+			}
+
+			SleipnirFootsteps_LandingShot: {
+				Name: Landing impact
+				Description: Landing after a fast fall generates an automatic 28 base-damage projectile; 1.5 s cooldown.
+			}
+
+			SusanooSandals_MoveSpeed: {
+				Name: Movement
+				Description: +15% movement speed.
+			}
+
+			SusanooSandals_RunShot: {
+				Name: Offensive trail
+				Description: Running generates an automatic 24 base-damage projectile; 1 s cooldown.
+			}
+
+			SusanooSandals_Reflect: {
+				Name: Eligible reflection
+				Description: Reflects nearby common vanilla hostile arrows; 2 s cooldown. Does not rewrite special boss attacks.
+			}
+
+			NezhaWheels_MoveSpeed: {
+				Name: Movement
+				Description: +25% movement speed.
+			}
+
+			NezhaWheels_RunShot: {
+				Name: Offensive trail
+				Description: Running generates an automatic 32 base-damage projectile; 0.75 s cooldown.
+			}
+
+			NezhaWheels_FlyShot: {
+				Name: Aerial attack
+				Description: Flying generates an automatic 30 base-damage projectile; 1 s cooldown.
+			}
+
+			NezhaWheels_LandingShot: {
+				Name: Landing impact
+				Description: Landing after a fast fall generates an automatic 42 base-damage projectile; 2 s cooldown.
+			}
+
+			NezhaWheels_FireImmunity: {
+				Name: Heat protection
+				Description: Immunity to On Fire and Burning.
+			}
+
+			IcarusWings_Wings: {
+				Name: Icarus flight
+				Description: Grants native flight for up to 2.5 s; preserves longer flight from other wings.
+			}
+
+			IcarusWings_AirSpeed: {
+				Name: Air speed
+				Description: +15% horizontal air speed.
+			}
+
+			IcarusWings_FallImmunity: {
+				Name: Safe falling
+				Description: Fall damage immunity.
+			}
+
+			IcarusWings_FlyShot: {
+				Name: Aerial attack
+				Description: Flying generates an automatic 22 base-damage projectile; 1 s cooldown.
+			}
+
+			ReinforcedIcarusWings_InfiniteWings: {
+				Name: Infinite flight
+				Description: Automatically replenishes flight time while equipped.
+			}
+
+			ReinforcedIcarusWings_AirSpeed: {
+				Name: Air speed
+				Description: +40% horizontal air speed.
+			}
+
+			ReinforcedIcarusWings_JumpBoost: {
+				Name: Jump boost
+				Description: Adds 2.5 units to initial jump speed.
+			}
+
+			ReinforcedIcarusWings_FallImmunity: {
+				Name: Safe falling
+				Description: Fall damage immunity.
+			}
+
+			ReinforcedIcarusWings_FlyShot: {
+				Name: Aerial attack
+				Description: Flying generates an automatic 60 base-damage projectile; 0.583333 s cooldown.
+			}
+
+			ReinforcedIcarusWings_Reflect: {
+				Name: Eligible reflection
+				Description: Reflects nearby common vanilla hostile arrows; 2 s cooldown. Does not rewrite special boss attacks.
+			}
+
+			AriadneThread_SafeReturn: {
+				Name: Ariadne's return
+				Description: Records safe ground and returns on fatal damage with 20% life; 180 s cooldown. Disabled during bosses and PvP.
+			}
+
+			WukongSash_MeleeSize: {
+				Name: Mythic reach
+				Description: +25% size for compatible melee weapons.
+			}
+
+			WukongSash_MeleeSpeed: {
+				Name: Melee speed
+				Description: +10% melee attack speed.
+			}
+
+			WukongSash_MoveSpeed: {
+				Name: Movement
+				Description: +10% movement speed.
+			}
+
+			WukongSash_HitShot: {
+				Name: Additional attack
+				Description: Hitting generates an automatic 18 base-damage projectile; 1.5 s cooldown.
+			}
+
+			GaneshaBelt_KnockbackImmunity: {
+				Name: Resolve
+				Description: Knockback immunity.
+			}
+
+			GaneshaBelt_Purify: {
+				Name: Purification
+				Description: Periodically removes eligible common debuffs every 5 s. Does not remove potion sickness.
+			}
+
+			BrokkBracelet_MiningSpeed: {
+				Name: Divine mining
+				Description: Reduces mining interval by 25%.
+			}
+
+			BrokkBracelet_Reach: {
+				Name: Building reach
+				Description: +3 blocks of reach.
+			}
+
+			SindriBracelet_TreasureSight: {
+				Name: Treasure sight
+				Description: Highlights treasures and enables ore information.
+			}
+
+			SindriBracelet_OreBonus: {
+				Name: Mineral prosperity
+				Description: 15% chance for an extra ore or gem from eligible vanilla tiles.
+			}
+
+			HephaestusGloves_ReforgeDiscount: {
+				Name: Forge economy
+				Description: Reduces reforge costs by 20%; combined reductions are capped at 50%.
+			}
+
+			HephaestusGloves_AmmoEconomy: {
+				Name: Ammo conservation
+				Description: 15% ammo conservation chance; Artemis affects arrows only.
+			}
+
+			MagnesHeart_PickupRange: {
+				Name: Magnetism
+				Description: Attracts items, coins, hearts and mana within 30 tiles.
+			}
+
+			MidasCrown_CoinValue: {
+				Name: Midas wealth
+				Description: +30% enemy coin value for the wearer's kills; excludes statue spawns.
+			}
+
+			MidasCrown_DebuffHit: {
+				Name: Elemental mark
+				Description: Normal hits apply this relic's elemental debuff for 3 s.
+			}
+
+			DemeterRing_HerbHarvest: {
+				Name: Divine harvest
+				Description: Harvests one nearby mature herb every 2 s; replants using inventory seeds.
+			}
+
+			FreyaNecklace_Discount: {
+				Name: Merchant favor
+				Description: Enables the native shop discount.
+			}
+
+			FreyaNecklace_FishingPower: {
+				Name: Waters' favor
+				Description: +15 fishing power.
+			}
+
+			LakshmiLotus_Luck: {
+				Name: Divine luck
+				Description: +0.2 luck.
+			}
+
+			LakshmiLotus_OreBonus: {
+				Name: Mineral prosperity
+				Description: 10% chance for an extra ore or gem from eligible vanilla tiles.
+			}
+
+			LonoSeed_CropHealing: {
+				Name: Harvest vitality
+				Description: Harvesting a mature herb restores 5 life.
+			}
+
+			LonoSeed_HealAura: {
+				Name: Restorative aura
+				Description: Restores 2 life to the wearer and nearby same-team allies every 3 s.
+			}
+
+			InariMantle_Collector: {
+				Name: Collector fox
+				Description: Permanent spirit fox and resource attraction within 30 tiles.
+			}
+
+			InariMantle_HerbHarvest: {
+				Name: Divine harvest
+				Description: Harvests one nearby mature herb every 3 s; replants using inventory seeds.
+			}
+
+			FlamingGoldenEyes_ReforgeDiscount: {
+				Name: Forge economy
+				Description: Reduces reforge costs by 30%; combined reductions are capped at 50%.
+			}
+
+			SeshatSeal_PrefixPower: {
+				Name: Mythic inscription
+				Description: +8% held-weapon class damage when the weapon has a prefix.
+			}
+
+			SeshatSeal_ReforgeDiscount: {
+				Name: Forge economy
+				Description: Reduces reforge costs by 10%; combined reductions are capped at 50%.
+			}
+
+			HeimdallEye_CreatureSight: {
+				Name: Creature sight
+				Description: Highlights creatures and enables the lifeform analyzer.
+			}
+
+			ApolloEye_Light: {
+				Name: Divine light
+				Description: Illuminates the area around the wearer.
+			}
+
+			ApolloEye_NightVision: {
+				Name: Night vision
+				Description: Improves visibility in dark environments.
+			}
+
+			ApolloEye_PeriodicShot: {
+				Name: Periodic attack
+				Description: Automatically attacks nearby enemies for 25 base damage every 1.5 s.
+			}
+
+			HorusEye_TreasureSight: {
+				Name: Treasure sight
+				Description: Highlights treasures and enables ore information.
+			}
+
+			HorusEye_TrapSight: {
+				Name: Trap sight
+				Description: Highlights traps with the native system.
+			}
+
+			ThothMonocle_Information: {
+				Name: Knowledge
+				Description: Enables native informational accessory readings.
+			}
+
+			ThothMonocle_BuffDuration: {
+				Name: Lasting scriptures
+				Description: Extends newly applied eligible positive buffs by 25%, up to 10 minutes.
+			}
+
+			OdinVision_ExposeMark: {
+				Name: Weakness mark
+				Description: Hits mark enemies to take 10% more damage for 4 s.
+			}
+
+			AthenaAegis_Block: {
+				Name: Automatic block
+				Description: 15% chance to block a dodgeable hit; 1.5 s cooldown.
+			}
+
+			AthenaAegis_Reflect: {
+				Name: Eligible reflection
+				Description: Reflects nearby common vanilla hostile arrows; 2 s cooldown. Does not rewrite special boss attacks.
+			}
+
+			AthenaAegis_CounterPower: {
+				Name: Counterattack
+				Description: Blocking empowers the next attack by 20% for up to 3 s.
+			}
+
+			SphinxNemesis_DiversityWard: {
+				Name: Diversity runes
+				Description: Hitting with 3 different classes grants 15% damage reduction until death.
+			}
+
+			SphinxNemesis_ReactiveShot: {
+				Name: Retaliation
+				Description: Taking damage generates an automatic 28 base-damage projectile; 2 s cooldown.
+			}
+
+			NuwaStone_RestWard: {
+				Name: Restored protection
+				Description: Reduces damage by 15% after 5 seconds out of combat.
+			}
+
+			NuwaStone_RestRegeneration: {
+				Name: Restorative rest
+				Description: +3 life per second after 5 seconds out of combat.
+			}
+
+			NuwaStone_FireImmunity: {
+				Name: Heat protection
+				Description: Immunity to On Fire and Burning.
+			}
+
+			IsisTear_HealBoost: {
+				Name: Enhanced healing
+				Description: +20% healing from life-recovery items.
+			}
+
+			IsisTear_LifeRegen: {
+				Name: Regeneration
+				Description: +1 life per second, subject to Terraria's regeneration rules.
+			}
+
+			IsisTear_Purify: {
+				Name: Purification
+				Description: Periodically removes eligible common debuffs every 8 s. Does not remove potion sickness.
+			}
+
+			GuanYuBreastplate_Block: {
+				Name: Automatic block
+				Description: 12% chance to block a dodgeable hit; 1.5 s cooldown.
+			}
+
+			GuanYuBreastplate_CounterPower: {
+				Name: Counterattack
+				Description: Blocking empowers the next attack by 25% for up to 3 s.
+			}
+
+			GuanYuBreastplate_ReactiveShot: {
+				Name: Retaliation
+				Description: Taking damage generates an automatic 38 base-damage projectile; 1.5 s cooldown.
+			}
+
+			VishnuConch_DamageResistance: {
+				Name: Divine protection
+				Description: Reduces final incoming damage by 8%.
+			}
+
+			VishnuConch_HealAura: {
+				Name: Restorative aura
+				Description: Restores 4 life to the wearer and nearby same-team allies every 2 s.
+			}
+
+			IshtarAmulet_ReactiveShot: {
+				Name: Retaliation
+				Description: Taking damage generates an automatic 35 base-damage projectile; 1.5 s cooldown.
+			}
+
+			IshtarAmulet_RestWard: {
+				Name: Restored protection
+				Description: Reduces damage by 10% after 5 seconds out of combat.
+			}
+
+			EreshkigalMantle_SoulGuard: {
+				Name: Protective souls
+				Description: Stores up to 20 souls from kills; consumes one to reduce a hit by 20% and restore life.
+			}
+
+			EreshkigalMantle_HealOnKill: {
+				Name: Kill healing
+				Description: Eligible kills restore 3 life; 2 s cooldown.
+			}
+
+			KhepriScarab_Companions: {
+				Name: Spirit companions
+				Description: Maintains 1 automatic companion(s) while equipped; they disappear when unequipped.
+			}
+
+			KhepriScarab_Dodge: {
+				Name: Automatic dodge
+				Description: 10% chance to dodge an eligible hit; 4 s cooldown.
+			}
+
+			AmaterasuMirror_Reflect: {
+				Name: Eligible reflection
+				Description: Reflects nearby common vanilla hostile arrows; 1.5 s cooldown. Does not rewrite special boss attacks.
+			}
+
+			AmaterasuMirror_ReactiveShot: {
+				Name: Retaliation
+				Description: Taking damage generates an automatic 40 base-damage projectile; 2 s cooldown.
+			}
+
+			TezcatlipocaMirror_Dodge: {
+				Name: Automatic dodge
+				Description: 10% chance to dodge an eligible hit; 3 s cooldown.
+			}
+
+			TezcatlipocaMirror_HitShot: {
+				Name: Additional attack
+				Description: Hitting generates an automatic 24 base-damage projectile; 2 s cooldown.
+			}
+
+			SekhmetJewel_LifeSteal: {
+				Name: Restorative blood
+				Description: Normal hits restore up to 2 life every 2 s, respecting the native life-steal reserve.
+			}
+
+			SekhmetJewel_HitShot: {
+				Name: Additional attack
+				Description: Hitting generates an automatic 25 base-damage projectile; 1.5 s cooldown.
+			}
+
+			SekhmetJewel_HealOnKill: {
+				Name: Kill healing
+				Description: Eligible kills restore 3 life; 2 s cooldown.
+			}
+
+			FenrirFang_MeleeDamage: {
+				Name: Melee power
+				Description: +12% melee damage.
+			}
+
+			FenrirFang_DebuffHit: {
+				Name: Elemental mark
+				Description: Normal hits apply this relic's elemental debuff for 3 s.
+			}
+
+			FenrirFang_HitShot: {
+				Name: Additional attack
+				Description: Hitting generates an automatic 25 base-damage projectile; 1.33333 s cooldown.
+			}
+
+			CerberusWrath_Companions: {
+				Name: Spirit companions
+				Description: Maintains 3 automatic companion(s) while equipped; they disappear when unequipped.
+			}
+
+			KaliHands_MeleeSpeed: {
+				Name: Melee speed
+				Description: +15% melee attack speed.
+			}
+
+			KaliHands_ComboPower: {
+				Name: Growing combo
+				Description: Up to 10 hits accumulate +12% melee damage; taking damage breaks the combo.
+			}
+
+			KaliHands_HitShot: {
+				Name: Additional attack
+				Description: Hitting generates an automatic 28 base-damage projectile; 1 s cooldown.
+			}
+
+			MauiBracelet_Pull: {
+				Name: Maui's pull
+				Description: Hits pull eligible common enemies toward the wearer.
+			}
+
+			MauiBracelet_ArmorPenetration: {
+				Name: Piercing strikes
+				Description: +6 armor penetration.
+			}
+
+			MauiBracelet_HitShot: {
+				Name: Additional attack
+				Description: Hitting generates an automatic 22 base-damage projectile; 1.5 s cooldown.
+			}
+
+			CuchulainnHelm_LowLifeFrenzy: {
+				Name: Frenzy
+				Description: Missing life grants up to +30% melee damage and half that bonus in attack speed.
+			}
+
+			AresBanner_CrowdPower: {
+				Name: Growing war
+				Description: +4% melee damage per nearby enemy, up to 8 enemies.
+			}
+
+			AresBanner_KillPower: {
+				Name: Kill momentum
+				Description: Kills grant +15% damage for 5 s.
+			}
+
+			ThorBelt_CritShot: {
+				Name: Critical impact
+				Description: A critical hit generates an automatic 40 base-damage projectile; 1 s cooldown.
+			}
+
+			SobekBelt_PeriodicShot: {
+				Name: Periodic attack
+				Description: Automatically attacks nearby enemies for 35 base damage every 1.33333 s.
+			}
+
+			SobekBelt_WaterMove: {
+				Name: Aquatic movement
+				Description: Removes water slowdown and grants +20% horizontal speed in water.
+			}
+
+			LughInsignia_ComboPower: {
+				Name: Growing combo
+				Description: Up to 10 hits accumulate +12% melee damage; taking damage breaks the combo.
+			}
+
+			LughInsignia_Crit: {
+				Name: Divine precision
+				Description: +6 percentage points of critical chance.
+			}
+
+			LughInsignia_ArmorPenetration: {
+				Name: Piercing strikes
+				Description: +8 armor penetration.
+			}
+
+			LughInsignia_HitShot: {
+				Name: Additional attack
+				Description: Hitting generates an automatic 30 base-damage projectile; 2 s cooldown.
+			}
+
+			TlaltecuhtliHeart_LandingShot: {
+				Name: Landing impact
+				Description: Landing after a fast fall generates an automatic 60 base-damage projectile; 2 s cooldown.
+			}
+
+			TlaltecuhtliHeart_HitShot: {
+				Name: Additional attack
+				Description: Hitting generates an automatic 38 base-damage projectile; 2 s cooldown.
+			}
+
+			EnkiSeal_ManaRegen: {
+				Name: Arcane regeneration
+				Description: +6 mana regeneration bonus.
+			}
+
+			EnkiSeal_TemporalRate: {
+				Name: Temporal pace
+				Description: +15% eligible offensive cooldown rate; combined cap 60%. Does not accelerate revivals.
+			}
+
+			EnkiSeal_ManaRecoveryShot: {
+				Name: Mana echo
+				Description: Recovering mana generates an automatic 30 base-damage projectile; 1.5 s cooldown.
+			}
+
+			ZeusNecklace_HitShot: {
+				Name: Additional attack
+				Description: Hitting generates an automatic 35 base-damage projectile; 1.25 s cooldown.
+			}
+
+			ZeusNecklace_PeriodicShot: {
+				Name: Periodic attack
+				Description: Automatically attacks nearby enemies for 30 base damage every 2 s.
+			}
+
+			PoseidonFragment_HitShot: {
+				Name: Additional attack
+				Description: Hitting generates an automatic 35 base-damage projectile; 1.5 s cooldown.
+			}
+
+			PoseidonFragment_PeriodicShot: {
+				Name: Periodic attack
+				Description: Automatically attacks nearby enemies for 30 base damage every 2.5 s.
+			}
+
+			RaEye_Companions: {
+				Name: Spirit companions
+				Description: Maintains 1 automatic companion(s) while equipped; they disappear when unequipped.
+			}
+
+			RaEye_DebuffHit: {
+				Name: Elemental mark
+				Description: Normal hits apply this relic's elemental debuff for 3 s.
+			}
+
+			DiachronicBracelet_DelayedBlast: {
+				Name: Delayed blast
+				Description: Hits create a 45 base-damage explosion after 0.5 s; 1.5 s cooldown.
+			}
+
+			ChangeRing_NightPower: {
+				Name: Lunar favor
+				Description: +15% damage at night.
+			}
+
+			ChangeRing_PeriodicShot: {
+				Name: Periodic attack
+				Description: Automatically attacks nearby enemies for 32 base damage every 1.5 s.
+			}
+
+			BrigidRing_HealBoost: {
+				Name: Enhanced healing
+				Description: +15% healing from life-recovery items.
+			}
+
+			BrigidRing_HealingPower: {
+				Name: Restored power
+				Description: Receiving healing grants +12% magic damage for 3 s.
+			}
+
+			BrigidRing_PeriodicShot: {
+				Name: Periodic attack
+				Description: Automatically attacks nearby enemies for 25 base damage every 2.5 s.
+			}
+
+			TlalocBracelet_PeriodicShot: {
+				Name: Periodic attack
+				Description: Automatically attacks nearby enemies for 35 base damage every 1.25 s.
+			}
+
+			TlalocBracelet_RainPower: {
+				Name: Rain favor
+				Description: +15% magic damage during rain.
+			}
+
+			QuetzalcoatlNecklace_HitShot: {
+				Name: Additional attack
+				Description: Hitting generates an automatic 35 base-damage projectile; 1.5 s cooldown.
+			}
+
+			QuetzalcoatlNecklace_PeriodicShot: {
+				Name: Periodic attack
+				Description: Automatically attacks nearby enemies for 25 base damage every 2 s.
+			}
+
+			RaijinCrown_ChargeAttack: {
+				Name: Electric charge
+				Description: Every 10 normal hits releases a 65 base-damage discharge; minimum 2 s cooldown.
+			}
+
+			HuitzilopochtliTotem_Companions: {
+				Name: Spirit companions
+				Description: Maintains 2 automatic companion(s) while equipped; they disappear when unequipped.
+			}
+
+			HuitzilopochtliTotem_Light: {
+				Name: Divine light
+				Description: Illuminates the area around the wearer.
+			}
+
+			DagdaHarp_Seasons: {
+				Name: Four seasons
+				Description: Cycles every 15 s: regeneration, damage, penetration and defense.
+			}
+
+			DagdaHarp_PeriodicShot: {
+				Name: Periodic attack
+				Description: Automatically attacks nearby enemies for 28 base damage every 2 s.
+			}
+
+			ShivaAshes_DelayedBlast: {
+				Name: Delayed blast
+				Description: Hits create a 60 base-damage explosion after 0.5 s; 1.5 s cooldown.
+			}
+
+			ShivaAshes_KillShot: {
+				Name: Kill spirit
+				Description: An eligible kill generates an automatic 45 base-damage projectile; 1.5 s cooldown.
+			}
+
+			PeleHeart_LavaImmunity: {
+				Name: Volcanic blood
+				Description: Lava immunity and protection from hot blocks.
+			}
+
+			PeleHeart_FireImmunity: {
+				Name: Heat protection
+				Description: Immunity to On Fire and Burning.
+			}
+
+			PeleHeart_LandingShot: {
+				Name: Landing impact
+				Description: Landing after a fast fall generates an automatic 45 base-damage projectile; 1.5 s cooldown.
+			}
+
+			PeleHeart_PeriodicShot: {
+				Name: Periodic attack
+				Description: Automatically attacks nearby enemies for 30 base damage every 2 s.
+			}
+
+			KanaloaConch_Companions: {
+				Name: Spirit companions
+				Description: Maintains 2 automatic companion(s) while equipped; they disappear when unequipped.
+			}
+
+			KanaloaConch_Reflect: {
+				Name: Eligible reflection
+				Description: Reflects nearby common vanilla hostile arrows; 3 s cooldown. Does not rewrite special boss attacks.
+			}
+
+			KaneSpring_HealAura: {
+				Name: Restorative aura
+				Description: Restores 6 life to the wearer and nearby same-team allies every 3 s.
+			}
+
+			KaneSpring_ManaAura: {
+				Name: Arcane aura
+				Description: Restores 8 mana to the wearer and nearby same-team allies every 3 s.
+			}
+
+			ShamashCrown_ExposeMark: {
+				Name: Weakness mark
+				Description: Hits mark enemies to take 10% more damage for 4 s.
+			}
+
+			ShamashCrown_HitShot: {
+				Name: Additional attack
+				Description: Hitting generates an automatic 45 base-damage projectile; 1.5 s cooldown.
+			}
+
+			HadesRing_Minions: {
+				Name: Expanded legion
+				Description: +1 native minion slot.
+			}
+
+			HadesRing_SummonDamage: {
+				Name: Summon power
+				Description: +10% summon damage.
+			}
+
+			HadesRing_KillShot: {
+				Name: Kill spirit
+				Description: An eligible kill generates an automatic 25 base-damage projectile; 1.5 s cooldown.
+			}
+
+			AnubisMask_Companions: {
+				Name: Spirit companions
+				Description: Maintains 1 automatic companion(s) while equipped; they disappear when unequipped.
+			}
+
+			AnubisMask_SoulGuard: {
+				Name: Protective souls
+				Description: Stores up to 20 souls from kills; consumes one to reduce a hit by 20% and restore life.
+			}
+
+			SolomonSeal_Sentries: {
+				Name: Expanded sentries
+				Description: +1 native sentry slot.
+			}
+
+			SolomonSeal_SummonDamage: {
+				Name: Summon power
+				Description: +10% summon damage.
+			}
+
+			SolomonSeal_Companions: {
+				Name: Spirit companions
+				Description: Maintains 1 automatic companion(s) while equipped; they disappear when unequipped.
+			}
+
+			MorriganCloak_KillShot: {
+				Name: Kill spirit
+				Description: An eligible kill generates an automatic 35 base-damage projectile; 1 s cooldown.
+			}
+
+			MorriganCloak_KillPower: {
+				Name: Kill momentum
+				Description: Kills grant +12% damage for 5 s.
+			}
+
+			Gjallarhorn_Companions: {
+				Name: Spirit companions
+				Description: Maintains 3 automatic companion(s) while equipped; they disappear when unequipped.
+			}
+
+			HecateLantern_Companions: {
+				Name: Spirit companions
+				Description: Maintains 3 automatic companion(s) while equipped; they disappear when unequipped.
+			}
+
+			HecateLantern_DamageResistance: {
+				Name: Divine protection
+				Description: Reduces final incoming damage by 5%.
+			}
+
+			HecateLantern_HealAura: {
+				Name: Restorative aura
+				Description: Restores 2 life to the wearer and nearby same-team allies every 3 s.
+			}
+
+			OsirisAnkh_Companions: {
+				Name: Spirit companions
+				Description: Maintains 1 automatic companion(s) while equipped; they disappear when unequipped.
+			}
+
+			OsirisAnkh_DamageResistance: {
+				Name: Divine protection
+				Description: Reduces final incoming damage by 10%.
+			}
+
+			KitsuneScroll_Companions: {
+				Name: Spirit companions
+				Description: Maintains 2 automatic companion(s) while equipped; they disappear when unequipped.
+			}
+
+			KitsuneScroll_DebuffHit: {
+				Name: Elemental mark
+				Description: Normal hits apply this relic's elemental debuff for 3 s.
+			}
+
+			MonkeyKingGourd_Companions: {
+				Name: Spirit companions
+				Description: Maintains 3 automatic companion(s) while equipped; they disappear when unequipped.
+			}
+
+			TartarusSeed_CapturedLegion: {
+				Name: Selected legion
+				Description: Reanimates up to five defeated creatures selected in the interface. Allies use bounded spectral combat, without arbitrary AI copying.
+			}
+
+			GilgameshBelt_ArsenalEcho: {
+				Name: Orbiting arsenal
+				Description: Stored weapons attack through portals. Compatible echoes use their projectiles; others use an adapter. Mana and ammo are consumed. Right-click configures up to 20 weapons.
+			}
+
+			OuroborosRing_TemporalRate: {
+				Name: Temporal pace
+				Description: +20% eligible offensive cooldown rate; combined cap 60%. Does not accelerate revivals.
+			}
+
+			NyxCloak_StillStealth: {
+				Name: Night mantle
+				Description: Invisibility after 5 s out of combat, reduced aggro and a 20% stronger opening hit.
+			}
+
+			UzumeBell_Purify: {
+				Name: Purification
+				Description: Periodically removes eligible common debuffs every 5 s. Does not remove potion sickness.
+			}
+
+			UzumeBell_PeriodicShot: {
+				Name: Periodic attack
+				Description: Automatically attacks nearby enemies for 28 base damage every 2.5 s.
+			}
+
+			AmaltheiaCornucopia_Provision: {
+				Name: Divine provision
+				Description: Generates food and needed hearts/mana every 30 s; limits nearby ground pickups.
+			}
+
+			LokiCrown_Morph: {
+				Name: Metamorphosis
+				Description: Right-click selects a defeated creature. Adapts appearance, jump, flight, defense and lava immunity; preserves player controls and collision.
+			}
+
+			CronosRing_SlowProjectiles: {
+				Name: Temporal field
+				Description: Slows nearby common vanilla hostile arrows; preserves special boss attacks.
+			}
+
+			CronosRing_HitShot: {
+				Name: Additional attack
+				Description: Hitting generates an automatic 30 base-damage projectile; 2 s cooldown.
+			}
+
+			AtumEssence_Amplification: {
+				Name: Atum amplification
+				Description: +10% damage, attack speed, movement and base life/mana; no recursive feedback.
+			}
+
+			DioscuriBond_ConsentBond: {
+				Name: Consensual bond
+				Description: Right-click to offer, accept or cancel a bond. Nearby bonded wearers restore 3 life every 3 s.
+			}
+
+			ArtemisQuiver_RangedDamage: {
+				Name: Ranged power
+				Description: +12% ranged damage.
+			}
+
+			ArtemisQuiver_AmmoEconomy: {
+				Name: Ammo conservation
+				Description: 20% ammo conservation chance; Artemis affects arrows only.
+			}
+
+			ArtemisQuiver_ArrowShot: {
+				Name: Divine arrow
+				Description: Firing arrows generates an automatic 25 base-damage projectile; 1 s cooldown.
+			}
+
+			ErosBow_HomingMark: {
+				Name: Eros mark
+				Description: Hits mark a target; the wearer's eligible arrows steer toward it.
+			}
+
+			HouYiBow_ArrowShot: {
+				Name: Divine arrow
+				Description: Firing arrows generates an automatic 45 base-damage projectile; 1 s cooldown.
+			}
+
+			ArgosEye_Companions: {
+				Name: Spirit companions
+				Description: Maintains 3 automatic companion(s) while equipped; they disappear when unequipped.
+			}
+
+			MoiraiSpindle_Luck: {
+				Name: Divine luck
+				Description: +0.1 luck.
+			}
+
+			MoiraiSpindle_Crit: {
+				Name: Divine precision
+				Description: +6 percentage points of critical chance.
+			}
+
+			MoiraiSpindle_Dodge: {
+				Name: Automatic dodge
+				Description: 6% chance to dodge an eligible hit; 4 s cooldown.
+			}
+
+			PandoraBox_PandoraPower: {
+				Name: Blessing and curse
+				Description: Initial variant: +25% damage and -10 defense while equipped.
+			}
+
+			PrometheusFlame_CombatFlame: {
+				Name: Combat flame
+				Description: +20% damage during combat and for 5 s after the last hit.
+			}
+
+			PrometheusFlame_HitShot: {
+				Name: Additional attack
+				Description: Hitting generates an automatic 30 base-damage projectile; 1.5 s cooldown.
+			}
+
+			PrometheusChains_BindHit: {
+				Name: Weakening chains
+				Description: Hits apply Ichor and slow eligible common enemies; bosses retain their movement.
+			}
+
+			PrometheusChains_HitShot: {
+				Name: Additional attack
+				Description: Hitting generates an automatic 28 base-damage projectile; 2 s cooldown.
+			}
+
+			OrpheusLyre_PeriodicShot: {
+				Name: Periodic attack
+				Description: Automatically attacks nearby enemies for 35 base damage every 2 s.
+			}
+
+			OrpheusLyre_HealAura: {
+				Name: Restorative aura
+				Description: Restores 4 life to the wearer and nearby same-team allies every 3 s.
+			}
+
+			ThanatosScythe_Execute: {
+				Name: Thanatos harvest
+				Description: Executes isolated common enemies below 10% life; +15% damage against bosses below 25%. Never executes bosses.
+			}
+
+			PersephoneVeil_SeasonSpirits: {
+				Name: Spirit cycle
+				Description: Alternates every 10 s between regeneration and magic power.
+			}
+
+			PersephoneVeil_PeriodicShot: {
+				Name: Periodic attack
+				Description: Automatically attacks nearby enemies for 30 base damage every 2 s.
+			}
+
+			KairosHourglass_TemporalRate: {
+				Name: Temporal pace
+				Description: +15% eligible offensive cooldown rate; combined cap 60%. Does not accelerate revivals.
+			}
+
+			JormungandrFang_Companions: {
+				Name: Spirit companions
+				Description: Maintains 1 automatic companion(s) while equipped; they disappear when unequipped.
+			}
+
+			JormungandrFang_HitShot: {
+				Name: Additional attack
+				Description: Hitting generates an automatic 45 base-damage projectile; 2 s cooldown.
+			}
+
+			LeviathanScales_DamageResistance: {
+				Name: Divine protection
+				Description: Reduces final incoming damage by 8%.
+			}
+
+			LeviathanScales_WaterMove: {
+				Name: Aquatic movement
+				Description: Removes water slowdown and grants +20% horizontal speed in water.
+			}
+
+			LeviathanScales_Companions: {
+				Name: Spirit companions
+				Description: Maintains 2 automatic companion(s) while equipped; they disappear when unequipped.
+			}
+
+			HolyGrail_OverhealReserve: {
+				Name: Grail reserve
+				Description: Stores half of excess potion healing, up to half maximum life; releases up to 25 life every 2 s below 50% life.
+			}
+
+			Ananta_NativeSlots: {
+				Name: Ananta expansion
+				Description: Up to 5 extra native slots through progression; requires Ananta in a normal native slot. Ananta cannot occupy its own extra slots.
+			}
+
+			TsukumogamiArmor_ArmorEcho: {
+				Name: Armor echo
+				Description: Grants 20% of worn armor pieces' defense as additional defense.
+			}
+
+			TsukumogamiSword_WeaponEcho: {
+				Name: Weapon echo
+				Description: +10% held-weapon class damage.
+			}
+
+			TsukumogamiSword_HitShot: {
+				Name: Additional attack
+				Description: Hitting generates an automatic 30 base-damage projectile; 2 s cooldown.
+			}
+
+			TritonTrident_Companions: {
+				Name: Spirit companions
+				Description: Maintains 2 automatic companion(s) while equipped; they disappear when unequipped.
+			}
+
+			TritonTrident_PeriodicShot: {
+				Name: Periodic attack
+				Description: Automatically attacks nearby enemies for 35 base damage every 2 s.
+			}
+
+			HermesBoots_SharedStorage: {
+				Name: Divine Mail
+				Description: Shared 20-slot world vault; right-click to open.
+			}
+
+			SusanooSandals_LightningStack: {
+				Name: Electric marks
+				Description: Five hits on the same target release a discharge.
+			}
+
+			NezhaWheels_FlameTrail: {
+				Name: Flame trail
+				Description: Running fires flames from your feet every 0.5 s.
+			}
+
+			IcarusWings_Glide: {
+				Name: Glide
+				Description: Hold jump to glide while falling.
+			}
+
+			ReinforcedIcarusWings_VerticalFlight: {
+				Name: Reinforced ascent
+				Description: Accelerates ascent during active flight.
+			}
+
+			NjordRing_UnderwaterMining: {
+				Name: Underwater mining
+				Description: Speeds up underwater mining.
+			}
+
+			GaneshaBelt_ControlImmunity: {
+				Name: Ganesha's resolve
+				Description: Immunity to poison, darkness, confusion, silence, slow, weakness and bleeding.
+			}
+
+			GaneshaBelt_PurityWard: {
+				Name: Protected purity
+				Description: After cleansing, protects against removed effects for 2 s.
+			}
+
+			BrokkBracelet_AreaMining: {
+				Name: Brokk's excavation
+				Description: Right-click configures up to 9×9 area or 160-tile veins; respects pickaxe power and protected tiles.
+			}
+
+			HephaestusGloves_ConsumeEconomy: {
+				Name: Preserved consumables
+				Description: 15% chance to preserve eligible potions and food; excludes placeables and summoners.
+			}
+
+			HephaestusGloves_CraftEconomy: {
+				Name: Craft economy
+				Description: Chance to preserve potion and ammo ingredients, keeping at least one; those recipes cannot be shimmer-decrafted.
+			}
+
+			DemeterRing_HerbYield: {
+				Name: Abundant herbs
+				Description: Harvesting blooming herbs grants one extra herb.
+			}
+
+			DemeterRing_HerbGrowth: {
+				Name: Divine growth
+				Description: One nearby immature herb matures every 5 s.
+			}
+
+			FreyaNecklace_FishingBonus: {
+				Name: Abundant fishing
+				Description: 20% chance for an extra caught item; excludes quests and creatures.
+			}
+
+			LakshmiLotus_ResourceLuck: {
+				Name: Mineral prosperity
+				Description: Adds 10% chance for extra ore and gems.
+			}
+
+			LonoSeed_CropProvision: {
+				Name: Harvest offering
+				Description: Harvesting provides food and healing; 3 s cooldown.
+			}
+
+			FlamingGoldenEyes_ControlledReforge: {
+				Name: Controlled forge
+				Description: Right-click selects compatible prefixes, paid with inventory coins.
+			}
+
+			SeshatSeal_Inscription: {
+				Name: Seshat inscriptions
+				Description: Right-click upgrades equipment to +10 at increasing cost. Weapons: +2% damage per level; armor: +1 defense; accessories: defense every two levels.
+			}
+
+			HeimdallEye_EnemyAnalysis: {
+				Name: Enemy analysis
+				Description: Displays nearby enemy life, defense and distance.
+			}
+
+			ThothMonocle_EnemyAnalysis: {
+				Name: Enemy analysis
+				Description: Displays nearby enemy life, defense and distance.
+			}
+
+			OdinVision_EnemyAnalysis: {
+				Name: Enemy analysis
+				Description: Displays nearby enemy life, defense and distance.
+			}
+
+			PhoenixFeather_ResurrectionBlast: {
+				Name: Phoenix blast
+				Description: Rebirth fires flames at enemies within 28 tiles.
+			}
+
+			SphinxNemesis_RuneBarrier: {
+				Name: Runic barrier
+				Description: Three different damage classes create a 15% maximum-life reserve; consumes runes and has a cooldown.
+			}
+
+			NuwaStone_BarrierPool: {
+				Name: Finite barrier
+				Description: Out of combat, creates a 15% maximum-life reserve for up to 10 s; 10 s cooldown.
+			}
+
+			NuwaStone_ElementResistance: {
+				Name: Element resistance
+				Description: Reduces incoming damage while affected by burning, frost, poison or electricity.
+			}
+
+			HerculesCuirass_HitShot: {
+				Name: Additional attack
+				Description: Hitting generates an automatic 45 base-damage projectile; 1.5 s cooldown.
+			}
+
+			VishnuConch_AllyWard: {
+				Name: Protective aura
+				Description: Nearby teammates receive 8% damage resistance.
+			}
+
+			IshtarAmulet_BarrierPool: {
+				Name: Finite barrier
+				Description: Out of combat, creates a 12% maximum-life reserve for up to 10 s; 8 s cooldown.
+			}
+
+			KhepriScarab_EmergencyWard: {
+				Name: Protective scarab
+				Description: Avoids a hit that would leave life below 15%; 30 s cooldown; excludes PvP and unavoidable hits.
+			}
+
+			BaldurShield_HeavyGuard: {
+				Name: Baldur's protection
+				Description: Reduces hits worth at least 25% of maximum life by 25%.
+			}
+
+			BaldurShield_DebuffResistance: {
+				Name: Shorter debuffs
+				Description: Reduces initial duration of eligible common debuffs by 30%.
+			}
+
+			MauiBracelet_HeavyTarget: {
+				Name: Maui's force
+				Description: +15% damage against knockback-immune targets.
+			}
+
+			MerlinRobe_PeriodicShot: {
+				Name: Periodic attack
+				Description: Automatically attacks nearby enemies for 32 base damage every 1.5 s.
+			}
+
+			ZeusNecklace_ChainLightning: {
+				Name: Chain lightning
+				Description: Hits fire lightning at up to three enemies near the target.
+			}
+
+			RaijinCrown_ChainLightning: {
+				Name: Chain lightning
+				Description: Hits fire lightning at up to three enemies near the target.
+			}
+
+			DagdaHarp_SeasonAura: {
+				Name: Season aura
+				Description: The active season alternates healing, fire, weakening and frost.
+			}
+
+			ShivaAshes_ChainBlast: {
+				Name: Chain blast
+				Description: Hits fire energy at up to three nearby enemies.
+			}
+
+			HecateLantern_CompanionSupport: {
+				Name: Spirit support
+				Description: Spirits heal 3 life every 3 s.
+			}
+
+			OsirisAnkh_BarrierPool: {
+				Name: Finite barrier
+				Description: Out of combat, creates a 15% maximum-life reserve for up to 10 s; 15 s cooldown.
+			}
+
+			KitsuneScroll_FoxEvolution: {
+				Name: Fox evolution
+				Description: The fox grows with the variety of defeated creatures.
+			}
+
+			OuroborosRing_ResetChance: {
+				Name: Ouroboros cycle
+				Description: May halve an active offensive cooldown; never resets resurrection or itself.
+			}
+
+			DioscuriBond_SharedBuffs: {
+				Name: Shared blessings
+				Description: Shares eligible temporary vanilla buffs with the nearby consenting partner.
+			}
+
+			MoiraiSpindle_FortuneProc: {
+				Name: Threads of fate
+				Description: During combat, grants brief random luck or damage blessings.
+			}
+
+			PandoraBox_PandoraVariant: {
+				Name: Pandora's fate
+				Description: Each crafted box receives one of four blessings with a curse; the variant is preserved on the item.
+			}
+
+			KairosHourglass_TemporalCharge: {
+				Name: Kairos charge
+				Description: Combat builds up to five seconds of charge; speeds up eligible offensive cooldowns and helps mana regeneration.
+			}
+
+			TsukumogamiArmor_ArmorAssimilation: {
+				Name: Armor assimilation
+				Description: Right-click consumes armor with confirmation and records its data. Activate one piece per armor position; transfers defense, equip hooks and selected set bonuses.
+			}
+
+			TsukumogamiSword_WeaponAssimilation: {
+				Name: Weapon assimilation
+				Description: Right-click consumes weapons with confirmation; select up to three memories. Hits create reduced-damage echoes, with mana/ammo costs and a projectile cap.
+			}
+		}
+
+		UI: {
+			Open: Relics
+			Title: Passive effects — Mythic Relics
+			Search: Search relic or effect...
+			EnableVisible: Enable visible
+			DisableVisible: Disable visible
+			Defaults: Restore defaults
+			EquippedOnly: Equipped only
+			AllRelics: All relics
+			All: All categories
+			Defense: Defense
+			Movement: Movement
+			Utility: Utility
+			Magic: Magic
+			Visuals: Visuals
+			Particles: Particles
+			Sounds: Sounds
+			ServerDisabled: Disabled by server
+			Origins: Sources:
+			NoEffects: No effects match this filter.
+			Status: Phoenix: {0} s  |  Giant: {1} s  |  Barrier: {2}
+			MenuHint: Configure effects with the Relics inventory button.
+			Combat: Combat
+			Summoning: Summoning
+			Special: Special
+			Tier1: After Eye of Cthulhu
+			Tier2: After Skeletron
+			Tier3: Hardmode
+			Tier4: After all three mechanical bosses
+			Tier5: After Plantera
+			Tier6: After Moon Lord
+			EvilBars: Demonite or Crimtane Bars
+			MythrilBars: Mythril or Orichalcum Bars
+			MorphTitle: Metamorphosis Bestiary
+			MorphNote: The form applies automatically when Loki's Crown is equipped.
+			LockedMorph: Defeat this creature to unlock
+			BondTitle: Divine Bond
+			NoBond: No bond
+			BondCurrent: Bonded to:
+			AcceptBond: Accept bond from
+			OfferBond: Request bond with
+			CancelBond: Cancel bond/request
+			AnantaSlot: Ananta — additional slot {0}
+
+			Workbench: {
+				Hermes: Divine Mail
+				Arsenal: Gilgamesh Arsenal
+				Forge: Golden Eyes Forge
+				Seshat: Seshat Inscriptions
+				Armor: Living Armor Memories
+				Weapon: Living Sword Memories
+				Legion: Tartarus Legion
+				Mining: Brokk Excavation
+				Inventory: Select an inventory slot
+				Empty: Empty
+				Ready: Ready
+				Success: Operation completed
+				Denied: Missing relic or disabled effect
+				Stale: Contents changed; try again
+				InvalidItem: Invalid selection; check item and destination
+				TooLarge: Data exceeds the vault limit
+				Incompatible: Incompatible prefix
+				NoMoney: Not enough inventory coins or space for change
+				Maximum: Limit reached
+				AlreadyKnown: This equipment was already assimilated
+				Retry: No response; reopen to synchronize
+				Deposit: Deposit
+				Withdraw: Withdraw
+				Toggle: Toggle
+				Mode: Behavior
+				Mode0: Automatic
+				Mode1: While attacking
+				Mode2: Melee
+				Mode3: Ranged
+				Mode4: Magic
+				Price: Cost:
+				Copper: copper
+				Reforge: Apply prefix
+				Upgrade: Upgrade equipment
+				UpgradeNote: Up to +10 · weapons: damage · armor: defense
+				Level: Level
+				Assimilate: Assimilate selected item…
+				ConfirmDestroy: CONFIRM: consume and record item
+				AssimilateNote: Assimilation consumes the item. Memories persist in this world.
+				LegionSlot: Configure ally
+				Width: Width
+				Height: Height
+				Area: Area mining
+				Veins: Excavate veins
+				Limit: Tile limit
+				MiningNote: Click to change. Pickaxe power and world protection are respected.
+			}
+
+			InscriptionLevel: Seshat inscription +{0}
+			EnemyAnalysis: "{0} · Life {1}/{2} · Defense {3} · {4} tiles"
+		}
+
+		Configs: {
+			RelicConfig: {
+				DisplayName: Mythic Relics — server rules
+
+				GiantHeartEnabled: {
+					Label: Enable Giant Heart
+					Tooltip: Allows this relic's effects on the server.
+				}
+
+				HermesEnabled: {
+					Label: Enable Hermes
+					Tooltip: Allows this relic's effects on the server.
+				}
+
+				NjordEnabled: {
+					Label: Enable Njord
+					Tooltip: Allows this relic's effects on the server.
+				}
+
+				MerlinEnabled: {
+					Label: Enable Merlin
+					Tooltip: Allows this relic's effects on the server.
+				}
+
+				HerculesEnabled: {
+					Label: Enable Hercules
+					Tooltip: Allows this relic's effects on the server.
+				}
+
+				PhoenixEnabled: {
+					Label: Enable Phoenix
+					Tooltip: Allows this relic's effects on the server.
+				}
+
+				BaldurEnabled: {
+					Label: Enable Baldur
+					Tooltip: Allows this relic's effects on the server.
+				}
+
+				DisabledEffects: {
+					Label: Disabled effects
+					Tooltip: Individual effect identifiers. See ABILITY_CATALOG.md.
+				}
+
+				CatalogRelicsEnabled: {
+					Label: Enable new relics
+					Tooltip: Allows effects from the 102 additional relics.
+				}
+
+				DisabledRelics: {
+					Label: Disabled relics
+					Tooltip: Internal names of relics blocked by the server.
+				}
+			}
+		}
+
+		Buffs: {
+			DivineExposure: {
+				DisplayName: Divine exposure
+				Description: Takes 10% more damage.
+			}
+
+			RelicBleeding: {
+				DisplayName: Mythic bleeding
+				Description: Loses life over time.
+			}
+		}
+
+		Projectiles: {
+			RelicBolt.DisplayName: Relic power
+			RelicCompanion.DisplayName: Mythic companion
+		}
+	}
+}

@@ -1,0 +1,13 @@
+**/bin/
+**/obj/
+**/__pycache__/
+.vs/
+.artifacts/
+TestResults/
+*.user
+
+*.log
+*.tmod
+*.wld
+*.twld
+.local/

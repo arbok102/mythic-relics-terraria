@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TMLPath Condition="'$(TMLPath)' == ''">E:\jogos\steamapps\common\tModLoader</TMLPath>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../MythicRelicsTerraria/Core/*.cs" Link="Core/%(Filename)%(Extension)" />
+    <Reference Include="Hjson" Condition="Exists('$(TMLPath)/Libraries/hjson/3.0.0/lib/netstandard1.3/Hjson.dll')" HintPath="$(TMLPath)/Libraries/hjson/3.0.0/lib/netstandard1.3/Hjson.dll" />
+    <PackageReference Include="Hjson" Version="3.0.0" Condition="!Exists('$(TMLPath)/Libraries/hjson/3.0.0/lib/netstandard1.3/Hjson.dll')" />
+  </ItemGroup>
+</Project>
