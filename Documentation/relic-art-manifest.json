@@ -1,0 +1,1551 @@
+{
+  "source": "Art/Source/RelicCatalog001-128.png",
+  "sha256": "2df7176f1ac9aaa23a828ed54bc97de735dadae5cfaea63e9bda4cdb65f47924",
+  "grid": [
+    16,
+    8
+  ],
+  "size": [
+    48,
+    48
+  ],
+  "method": "Supplied atlas; labels and flat background excluded; nearest-neighbor sampling; original palette retained.",
+  "entries": [
+    {
+      "number": 1,
+      "key": "HermesBoots",
+      "source_bounds": [
+        32,
+        32,
+        156,
+        150
+      ],
+      "opaque_pixels": 1081,
+      "texture": "MythicRelicsTerraria/Assets/Relics/HermesBoots"
+    },
+    {
+      "number": 2,
+      "key": "GiantHeart",
+      "source_bounds": [
+        228,
+        4,
+        204,
+        184
+      ],
+      "opaque_pixels": 915,
+      "texture": "MythicRelicsTerraria/Assets/Relics/GiantHeart"
+    },
+    {
+      "number": 3,
+      "key": "SekhmetJewel",
+      "source_bounds": [
+        448,
+        4,
+        204,
+        188
+      ],
+      "opaque_pixels": 836,
+      "texture": "MythicRelicsTerraria/Assets/Relics/SekhmetJewel"
+    },
+    {
+      "number": 4,
+      "key": "ReinforcedIcarusWings",
+      "source_bounds": [
+        698,
+        56,
+        144,
+        102
+      ],
+      "opaque_pixels": 842,
+      "texture": "MythicRelicsTerraria/Assets/Relics/ReinforcedIcarusWings"
+    },
+    {
+      "number": 5,
+      "key": "HeimdallEye",
+      "source_bounds": [
+        888,
+        4,
+        204,
+        184
+      ],
+      "opaque_pixels": 704,
+      "texture": "MythicRelicsTerraria/Assets/Relics/HeimdallEye"
+    },
+    {
+      "number": 6,
+      "key": "HadesRing",
+      "source_bounds": [
+        1132,
+        32,
+        156,
+        162
+      ],
+      "opaque_pixels": 1220,
+      "texture": "MythicRelicsTerraria/Assets/Relics/HadesRing"
+    },
+    {
+      "number": 7,
+      "key": "CerberusWrath",
+      "source_bounds": [
+        1328,
+        4,
+        204,
+        190
+      ],
+      "opaque_pixels": 978,
+      "texture": "MythicRelicsTerraria/Assets/Relics/CerberusWrath"
+    },
+    {
+      "number": 8,
+      "key": "SphinxNemesis",
+      "source_bounds": [
+        1548,
+        4,
+        204,
+        190
+      ],
+      "opaque_pixels": 970,
+      "texture": "MythicRelicsTerraria/Assets/Relics/SphinxNemesis"
+    },
+    {
+      "number": 9,
+      "key": "MerlinRobe",
+      "source_bounds": [
+        1768,
+        4,
+        204,
+        184
+      ],
+      "opaque_pixels": 952,
+      "texture": "MythicRelicsTerraria/Assets/Relics/MerlinRobe"
+    },
+    {
+      "number": 10,
+      "key": "DiachronicBracelet",
+      "source_bounds": [
+        2000,
+        20,
+        180,
+        168
+      ],
+      "opaque_pixels": 1402,
+      "texture": "MythicRelicsTerraria/Assets/Relics/DiachronicBracelet"
+    },
+    {
+      "number": 11,
+      "key": "OuroborosRing",
+      "source_bounds": [
+        2220,
+        14,
+        180,
+        180
+      ],
+      "opaque_pixels": 1249,
+      "texture": "MythicRelicsTerraria/Assets/Relics/OuroborosRing"
+    },
+    {
+      "number": 12,
+      "key": "ZeusNecklace",
+      "source_bounds": [
+        2440,
+        20,
+        180,
+        162
+      ],
+      "opaque_pixels": 823,
+      "texture": "MythicRelicsTerraria/Assets/Relics/ZeusNecklace"
+    },
+    {
+      "number": 13,
+      "key": "BrokkBracelet",
+      "source_bounds": [
+        2660,
+        26,
+        180,
+        150
+      ],
+      "opaque_pixels": 1358,
+      "texture": "MythicRelicsTerraria/Assets/Relics/BrokkBracelet"
+    },
+    {
+      "number": 14,
+      "key": "SindriBracelet",
+      "source_bounds": [
+        2880,
+        32,
+        180,
+        144
+      ],
+      "opaque_pixels": 1198,
+      "texture": "MythicRelicsTerraria/Assets/Relics/SindriBracelet"
+    },
+    {
+      "number": 15,
+      "key": "HephaestusGloves",
+      "source_bounds": [
+        3100,
+        20,
+        180,
+        162
+      ],
+      "opaque_pixels": 1224,
+      "texture": "MythicRelicsTerraria/Assets/Relics/HephaestusGloves"
+    },
+    {
+      "number": 16,
+      "key": "ApolloEye",
+      "source_bounds": [
+        3320,
+        14,
+        180,
+        180
+      ],
+      "opaque_pixels": 1267,
+      "texture": "MythicRelicsTerraria/Assets/Relics/ApolloEye"
+    },
+    {
+      "number": 17,
+      "key": "DemeterRing",
+      "source_bounds": [
+        20,
+        264,
+        180,
+        180
+      ],
+      "opaque_pixels": 1365,
+      "texture": "MythicRelicsTerraria/Assets/Relics/DemeterRing"
+    },
+    {
+      "number": 18,
+      "key": "AthenaAegis",
+      "source_bounds": [
+        246,
+        264,
+        168,
+        180
+      ],
+      "opaque_pixels": 1390,
+      "texture": "MythicRelicsTerraria/Assets/Relics/AthenaAegis"
+    },
+    {
+      "number": 19,
+      "key": "FenrirFang",
+      "source_bounds": [
+        466,
+        264,
+        162,
+        180
+      ],
+      "opaque_pixels": 1025,
+      "texture": "MythicRelicsTerraria/Assets/Relics/FenrirFang"
+    },
+    {
+      "number": 20,
+      "key": "AnubisMask",
+      "source_bounds": [
+        680,
+        264,
+        174,
+        180
+      ],
+      "opaque_pixels": 1189,
+      "texture": "MythicRelicsTerraria/Assets/Relics/AnubisMask"
+    },
+    {
+      "number": 21,
+      "key": "AriadneThread",
+      "source_bounds": [
+        906,
+        264,
+        162,
+        180
+      ],
+      "opaque_pixels": 1212,
+      "texture": "MythicRelicsTerraria/Assets/Relics/AriadneThread"
+    },
+    {
+      "number": 22,
+      "key": "HorusEye",
+      "source_bounds": [
+        1120,
+        264,
+        180,
+        180
+      ],
+      "opaque_pixels": 1295,
+      "texture": "MythicRelicsTerraria/Assets/Relics/HorusEye"
+    },
+    {
+      "number": 23,
+      "key": "NjordRing",
+      "source_bounds": [
+        1346,
+        264,
+        168,
+        180
+      ],
+      "opaque_pixels": 1368,
+      "texture": "MythicRelicsTerraria/Assets/Relics/NjordRing"
+    },
+    {
+      "number": 24,
+      "key": "PhoenixFeather",
+      "source_bounds": [
+        1572,
+        264,
+        156,
+        180
+      ],
+      "opaque_pixels": 995,
+      "texture": "MythicRelicsTerraria/Assets/Relics/PhoenixFeather"
+    },
+    {
+      "number": 25,
+      "key": "SolomonSeal",
+      "source_bounds": [
+        1780,
+        264,
+        174,
+        180
+      ],
+      "opaque_pixels": 1318,
+      "texture": "MythicRelicsTerraria/Assets/Relics/SolomonSeal"
+    },
+    {
+      "number": 26,
+      "key": "MidasCrown",
+      "source_bounds": [
+        2000,
+        282,
+        180,
+        144
+      ],
+      "opaque_pixels": 1163,
+      "texture": "MythicRelicsTerraria/Assets/Relics/MidasCrown"
+    },
+    {
+      "number": 27,
+      "key": "AmaterasuMirror",
+      "source_bounds": [
+        2250,
+        270,
+        150,
+        168
+      ],
+      "opaque_pixels": 1259,
+      "texture": "MythicRelicsTerraria/Assets/Relics/AmaterasuMirror"
+    },
+    {
+      "number": 28,
+      "key": "MagnesHeart",
+      "source_bounds": [
+        2440,
+        264,
+        180,
+        174
+      ],
+      "opaque_pixels": 1246,
+      "texture": "MythicRelicsTerraria/Assets/Relics/MagnesHeart"
+    },
+    {
+      "number": 29,
+      "key": "PoseidonFragment",
+      "source_bounds": [
+        2672,
+        264,
+        156,
+        180
+      ],
+      "opaque_pixels": 900,
+      "texture": "MythicRelicsTerraria/Assets/Relics/PoseidonFragment"
+    },
+    {
+      "number": 30,
+      "key": "RaEye",
+      "source_bounds": [
+        2880,
+        264,
+        174,
+        180
+      ],
+      "opaque_pixels": 1364,
+      "texture": "MythicRelicsTerraria/Assets/Relics/RaEye"
+    },
+    {
+      "number": 31,
+      "key": "SleipnirFootsteps",
+      "source_bounds": [
+        3100,
+        264,
+        180,
+        174
+      ],
+      "opaque_pixels": 1157,
+      "texture": "MythicRelicsTerraria/Assets/Relics/SleipnirFootsteps"
+    },
+    {
+      "number": 32,
+      "key": "SusanooSandals",
+      "source_bounds": [
+        3320,
+        264,
+        180,
+        180
+      ],
+      "opaque_pixels": 1255,
+      "texture": "MythicRelicsTerraria/Assets/Relics/SusanooSandals"
+    },
+    {
+      "number": 33,
+      "key": "KaliHands",
+      "source_bounds": [
+        20,
+        514,
+        174,
+        180
+      ],
+      "opaque_pixels": 1482,
+      "texture": "MythicRelicsTerraria/Assets/Relics/KaliHands"
+    },
+    {
+      "number": 34,
+      "key": "ChangeRing",
+      "source_bounds": [
+        240,
+        514,
+        180,
+        174
+      ],
+      "opaque_pixels": 1309,
+      "texture": "MythicRelicsTerraria/Assets/Relics/ChangeRing"
+    },
+    {
+      "number": 35,
+      "key": "BrigidRing",
+      "source_bounds": [
+        460,
+        514,
+        174,
+        180
+      ],
+      "opaque_pixels": 1184,
+      "texture": "MythicRelicsTerraria/Assets/Relics/BrigidRing"
+    },
+    {
+      "number": 36,
+      "key": "MauiBracelet",
+      "source_bounds": [
+        680,
+        520,
+        180,
+        162
+      ],
+      "opaque_pixels": 1541,
+      "texture": "MythicRelicsTerraria/Assets/Relics/MauiBracelet"
+    },
+    {
+      "number": 37,
+      "key": "TlalocBracelet",
+      "source_bounds": [
+        900,
+        520,
+        180,
+        162
+      ],
+      "opaque_pixels": 1505,
+      "texture": "MythicRelicsTerraria/Assets/Relics/TlalocBracelet"
+    },
+    {
+      "number": 38,
+      "key": "QuetzalcoatlNecklace",
+      "source_bounds": [
+        1120,
+        514,
+        180,
+        174
+      ],
+      "opaque_pixels": 1271,
+      "texture": "MythicRelicsTerraria/Assets/Relics/QuetzalcoatlNecklace"
+    },
+    {
+      "number": 39,
+      "key": "FreyaNecklace",
+      "source_bounds": [
+        1340,
+        526,
+        180,
+        156
+      ],
+      "opaque_pixels": 1014,
+      "texture": "MythicRelicsTerraria/Assets/Relics/FreyaNecklace"
+    },
+    {
+      "number": 40,
+      "key": "NuwaStone",
+      "source_bounds": [
+        1560,
+        514,
+        180,
+        180
+      ],
+      "opaque_pixels": 1580,
+      "texture": "MythicRelicsTerraria/Assets/Relics/NuwaStone"
+    },
+    {
+      "number": 41,
+      "key": "IsisTear",
+      "source_bounds": [
+        1780,
+        526,
+        180,
+        156
+      ],
+      "opaque_pixels": 1121,
+      "texture": "MythicRelicsTerraria/Assets/Relics/IsisTear"
+    },
+    {
+      "number": 42,
+      "key": "CuchulainnHelm",
+      "source_bounds": [
+        2000,
+        514,
+        174,
+        180
+      ],
+      "opaque_pixels": 1329,
+      "texture": "MythicRelicsTerraria/Assets/Relics/CuchulainnHelm"
+    },
+    {
+      "number": 43,
+      "key": "RaijinCrown",
+      "source_bounds": [
+        2220,
+        526,
+        180,
+        150
+      ],
+      "opaque_pixels": 1214,
+      "texture": "MythicRelicsTerraria/Assets/Relics/RaijinCrown"
+    },
+    {
+      "number": 44,
+      "key": "OdinVision",
+      "source_bounds": [
+        2440,
+        526,
+        180,
+        156
+      ],
+      "opaque_pixels": 1215,
+      "texture": "MythicRelicsTerraria/Assets/Relics/OdinVision"
+    },
+    {
+      "number": 45,
+      "key": "ThothMonocle",
+      "source_bounds": [
+        2660,
+        520,
+        180,
+        162
+      ],
+      "opaque_pixels": 1011,
+      "texture": "MythicRelicsTerraria/Assets/Relics/ThothMonocle"
+    },
+    {
+      "number": 46,
+      "key": "HerculesCuirass",
+      "source_bounds": [
+        2880,
+        526,
+        180,
+        150
+      ],
+      "opaque_pixels": 1396,
+      "texture": "MythicRelicsTerraria/Assets/Relics/HerculesCuirass"
+    },
+    {
+      "number": 47,
+      "key": "GuanYuBreastplate",
+      "source_bounds": [
+        3100,
+        532,
+        180,
+        144
+      ],
+      "opaque_pixels": 1323,
+      "texture": "MythicRelicsTerraria/Assets/Relics/GuanYuBreastplate"
+    },
+    {
+      "number": 48,
+      "key": "AresBanner",
+      "source_bounds": [
+        3320,
+        514,
+        180,
+        180
+      ],
+      "opaque_pixels": 1428,
+      "texture": "MythicRelicsTerraria/Assets/Relics/AresBanner"
+    },
+    {
+      "number": 49,
+      "key": "HuitzilopochtliTotem",
+      "source_bounds": [
+        20,
+        770,
+        180,
+        162
+      ],
+      "opaque_pixels": 1224,
+      "texture": "MythicRelicsTerraria/Assets/Relics/HuitzilopochtliTotem"
+    },
+    {
+      "number": 50,
+      "key": "NyxCloak",
+      "source_bounds": [
+        240,
+        776,
+        180,
+        156
+      ],
+      "opaque_pixels": 1156,
+      "texture": "MythicRelicsTerraria/Assets/Relics/NyxCloak"
+    },
+    {
+      "number": 51,
+      "key": "MorriganCloak",
+      "source_bounds": [
+        460,
+        776,
+        180,
+        156
+      ],
+      "opaque_pixels": 1366,
+      "texture": "MythicRelicsTerraria/Assets/Relics/MorriganCloak"
+    },
+    {
+      "number": 52,
+      "key": "InariMantle",
+      "source_bounds": [
+        680,
+        776,
+        180,
+        156
+      ],
+      "opaque_pixels": 1176,
+      "texture": "MythicRelicsTerraria/Assets/Relics/InariMantle"
+    },
+    {
+      "number": 53,
+      "key": "GaneshaBelt",
+      "source_bounds": [
+        900,
+        776,
+        180,
+        150
+      ],
+      "opaque_pixels": 1387,
+      "texture": "MythicRelicsTerraria/Assets/Relics/GaneshaBelt"
+    },
+    {
+      "number": 54,
+      "key": "WukongSash",
+      "source_bounds": [
+        1120,
+        776,
+        180,
+        156
+      ],
+      "opaque_pixels": 1290,
+      "texture": "MythicRelicsTerraria/Assets/Relics/WukongSash"
+    },
+    {
+      "number": 55,
+      "key": "SobekBelt",
+      "source_bounds": [
+        1340,
+        782,
+        180,
+        144
+      ],
+      "opaque_pixels": 1267,
+      "texture": "MythicRelicsTerraria/Assets/Relics/SobekBelt"
+    },
+    {
+      "number": 56,
+      "key": "ThorBelt",
+      "source_bounds": [
+        1560,
+        776,
+        180,
+        150
+      ],
+      "opaque_pixels": 1313,
+      "texture": "MythicRelicsTerraria/Assets/Relics/ThorBelt"
+    },
+    {
+      "number": 57,
+      "key": "UzumeBell",
+      "source_bounds": [
+        1804,
+        782,
+        156,
+        144
+      ],
+      "opaque_pixels": 1170,
+      "texture": "MythicRelicsTerraria/Assets/Relics/UzumeBell"
+    },
+    {
+      "number": 58,
+      "key": "NezhaWheels",
+      "source_bounds": [
+        2000,
+        782,
+        180,
+        144
+      ],
+      "opaque_pixels": 1197,
+      "texture": "MythicRelicsTerraria/Assets/Relics/NezhaWheels"
+    },
+    {
+      "number": 59,
+      "key": "LughInsignia",
+      "source_bounds": [
+        2220,
+        764,
+        180,
+        174
+      ],
+      "opaque_pixels": 1163,
+      "texture": "MythicRelicsTerraria/Assets/Relics/LughInsignia"
+    },
+    {
+      "number": 60,
+      "key": "DagdaHarp",
+      "source_bounds": [
+        2440,
+        764,
+        174,
+        180
+      ],
+      "opaque_pixels": 1513,
+      "texture": "MythicRelicsTerraria/Assets/Relics/DagdaHarp"
+    },
+    {
+      "number": 61,
+      "key": "ShivaAshes",
+      "source_bounds": [
+        2660,
+        764,
+        174,
+        180
+      ],
+      "opaque_pixels": 1416,
+      "texture": "MythicRelicsTerraria/Assets/Relics/ShivaAshes"
+    },
+    {
+      "number": 62,
+      "key": "VishnuConch",
+      "source_bounds": [
+        2880,
+        764,
+        180,
+        174
+      ],
+      "opaque_pixels": 1266,
+      "texture": "MythicRelicsTerraria/Assets/Relics/VishnuConch"
+    },
+    {
+      "number": 63,
+      "key": "LakshmiLotus",
+      "source_bounds": [
+        3100,
+        776,
+        180,
+        156
+      ],
+      "opaque_pixels": 1162,
+      "texture": "MythicRelicsTerraria/Assets/Relics/LakshmiLotus"
+    },
+    {
+      "number": 64,
+      "key": "GilgameshBelt",
+      "source_bounds": [
+        3320,
+        776,
+        180,
+        150
+      ],
+      "opaque_pixels": 1351,
+      "texture": "MythicRelicsTerraria/Assets/Relics/GilgameshBelt"
+    },
+    {
+      "number": 65,
+      "key": "PeleHeart",
+      "source_bounds": [
+        20,
+        1020,
+        180,
+        162
+      ],
+      "opaque_pixels": 1365,
+      "texture": "MythicRelicsTerraria/Assets/Relics/PeleHeart"
+    },
+    {
+      "number": 66,
+      "key": "KanaloaConch",
+      "source_bounds": [
+        240,
+        1026,
+        180,
+        156
+      ],
+      "opaque_pixels": 1204,
+      "texture": "MythicRelicsTerraria/Assets/Relics/KanaloaConch"
+    },
+    {
+      "number": 67,
+      "key": "LonoSeed",
+      "source_bounds": [
+        460,
+        1014,
+        180,
+        180
+      ],
+      "opaque_pixels": 1225,
+      "texture": "MythicRelicsTerraria/Assets/Relics/LonoSeed"
+    },
+    {
+      "number": 68,
+      "key": "KaneSpring",
+      "source_bounds": [
+        680,
+        1020,
+        180,
+        162
+      ],
+      "opaque_pixels": 1430,
+      "texture": "MythicRelicsTerraria/Assets/Relics/KaneSpring"
+    },
+    {
+      "number": 69,
+      "key": "TezcatlipocaMirror",
+      "source_bounds": [
+        900,
+        1020,
+        180,
+        168
+      ],
+      "opaque_pixels": 1325,
+      "texture": "MythicRelicsTerraria/Assets/Relics/TezcatlipocaMirror"
+    },
+    {
+      "number": 70,
+      "key": "TlaltecuhtliHeart",
+      "source_bounds": [
+        1120,
+        1026,
+        180,
+        156
+      ],
+      "opaque_pixels": 1355,
+      "texture": "MythicRelicsTerraria/Assets/Relics/TlaltecuhtliHeart"
+    },
+    {
+      "number": 71,
+      "key": "IshtarAmulet",
+      "source_bounds": [
+        1340,
+        1020,
+        180,
+        168
+      ],
+      "opaque_pixels": 1115,
+      "texture": "MythicRelicsTerraria/Assets/Relics/IshtarAmulet"
+    },
+    {
+      "number": 72,
+      "key": "EnkiSeal",
+      "source_bounds": [
+        1560,
+        1014,
+        180,
+        180
+      ],
+      "opaque_pixels": 1856,
+      "texture": "MythicRelicsTerraria/Assets/Relics/EnkiSeal"
+    },
+    {
+      "number": 73,
+      "key": "ShamashCrown",
+      "source_bounds": [
+        1780,
+        1026,
+        180,
+        150
+      ],
+      "opaque_pixels": 1199,
+      "texture": "MythicRelicsTerraria/Assets/Relics/ShamashCrown"
+    },
+    {
+      "number": 74,
+      "key": "EreshkigalMantle",
+      "source_bounds": [
+        2000,
+        1020,
+        180,
+        162
+      ],
+      "opaque_pixels": 1401,
+      "texture": "MythicRelicsTerraria/Assets/Relics/EreshkigalMantle"
+    },
+    {
+      "number": 75,
+      "key": "KhepriScarab",
+      "source_bounds": [
+        2220,
+        1026,
+        180,
+        156
+      ],
+      "opaque_pixels": 1235,
+      "texture": "MythicRelicsTerraria/Assets/Relics/KhepriScarab"
+    },
+    {
+      "number": 76,
+      "key": "Gjallarhorn",
+      "source_bounds": [
+        2440,
+        1020,
+        180,
+        168
+      ],
+      "opaque_pixels": 999,
+      "texture": "MythicRelicsTerraria/Assets/Relics/Gjallarhorn"
+    },
+    {
+      "number": 77,
+      "key": "HecateLantern",
+      "source_bounds": [
+        2672,
+        1014,
+        150,
+        180
+      ],
+      "opaque_pixels": 1168,
+      "texture": "MythicRelicsTerraria/Assets/Relics/HecateLantern"
+    },
+    {
+      "number": 78,
+      "key": "OsirisAnkh",
+      "source_bounds": [
+        2892,
+        1014,
+        150,
+        180
+      ],
+      "opaque_pixels": 1054,
+      "texture": "MythicRelicsTerraria/Assets/Relics/OsirisAnkh"
+    },
+    {
+      "number": 79,
+      "key": "KitsuneScroll",
+      "source_bounds": [
+        3100,
+        1026,
+        180,
+        156
+      ],
+      "opaque_pixels": 1365,
+      "texture": "MythicRelicsTerraria/Assets/Relics/KitsuneScroll"
+    },
+    {
+      "number": 80,
+      "key": "MonkeyKingGourd",
+      "source_bounds": [
+        3320,
+        1014,
+        174,
+        180
+      ],
+      "opaque_pixels": 1434,
+      "texture": "MythicRelicsTerraria/Assets/Relics/MonkeyKingGourd"
+    },
+    {
+      "number": 81,
+      "key": "LokiCrown",
+      "source_bounds": [
+        8,
+        1254,
+        204,
+        170
+      ],
+      "opaque_pixels": 645,
+      "texture": "MythicRelicsTerraria/Assets/Relics/LokiCrown"
+    },
+    {
+      "number": 82,
+      "key": "AmaltheiaCornucopia",
+      "source_bounds": [
+        228,
+        1254,
+        204,
+        176
+      ],
+      "opaque_pixels": 843,
+      "texture": "MythicRelicsTerraria/Assets/Relics/AmaltheiaCornucopia"
+    },
+    {
+      "number": 83,
+      "key": "BaldurShield",
+      "source_bounds": [
+        448,
+        1254,
+        204,
+        182
+      ],
+      "opaque_pixels": 1005,
+      "texture": "MythicRelicsTerraria/Assets/Relics/BaldurShield"
+    },
+    {
+      "number": 84,
+      "key": "TartarusSeed",
+      "source_bounds": [
+        668,
+        1254,
+        204,
+        182
+      ],
+      "opaque_pixels": 731,
+      "texture": "MythicRelicsTerraria/Assets/Relics/TartarusSeed"
+    },
+    {
+      "number": 85,
+      "key": "FlamingGoldenEyes",
+      "source_bounds": [
+        900,
+        1292,
+        174,
+        114
+      ],
+      "opaque_pixels": 605,
+      "texture": "MythicRelicsTerraria/Assets/Relics/FlamingGoldenEyes"
+    },
+    {
+      "number": 86,
+      "key": "SeshatSeal",
+      "source_bounds": [
+        1108,
+        1254,
+        204,
+        182
+      ],
+      "opaque_pixels": 1096,
+      "texture": "MythicRelicsTerraria/Assets/Relics/SeshatSeal"
+    },
+    {
+      "number": 87,
+      "key": "CronosRing",
+      "source_bounds": [
+        1328,
+        1254,
+        204,
+        176
+      ],
+      "opaque_pixels": 824,
+      "texture": "MythicRelicsTerraria/Assets/Relics/CronosRing"
+    },
+    {
+      "number": 88,
+      "key": "AtumEssence",
+      "source_bounds": [
+        1548,
+        1254,
+        204,
+        182
+      ],
+      "opaque_pixels": 723,
+      "texture": "MythicRelicsTerraria/Assets/Relics/AtumEssence"
+    },
+    {
+      "number": 89,
+      "key": "DioscuriBond",
+      "source_bounds": [
+        1768,
+        1254,
+        204,
+        170
+      ],
+      "opaque_pixels": 604,
+      "texture": "MythicRelicsTerraria/Assets/Relics/DioscuriBond"
+    },
+    {
+      "number": 90,
+      "key": "IcarusWings",
+      "source_bounds": [
+        1988,
+        1254,
+        204,
+        170
+      ],
+      "opaque_pixels": 765,
+      "texture": "MythicRelicsTerraria/Assets/Relics/IcarusWings"
+    },
+    {
+      "number": 91,
+      "key": "ArtemisQuiver",
+      "source_bounds": [
+        2208,
+        1254,
+        204,
+        182
+      ],
+      "opaque_pixels": 639,
+      "texture": "MythicRelicsTerraria/Assets/Relics/ArtemisQuiver"
+    },
+    {
+      "number": 92,
+      "key": "ErosBow",
+      "source_bounds": [
+        2440,
+        1258,
+        174,
+        186
+      ],
+      "opaque_pixels": 727,
+      "texture": "MythicRelicsTerraria/Assets/Relics/ErosBow"
+    },
+    {
+      "number": 93,
+      "key": "HouYiBow",
+      "source_bounds": [
+        2654,
+        1258,
+        186,
+        186
+      ],
+      "opaque_pixels": 480,
+      "texture": "MythicRelicsTerraria/Assets/Relics/HouYiBow"
+    },
+    {
+      "number": 94,
+      "key": "ArgosEye",
+      "source_bounds": [
+        2868,
+        1254,
+        204,
+        182
+      ],
+      "opaque_pixels": 871,
+      "texture": "MythicRelicsTerraria/Assets/Relics/ArgosEye"
+    },
+    {
+      "number": 95,
+      "key": "MoiraiSpindle",
+      "source_bounds": [
+        3088,
+        1254,
+        204,
+        182
+      ],
+      "opaque_pixels": 473,
+      "texture": "MythicRelicsTerraria/Assets/Relics/MoiraiSpindle"
+    },
+    {
+      "number": 96,
+      "key": "PandoraBox",
+      "source_bounds": [
+        3308,
+        1254,
+        204,
+        176
+      ],
+      "opaque_pixels": 951,
+      "texture": "MythicRelicsTerraria/Assets/Relics/PandoraBox"
+    },
+    {
+      "number": 97,
+      "key": "PrometheusFlame",
+      "source_bounds": [
+        32,
+        1512,
+        156,
+        174
+      ],
+      "opaque_pixels": 917,
+      "texture": "MythicRelicsTerraria/Assets/Relics/PrometheusFlame"
+    },
+    {
+      "number": 98,
+      "key": "PrometheusChains",
+      "source_bounds": [
+        240,
+        1536,
+        174,
+        132
+      ],
+      "opaque_pixels": 821,
+      "texture": "MythicRelicsTerraria/Assets/Relics/PrometheusChains"
+    },
+    {
+      "number": 99,
+      "key": "OrpheusLyre",
+      "source_bounds": [
+        448,
+        1504,
+        204,
+        182
+      ],
+      "opaque_pixels": 795,
+      "texture": "MythicRelicsTerraria/Assets/Relics/OrpheusLyre"
+    },
+    {
+      "number": 100,
+      "key": "ThanatosScythe",
+      "source_bounds": [
+        668,
+        1504,
+        180,
+        182
+      ],
+      "opaque_pixels": 667,
+      "texture": "MythicRelicsTerraria/Assets/Relics/ThanatosScythe"
+    },
+    {
+      "number": 101,
+      "key": "PersephoneVeil",
+      "source_bounds": [
+        888,
+        1504,
+        204,
+        182
+      ],
+      "opaque_pixels": 916,
+      "texture": "MythicRelicsTerraria/Assets/Relics/PersephoneVeil"
+    },
+    {
+      "number": 102,
+      "key": "KairosHourglass",
+      "source_bounds": [
+        1132,
+        1512,
+        156,
+        174
+      ],
+      "opaque_pixels": 1003,
+      "texture": "MythicRelicsTerraria/Assets/Relics/KairosHourglass"
+    },
+    {
+      "number": 103,
+      "key": "JormungandrFang",
+      "source_bounds": [
+        1358,
+        1512,
+        138,
+        174
+      ],
+      "opaque_pixels": 929,
+      "texture": "MythicRelicsTerraria/Assets/Relics/JormungandrFang"
+    },
+    {
+      "number": 104,
+      "key": "LeviathanScales",
+      "source_bounds": [
+        1548,
+        1504,
+        204,
+        182
+      ],
+      "opaque_pixels": 918,
+      "texture": "MythicRelicsTerraria/Assets/Relics/LeviathanScales"
+    },
+    {
+      "number": 105,
+      "key": "HolyGrail",
+      "source_bounds": [
+        1792,
+        1512,
+        156,
+        174
+      ],
+      "opaque_pixels": 1119,
+      "texture": "MythicRelicsTerraria/Assets/Relics/HolyGrail"
+    },
+    {
+      "number": 106,
+      "key": "Ananta",
+      "source_bounds": [
+        1988,
+        1504,
+        204,
+        182
+      ],
+      "opaque_pixels": 1022,
+      "texture": "MythicRelicsTerraria/Assets/Relics/Ananta"
+    },
+    {
+      "number": 107,
+      "key": "TsukumogamiArmor",
+      "source_bounds": [
+        2208,
+        1504,
+        204,
+        176
+      ],
+      "opaque_pixels": 886,
+      "texture": "MythicRelicsTerraria/Assets/Relics/TsukumogamiArmor"
+    },
+    {
+      "number": 108,
+      "key": "TsukumogamiSword",
+      "source_bounds": [
+        2428,
+        1504,
+        204,
+        182
+      ],
+      "opaque_pixels": 516,
+      "texture": "MythicRelicsTerraria/Assets/Relics/TsukumogamiSword"
+    },
+    {
+      "number": 109,
+      "key": "TritonTrident",
+      "source_bounds": [
+        2678,
+        1512,
+        144,
+        174
+      ],
+      "opaque_pixels": 679,
+      "texture": "MythicRelicsTerraria/Assets/Relics/TritonTrident"
+    },
+    {
+      "number": 110,
+      "key": "TempestAuthority",
+      "source_bounds": [
+        2868,
+        1504,
+        204,
+        182
+      ],
+      "opaque_pixels": 895,
+      "texture": "MythicRelicsTerraria/Assets/Relics/TempestAuthority"
+    },
+    {
+      "number": 111,
+      "key": "OceanAuthority",
+      "source_bounds": [
+        3088,
+        1504,
+        204,
+        182
+      ],
+      "opaque_pixels": 953,
+      "texture": "MythicRelicsTerraria/Assets/Relics/OceanAuthority"
+    },
+    {
+      "number": 112,
+      "key": "SolarAuthority",
+      "source_bounds": [
+        3308,
+        1504,
+        204,
+        182
+      ],
+      "opaque_pixels": 693,
+      "texture": "MythicRelicsTerraria/Assets/Relics/SolarAuthority"
+    },
+    {
+      "number": 113,
+      "key": "LunarAuthority",
+      "source_bounds": [
+        8,
+        1754,
+        204,
+        182
+      ],
+      "opaque_pixels": 798,
+      "texture": "MythicRelicsTerraria/Assets/Relics/LunarAuthority"
+    },
+    {
+      "number": 114,
+      "key": "DeathAuthority",
+      "source_bounds": [
+        228,
+        1754,
+        204,
+        182
+      ],
+      "opaque_pixels": 821,
+      "texture": "MythicRelicsTerraria/Assets/Relics/DeathAuthority"
+    },
+    {
+      "number": 115,
+      "key": "WarAuthority",
+      "source_bounds": [
+        448,
+        1754,
+        204,
+        176
+      ],
+      "opaque_pixels": 869,
+      "texture": "MythicRelicsTerraria/Assets/Relics/WarAuthority"
+    },
+    {
+      "number": 116,
+      "key": "CreationAuthority",
+      "source_bounds": [
+        668,
+        1754,
+        186,
+        182
+      ],
+      "opaque_pixels": 908,
+      "texture": "MythicRelicsTerraria/Assets/Relics/CreationAuthority"
+    },
+    {
+      "number": 117,
+      "key": "FortuneAuthority",
+      "source_bounds": [
+        888,
+        1754,
+        204,
+        182
+      ],
+      "opaque_pixels": 918,
+      "texture": "MythicRelicsTerraria/Assets/Relics/FortuneAuthority"
+    },
+    {
+      "number": 118,
+      "key": "NatureAuthority",
+      "source_bounds": [
+        1108,
+        1754,
+        204,
+        182
+      ],
+      "opaque_pixels": 898,
+      "texture": "MythicRelicsTerraria/Assets/Relics/NatureAuthority"
+    },
+    {
+      "number": 119,
+      "key": "MagicAuthority",
+      "source_bounds": [
+        1328,
+        1754,
+        204,
+        176
+      ],
+      "opaque_pixels": 774,
+      "texture": "MythicRelicsTerraria/Assets/Relics/MagicAuthority"
+    },
+    {
+      "number": 120,
+      "key": "CelestialAuthority",
+      "source_bounds": [
+        1548,
+        1754,
+        204,
+        176
+      ],
+      "opaque_pixels": 766,
+      "texture": "MythicRelicsTerraria/Assets/Relics/CelestialAuthority"
+    },
+    {
+      "number": 121,
+      "key": "IllusionAuthority",
+      "source_bounds": [
+        1768,
+        1754,
+        204,
+        182
+      ],
+      "opaque_pixels": 953,
+      "texture": "MythicRelicsTerraria/Assets/Relics/IllusionAuthority"
+    },
+    {
+      "number": 122,
+      "key": "EternityAuthority",
+      "source_bounds": [
+        1988,
+        1754,
+        204,
+        182
+      ],
+      "opaque_pixels": 821,
+      "texture": "MythicRelicsTerraria/Assets/Relics/EternityAuthority"
+    },
+    {
+      "number": 123,
+      "key": "LifeAuthority",
+      "source_bounds": [
+        2208,
+        1754,
+        204,
+        176
+      ],
+      "opaque_pixels": 852,
+      "texture": "MythicRelicsTerraria/Assets/Relics/LifeAuthority"
+    },
+    {
+      "number": 124,
+      "key": "DestructionAuthority",
+      "source_bounds": [
+        2428,
+        1754,
+        204,
+        182
+      ],
+      "opaque_pixels": 616,
+      "texture": "MythicRelicsTerraria/Assets/Relics/DestructionAuthority"
+    },
+    {
+      "number": 125,
+      "key": "ImmortalityAuthority",
+      "source_bounds": [
+        2648,
+        1754,
+        204,
+        182
+      ],
+      "opaque_pixels": 905,
+      "texture": "MythicRelicsTerraria/Assets/Relics/ImmortalityAuthority"
+    },
+    {
+      "number": 126,
+      "key": "ArsenalAuthority",
+      "source_bounds": [
+        2868,
+        1754,
+        204,
+        182
+      ],
+      "opaque_pixels": 1005,
+      "texture": "MythicRelicsTerraria/Assets/Relics/ArsenalAuthority"
+    },
+    {
+      "number": 127,
+      "key": "KnowledgeAuthority",
+      "source_bounds": [
+        3088,
+        1754,
+        204,
+        170
+      ],
+      "opaque_pixels": 825,
+      "texture": "MythicRelicsTerraria/Assets/Relics/KnowledgeAuthority"
+    },
+    {
+      "number": 128,
+      "key": "DivineSpark",
+      "source_bounds": [
+        3344,
+        1762,
+        132,
+        168
+      ],
+      "opaque_pixels": 719,
+      "texture": "MythicRelicsTerraria/Assets/Relics/DivineSpark"
+    }
+  ]
+}

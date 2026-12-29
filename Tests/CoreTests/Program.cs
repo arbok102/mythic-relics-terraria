@@ -219,6 +219,21 @@ tests["inventory_coin_change"] = () => {
     Check(large.Select((n, d) => n * WorkbenchRules.CoinValue(d)).Sum() == 999999999L, "No 32-bit overflow");
 };
 
+tests["art_catalog_separates_public_numbers"] = () => {
+    Check(RelicArtCatalog.All.Count == 128 && RelicArtCatalog.All.Count(a => a.Active) == 109, "128 artworks and 109 playable relics");
+    Check(RelicArtCatalog.Get(RelicId.GiantHeart).Number == 2 && RelicRuntimeCatalog.ById[RelicId.GiantHeart].Number == 28, "Art numbering must not change gameplay classification");
+    Check(RelicArtCatalog.Get(RelicId.BaldurShield).Number == 83 && RelicArtCatalog.Get(RelicId.IcarusWings).Number == 90, "Supplied atlas ordering");
+    Check(RelicArtCatalog.ByNumber[128].Key == "DivineSpark" && !RelicArtCatalog.ByNumber[128].Active, "Progression artwork is reserved");
+};
+tests["art_catalog_all_item_textures"] = () => {
+    foreach (RelicId id in Enum.GetValues<RelicId>()) {
+        var art = RelicArtCatalog.Get(id);
+        Check(art.Active && art.Key == id.ToString(), "Every stable item key has its own sprite");
+        Check(art.TexturePath == "MythicRelicsTerraria/Assets/Relics/" + id, "Stable texture path");
+    }
+    Check(RelicArtCatalog.All.Select(a => a.Number).SequenceEqual(Enumerable.Range(1,128)), "No missing or duplicated public numbers");
+};
+
 foreach (var test in tests.Where(t => selected == null || t.Key == selected))
 {
     try { test.Value(); Console.WriteLine($"PASS {test.Key}"); }

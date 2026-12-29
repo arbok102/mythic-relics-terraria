@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.1 — artes do catálogo 001–128
+
+- Aplicados os 109 sprites fornecidos aos itens correspondentes, com PNGs transparentes de 48×48.
+- Artes 110–127 reservadas para Autoridades Divinas; arte 128 reservada para Centelha Divina.
+- Números públicos e nomes PT-BR seguem a lista fornecida. Menu ordenado por esses números.
+- Identificadores internos, saves, efeitos, receitas e classificação de dano foram preservados.
+- Adicionados mapeamento reproduzível, prévia e verificações de PNG, transparência e associação.
+
 ## 0.3.0 — interfaces e poderes ampliados
 
 - Adicionadas as oito interfaces ausentes; agora dez relíquias têm configuração por botão direito.

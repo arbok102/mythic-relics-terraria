@@ -2472,6 +2472,7 @@ Mods: {
 
 			InscriptionLevel: Seshat inscription +{0}
 			EnemyAnalysis: "{0} · Life {1}/{2} · Defense {3} · {4} tiles"
+			CatalogNumber: Relic catalog no. {0}
 		}
 
 		Configs: {

@@ -1,0 +1,129 @@
+number	key	name_pt	status
+1	HermesBoots	Botas de Hermes	active
+2	GiantHeart	Coração de Gigante	active
+3	SekhmetJewel	Joia de Sekhmet	active
+4	ReinforcedIcarusWings	Asas Reforçadas de Ícaro	active
+5	HeimdallEye	Olho de Heimdall	active
+6	HadesRing	Anel de Hades	active
+7	CerberusWrath	Cólera de Cérbero	active
+8	SphinxNemesis	Nêmesis da Esfinge	active
+9	MerlinRobe	Túnica de Merlin	active
+10	DiachronicBracelet	Bracelete Diacrônico	active
+11	OuroborosRing	Anel de Ouroboros	active
+12	ZeusNecklace	Colar de Zeus	active
+13	BrokkBracelet	Bracelete de Brokk	active
+14	SindriBracelet	Bracelete de Sindri	active
+15	HephaestusGloves	Luvas de Hefesto	active
+16	ApolloEye	Olho de Apolo	active
+17	DemeterRing	Anel de Deméter	active
+18	AthenaAegis	Égide de Atena	active
+19	FenrirFang	Presa de Fenrir	active
+20	AnubisMask	Máscara de Anúbis	active
+21	AriadneThread	Fio de Ariadne	active
+22	HorusEye	Olho de Hórus	active
+23	NjordRing	Anel de Njord	active
+24	PhoenixFeather	Pena da Fênix	active
+25	SolomonSeal	Selo de Salomão	active
+26	MidasCrown	Coroa de Midas	active
+27	AmaterasuMirror	Espelho de Amaterasu	active
+28	MagnesHeart	Coração de Magnes	active
+29	PoseidonFragment	Fragmento do Tridente de Poseidon	active
+30	RaEye	Olho de Rá	active
+31	SleipnirFootsteps	Pegadas de Sleipnir	active
+32	SusanooSandals	Sandálias de Susanoo	active
+33	KaliHands	Mãos de Kali	active
+34	ChangeRing	Anel de Chang'e	active
+35	BrigidRing	Anel de Brigid	active
+36	MauiBracelet	Bracelete de Maui	active
+37	TlalocBracelet	Bracelete de Tlaloc	active
+38	QuetzalcoatlNecklace	Colar de Quetzalcóatl	active
+39	FreyaNecklace	Colar de Freya	active
+40	NuwaStone	Pedra de Nuwa	active
+41	IsisTear	Lágrima de Ísis	active
+42	CuchulainnHelm	Elmo de Cuchulainn	active
+43	RaijinCrown	Coroa de Raijin	active
+44	OdinVision	Visão de Odin	active
+45	ThothMonocle	Monóculo de Thoth	active
+46	HerculesCuirass	Couraça de Hércules	active
+47	GuanYuBreastplate	Peitoral de Guan Yu	active
+48	AresBanner	Estandarte de Ares	active
+49	HuitzilopochtliTotem	Totem de Huitzilopochtli	active
+50	NyxCloak	Capa de Nyx	active
+51	MorriganCloak	Capa de Morrigan	active
+52	InariMantle	Manto de Inari	active
+53	GaneshaBelt	Cinturão de Ganesha	active
+54	WukongSash	Faixa de Sun Wukong	active
+55	SobekBelt	Cinto de Sobek	active
+56	ThorBelt	Cinturão de Thor	active
+57	UzumeBell	Sino de Ame-no-Uzume	active
+58	NezhaWheels	Rodas de Vento e Fogo de Nezha	active
+59	LughInsignia	Insígnia de Lugh	active
+60	DagdaHarp	Harpa do Dagda	active
+61	ShivaAshes	Cinzas de Shiva	active
+62	VishnuConch	Concha de Vishnu	active
+63	LakshmiLotus	Lótus de Lakshmi	active
+64	GilgameshBelt	Cinto de Gilgamesh	active
+65	PeleHeart	Coração de Pele	active
+66	KanaloaConch	Concha de Kanaloa	active
+67	LonoSeed	Semente de Lono	active
+68	KaneSpring	Fonte de Kāne	active
+69	TezcatlipocaMirror	Espelho Fumegante de Tezcatlipoca	active
+70	TlaltecuhtliHeart	Coração de Tlaltecuhtli	active
+71	IshtarAmulet	Amuleto de Ishtar	active
+72	EnkiSeal	Selo de Enki	active
+73	ShamashCrown	Coroa de Shamash	active
+74	EreshkigalMantle	Manto de Ereshkigal	active
+75	KhepriScarab	Escaravelho de Khepri	active
+76	Gjallarhorn	Chifre de Gjallarhorn	active
+77	HecateLantern	Lanterna de Hécate	active
+78	OsirisAnkh	Ankh de Osíris	active
+79	KitsuneScroll	Pergaminho dos Kitsune	active
+80	MonkeyKingGourd	Cabaça do Rei Macaco	active
+81	LokiCrown	Coroa de Loki	active
+82	AmaltheiaCornucopia	Cornucópia de Amalteia	active
+83	BaldurShield	Escudo do Imortal Baldur	active
+84	TartarusSeed	Semente do Tártaro	active
+85	FlamingGoldenEyes	Olhos Dourados Flamejantes de Sun Wukong	active
+86	SeshatSeal	Selo de Seshat	active
+87	CronosRing	Anel de Cronos	active
+88	AtumEssence	Essência de Atum	active
+89	DioscuriBond	Laço dos Dióscuros	active
+90	IcarusWings	Asas de Ícaro	active
+91	ArtemisQuiver	Aljava de Ártemis	active
+92	ErosBow	Arco de Eros	active
+93	HouYiBow	Arco de Hou Yi	active
+94	ArgosEye	Olho de Argos	active
+95	MoiraiSpindle	Fuso das Moiras	active
+96	PandoraBox	Caixa de Pandora	active
+97	PrometheusFlame	Chama de Prometeu	active
+98	PrometheusChains	Correntes de Prometeu	active
+99	OrpheusLyre	Lira de Orfeu	active
+100	ThanatosScythe	Foice de Tânatos	active
+101	PersephoneVeil	Véu de Perséfone	active
+102	KairosHourglass	Ampulheta de Kairós	active
+103	JormungandrFang	Presa de Jörmungandr	active
+104	LeviathanScales	Escamas de Leviatã	active
+105	HolyGrail	Cálice do Santo Graal	active
+106	Ananta	Ananta	active
+107	TsukumogamiArmor	Armadura Tsukumogami	active
+108	TsukumogamiSword	Espada Tsukumogami	active
+109	TritonTrident	Tridente de Tritão	active
+110	TempestAuthority	Autoridade da Tempestade	planned-fusion
+111	OceanAuthority	Autoridade do Oceano	planned-fusion
+112	SolarAuthority	Autoridade Solar	planned-fusion
+113	LunarAuthority	Autoridade Lunar	planned-fusion
+114	DeathAuthority	Autoridade da Morte	planned-fusion
+115	WarAuthority	Autoridade da Guerra	planned-fusion
+116	CreationAuthority	Autoridade da Criação	planned-fusion
+117	FortuneAuthority	Autoridade da Fortuna	planned-fusion
+118	NatureAuthority	Autoridade da Natureza	planned-fusion
+119	MagicAuthority	Autoridade da Magia	planned-fusion
+120	CelestialAuthority	Autoridade Celestial	planned-fusion
+121	IllusionAuthority	Autoridade das Ilusões	planned-fusion
+122	EternityAuthority	Autoridade da Eternidade	planned-fusion
+123	LifeAuthority	Autoridade da Vida	planned-fusion
+124	DestructionAuthority	Autoridade da Destruição	planned-fusion
+125	ImmortalityAuthority	Autoridade da Imortalidade	planned-fusion
+126	ArsenalAuthority	Autoridade do Arsenal	planned-fusion
+127	KnowledgeAuthority	Autoridade do Conhecimento	planned-fusion
+128	DivineSpark	Centelha Divina	reserved-progression

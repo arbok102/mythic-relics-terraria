@@ -15,3 +15,4 @@ jobs:
           python-version: '3.13'
       - run: dotnet run --project Tests/CoreTests/CoreTests.csproj
       - run: python tools/check_catalog.py
+      - run: python -m unittest test_art_assets -v

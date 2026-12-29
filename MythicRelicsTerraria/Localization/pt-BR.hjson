@@ -258,7 +258,7 @@ Mods: {
 			}
 
 			FlamingGoldenEyes: {
-				DisplayName: Olhos Dourados Flamejantes
+				DisplayName: Olhos Dourados Flamejantes de Sun Wukong
 				Tooltip:
 					'''
 					Reduz custos de reforja em 30%; descontos combinados têm teto de 50%.
@@ -2472,6 +2472,7 @@ Mods: {
 
 			InscriptionLevel: Inscrição de Seshat +{0}
 			EnemyAnalysis: "{0} · Vida {1}/{2} · Defesa {3} · {4} blocos"
+			CatalogNumber: Catálogo de relíquias nº {0}
 		}
 
 		Configs: {

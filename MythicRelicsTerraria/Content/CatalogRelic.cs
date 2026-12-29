@@ -17,8 +17,8 @@ public sealed class CatalogRelic : RelicAccessory
     public CatalogRelic(RelicId relic) => this.relic = relic;
     protected override bool CloneNewInstances => true;
     public override string Name => relic.ToString();
-    public static int IconType(RelicDefinition definition) => ItemID.Search.TryGetId(definition.Icon, out int type) ? type : ItemID.FallenStar;
-    public override string Texture => "Terraria/Images/Item_" + IconType(Definition);
+
+
     public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
     public override void SetDefaults()
     {

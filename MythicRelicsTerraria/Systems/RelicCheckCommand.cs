@@ -86,11 +86,21 @@ public sealed class RelicCheckCommand : ModCommand
             int[] types = RelicRuntimeCatalog.All.Select(definition => mod.Find<ModItem>(definition.Key).Type).ToArray();
             Check(types.Length == 109 && types.Distinct().Count() == 109 && types.All(type => type >= Terraria.ID.ItemID.Count), "all_109_items_registered");
             Check(types.All(type => Main.recipe.Take(Recipe.numRecipes).Any(recipe => recipe.createItem.type == type)), "all_109_recipes_registered");
-            string[] missingIcons = RelicRuntimeCatalog.All.Where(definition => !Terraria.ID.ItemID.Search.TryGetId(definition.Icon, out _)).Select(definition => definition.Icon).Distinct().ToArray();
-            Check(missingIcons.Length == 0, "vanilla_icon_references " + string.Join(",", missingIcons));
+            Check(RelicArtCatalog.All.Count == 128 && RelicArtCatalog.All.Count(art => art.Active) == 109, "all_128_art_entries_109_active");
+            Check(RelicArtCatalog.Get(RelicId.GiantHeart).Number == 2 && RelicRuntimeCatalog.ById[RelicId.GiantHeart].Number == 28, "art_number_does_not_change_gameplay_number");
+            var packagedFiles = mod.GetFileNames().ToHashSet(StringComparer.OrdinalIgnoreCase);
+            reply("MYTHIC_ASSET_FORMAT " + string.Join(", ", packagedFiles.Where(path => path.StartsWith("Assets/Relics/")).Take(3)));
+            foreach (var art in RelicArtCatalog.All)
+            {
+                string path = "Assets/Relics/" + art.Key;
+                // tML may convert source PNGs to rawimg while building; dimensions/alpha are checked before packaging.
+                Check(packagedFiles.Contains(path + ".png") || packagedFiles.Contains(path + ".rawimg"),
+                    "packaged_sprite_" + art.Number.ToString("000") + "_" + art.Key);
+            }
             foreach (var definition in RelicRuntimeCatalog.All)
             {
                 Item item = new(mod.Find<ModItem>(definition.Key).Type);
+                Check(item.ModItem.Texture == RelicArtCatalog.Get(definition.Id).TexturePath, "custom_sprite_binding_" + definition.Key);
                 Check(item.accessory && item.stack == 1 && item.ResearchUnlockCount == 1, "accessory_defaults_" + definition.Key);
                 item.Prefix(Terraria.ID.PrefixID.Warding);
                 Item cloned = item.Clone();

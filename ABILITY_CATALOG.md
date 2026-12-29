@@ -1,6 +1,6 @@
 # Efeitos de runtime
 
-Versão 0.3.0. Cada efeito pode ser desativado individualmente. O servidor pode bloquear IDs em RelicConfig.DisabledEffects. Os limites gerais estão em KNOWN_ISSUES.md.
+Versão 0.3.1. Cada efeito pode ser desativado individualmente. O servidor pode bloquear IDs em RelicConfig.DisabledEffects. Os limites gerais estão em KNOWN_ISSUES.md.
 
 | ID | Origem | Evento | Comportamento atual |
 |---|---|---|---|

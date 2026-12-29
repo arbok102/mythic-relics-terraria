@@ -1,4 +1,4 @@
-# Limitações da versão 0.3.0
+# Limitações da versão 0.3.1
 
 Os 109 itens possuem receitas e efeitos. As dez interfaces estão implementadas, incluindo as oito
 ausentes na versão 0.2.0. Isto ainda é uma versão de desenvolvimento, com diferenças em relação
@@ -16,7 +16,8 @@ ao planejamento completo:
   companheiros, evolução da raposa, vínculos e interações elementais. Os tooltips descrevem a
   implementação atual. Não há paridade completa com todos os poderes narrativos do documento inicial.
 - Reflexão e desaceleração afetam uma whitelist de flechas hostis. Eros guia flechas vanilla elegíveis.
-- Texturas, receitas e balanceamento são provisórios. Fusões, as 18 Autoridades, Primordiais,
+- As artes fornecidas estão aplicadas aos 109 itens; receitas e balanceamento são provisórios.
+  Fusões, as 18 Autoridades, Primordiais,
   Onipotência e compatibilidades específicas com outros mods continuam planejadas.
 - Interfaces e Ananta ainda precisam de testes gráficos em resoluções diferentes, troca de loadout,
   controle e multiplayer com dois clientes. As verificações headless exercitam APIs e transações,

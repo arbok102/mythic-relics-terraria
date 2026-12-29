@@ -58,7 +58,7 @@ def main():
              "public enum PassiveKind { " + ", ".join(kinds) + " }", "",
              "public sealed record RelicRule(EffectId Id, RelicId Relic, PassiveKind Kind, float Value, int Interval, string Element);",
              "public sealed record RelicDefinition(int Number, RelicId Id, int Tier, string Icon, bool Legacy, RelicRule[] Rules)",
-             "{ public string Key => Id.ToString(); }", "",
+             "{ public string Key => Id.ToString(); public int CatalogNumber => RelicArtCatalog.Get(Id).Number; }", "",
              "public static class RelicRuntimeCatalog", "{",
              "    public static readonly IReadOnlyList<RelicDefinition> All = Array.AsReadOnly(new RelicDefinition[]", "    {"]
     original_legacy = {r["number"]: r["id"] for r in original if r["id"] in LEGACY_RELICS}

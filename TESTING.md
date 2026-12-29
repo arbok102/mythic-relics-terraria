@@ -1,4 +1,4 @@
-# Verificação da versão 0.3.0
+# Verificação da versão 0.3.1
 
 ```powershell
 python -m unittest discover -v
@@ -8,12 +8,18 @@ python tools/headless_check.py
 git diff --check
 ```
 
-A suíte local possui **34 testes**: 31 casos do núcleo C#, compilação do mod, paridade das
-localizações e o teste original do scaffold. O núcleo testa recargas, barreiras, PvP, preferências,
+A suíte local possui **39 testes**: 33 casos do núcleo C#, três verificações de artes,
+compilação do mod, paridade das localizações e o teste original do scaffold. O núcleo testa recargas, barreiras, PvP, preferências,
 deduplicação, flags, timers, comandos de interface, fragmentos limitados, revisões e troco.
 O catálogo também verifica os 109 registros e preserva os 232 números de efeitos anteriores.
 
-O diagnóstico de integração no servidor aprovou **610 verificações de API**. Exercita registro
+As verificações de artes conferem as 128 associações, integridade dos PNGs, transparência binária,
+margens transparentes, ausência da faixa de rótulos, imagens distintas e hash da folha original.
+O servidor confere a presença de cada recurso empacotado (PNG ou rawimg, formato usado pelo tML)
+e a ligação de cada um dos 109 itens à textura correspondente. A numeração pública permanece
+independente dos números internos usados por saves e regras de combate.
+
+O diagnóstico de integração no servidor aprovou **848 verificações de API**. Exercita registro
 dos 109 itens e receitas, ItemIO, clones, equipamento, saves antigos, buffs, Ananta, consentimento,
 depósito/retirada entre personagens, repetição de pedidos, alteração do item, cobrança atômica,
 reforja preservando dados, assimilação, inscrição e absorção parcial/completa sem consumo duplicado.
@@ -24,8 +30,8 @@ identificador inválido em processos sem janela é do console do tModLoader e n�
 das verificações do mod.
 
 O empacotamento teve zero erros e avisos C#. Pacote validado:
-MythicRelicsTerraria-0.3.0.tmod, SHA-256
-bfb8c0413d0f8038636eb81212b7a28d1c9cdfc0d46ade694ba9e1ab58f2cac1.
+MythicRelicsTerraria-0.3.1.tmod, SHA-256
+2044dd90263332514222fec760a94a1aa07002252e597f7953342f33f44e649d.
 
 As verificações não são testes completos de combate. Ainda faltam partidas com dois clientes,
 latência/desconexão, interação gráfica, resoluções diferentes e modpacks de conteúdo.

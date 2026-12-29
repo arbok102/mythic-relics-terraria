@@ -28,7 +28,7 @@ internal sealed class EffectMenu : UIState
     private List<EffectDefinition> visible = new();
     private RelicPlayer Relics => Main.LocalPlayer.GetModPlayer<RelicPlayer>();
     internal static string Text(string key) => Language.GetTextValue("Mods.MythicRelicsTerraria.UI." + key);
-    private static string RelicName(RelicId relic) => Language.GetTextValue($"Mods.MythicRelicsTerraria.Items.{relic}.DisplayName");
+    private static string RelicName(RelicId relic) => RelicArtCatalog.Get(relic).Number.ToString("000") + " — " + Language.GetTextValue($"Mods.MythicRelicsTerraria.Items.{relic}.DisplayName");
 
     public override void OnInitialize()
     {
@@ -108,7 +108,7 @@ internal sealed class EffectMenu : UIState
             (RelicName(effect.Relic).Contains(search.Value, StringComparison.CurrentCultureIgnoreCase) ||
              EffectName(effect).Contains(search.Value, StringComparison.CurrentCultureIgnoreCase))).ToList();
         list.Clear();
-        foreach (var group in visible.GroupBy(effect => effect.Relic))
+        foreach (var group in visible.GroupBy(effect => effect.Relic).OrderBy(group => RelicArtCatalog.Get(group.Key).Number))
         {
             var effects = group.ToArray();
             var header = Button(RelicName(group.Key), 0, 0, 536, () =>

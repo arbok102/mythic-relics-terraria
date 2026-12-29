@@ -1,7 +1,11 @@
 # Mythic Relics — Terraria Edition
 
 Mod de acessórios passivos para tModLoader 2026.10 / .NET 8, em desenvolvimento.
-**Versão 0.3.0: 109 relíquias, 279 efeitos configuráveis e 10 interfaces exclusivas.**
+**Versão 0.3.1: 109 relíquias, 279 efeitos configuráveis e 10 interfaces exclusivas.**
+
+Os 109 itens usam as artes fornecidas na folha numerada 001–128. Os números aparecem no menu
+e nos tooltips; as imagens 110–128 ficam reservadas para conteúdo planejado.
+Veja a [prévia e o mapeamento das artes](Art/README.md).
 
 As relíquias funcionam em slots nativos de acessórios. Abra o inventário e clique em **Relíquias**
 para pesquisar efeitos e ativá-los individualmente. Configurações do servidor têm prioridade.
@@ -39,4 +43,5 @@ As verificações de API não substituem testes gráficos e partidas com dois cl
 - [Catálogo das relíquias](RELIC_CATALOG.md) e [comportamento dos efeitos](ABILITY_CATALOG.md).
 - [Receitas](RECIPES.md), [testes](TESTING.md), [mudanças](CHANGELOG.md) e [compatibilidade](COMPATIBILITY.md).
 
-Sprites do jogo são referenciados pela API do tModLoader. Nenhum asset de outro mod é distribuído.
+Os ícones das relíquias são as artes fornecidas pelo usuário. Outros visuais usam referências
+vanilla pela API do tModLoader. Nenhum asset de outro mod é distribuído.

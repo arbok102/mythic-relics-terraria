@@ -28,7 +28,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 1,
+    "texture": "MythicRelicsTerraria/Assets/Relics/HermesBoots"
   },
   {
     "number": 2,
@@ -59,7 +61,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 31,
+    "texture": "MythicRelicsTerraria/Assets/Relics/SleipnirFootsteps"
   },
   {
     "number": 3,
@@ -87,7 +91,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 32,
+    "texture": "MythicRelicsTerraria/Assets/Relics/SusanooSandals"
   },
   {
     "number": 4,
@@ -118,7 +124,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 58,
+    "texture": "MythicRelicsTerraria/Assets/Relics/NezhaWheels"
   },
   {
     "number": 5,
@@ -148,7 +156,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 90,
+    "texture": "MythicRelicsTerraria/Assets/Relics/IcarusWings"
   },
   {
     "number": 6,
@@ -181,7 +191,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 4,
+    "texture": "MythicRelicsTerraria/Assets/Relics/ReinforcedIcarusWings"
   },
   {
     "number": 7,
@@ -207,7 +219,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 21,
+    "texture": "MythicRelicsTerraria/Assets/Relics/AriadneThread"
   },
   {
     "number": 8,
@@ -236,7 +250,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 23,
+    "texture": "MythicRelicsTerraria/Assets/Relics/NjordRing"
   },
   {
     "number": 9,
@@ -263,7 +279,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 54,
+    "texture": "MythicRelicsTerraria/Assets/Relics/WukongSash"
   },
   {
     "number": 10,
@@ -290,7 +308,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 53,
+    "texture": "MythicRelicsTerraria/Assets/Relics/GaneshaBelt"
   },
   {
     "number": 11,
@@ -317,7 +337,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 13,
+    "texture": "MythicRelicsTerraria/Assets/Relics/BrokkBracelet"
   },
   {
     "number": 12,
@@ -341,7 +363,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 14,
+    "texture": "MythicRelicsTerraria/Assets/Relics/SindriBracelet"
   },
   {
     "number": 13,
@@ -368,7 +392,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 15,
+    "texture": "MythicRelicsTerraria/Assets/Relics/HephaestusGloves"
   },
   {
     "number": 14,
@@ -394,7 +420,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 28,
+    "texture": "MythicRelicsTerraria/Assets/Relics/MagnesHeart"
   },
   {
     "number": 15,
@@ -418,7 +446,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 26,
+    "texture": "MythicRelicsTerraria/Assets/Relics/MidasCrown"
   },
   {
     "number": 16,
@@ -444,7 +474,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 17,
+    "texture": "MythicRelicsTerraria/Assets/Relics/DemeterRing"
   },
   {
     "number": 17,
@@ -469,7 +501,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 39,
+    "texture": "MythicRelicsTerraria/Assets/Relics/FreyaNecklace"
   },
   {
     "number": 18,
@@ -494,7 +528,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 63,
+    "texture": "MythicRelicsTerraria/Assets/Relics/LakshmiLotus"
   },
   {
     "number": 19,
@@ -519,7 +555,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 67,
+    "texture": "MythicRelicsTerraria/Assets/Relics/LonoSeed"
   },
   {
     "number": 20,
@@ -543,12 +581,14 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 52,
+    "texture": "MythicRelicsTerraria/Assets/Relics/InariMantle"
   },
   {
     "number": 21,
     "id": "FlamingGoldenEyes",
-    "name": "Olhos Dourados Flamejantes",
+    "name": "Olhos Dourados Flamejantes de Sun Wukong",
     "category": "8.2. Mineração, construção e economia",
     "planned_effects": [
       "Seleção de modificadores compatíveis.",
@@ -568,7 +608,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 85,
+    "texture": "MythicRelicsTerraria/Assets/Relics/FlamingGoldenEyes"
   },
   {
     "number": 22,
@@ -594,7 +636,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 86,
+    "texture": "MythicRelicsTerraria/Assets/Relics/SeshatSeal"
   },
   {
     "number": 23,
@@ -618,7 +662,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 5,
+    "texture": "MythicRelicsTerraria/Assets/Relics/HeimdallEye"
   },
   {
     "number": 24,
@@ -643,7 +689,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 16,
+    "texture": "MythicRelicsTerraria/Assets/Relics/ApolloEye"
   },
   {
     "number": 25,
@@ -669,7 +717,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 22,
+    "texture": "MythicRelicsTerraria/Assets/Relics/HorusEye"
   },
   {
     "number": 26,
@@ -694,7 +744,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 45,
+    "texture": "MythicRelicsTerraria/Assets/Relics/ThothMonocle"
   },
   {
     "number": 27,
@@ -719,7 +771,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 44,
+    "texture": "MythicRelicsTerraria/Assets/Relics/OdinVision"
   },
   {
     "number": 28,
@@ -746,7 +800,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 2,
+    "texture": "MythicRelicsTerraria/Assets/Relics/GiantHeart"
   },
   {
     "number": 29,
@@ -772,7 +828,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 24,
+    "texture": "MythicRelicsTerraria/Assets/Relics/PhoenixFeather"
   },
   {
     "number": 30,
@@ -797,7 +855,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 18,
+    "texture": "MythicRelicsTerraria/Assets/Relics/AthenaAegis"
   },
   {
     "number": 31,
@@ -822,7 +882,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 8,
+    "texture": "MythicRelicsTerraria/Assets/Relics/SphinxNemesis"
   },
   {
     "number": 32,
@@ -849,7 +911,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 40,
+    "texture": "MythicRelicsTerraria/Assets/Relics/NuwaStone"
   },
   {
     "number": 33,
@@ -874,7 +938,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 41,
+    "texture": "MythicRelicsTerraria/Assets/Relics/IsisTear"
   },
   {
     "number": 34,
@@ -901,7 +967,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 46,
+    "texture": "MythicRelicsTerraria/Assets/Relics/HerculesCuirass"
   },
   {
     "number": 35,
@@ -926,7 +994,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 47,
+    "texture": "MythicRelicsTerraria/Assets/Relics/GuanYuBreastplate"
   },
   {
     "number": 36,
@@ -951,7 +1021,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 62,
+    "texture": "MythicRelicsTerraria/Assets/Relics/VishnuConch"
   },
   {
     "number": 37,
@@ -975,7 +1047,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 71,
+    "texture": "MythicRelicsTerraria/Assets/Relics/IshtarAmulet"
   },
   {
     "number": 38,
@@ -999,7 +1073,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 74,
+    "texture": "MythicRelicsTerraria/Assets/Relics/EreshkigalMantle"
   },
   {
     "number": 39,
@@ -1024,7 +1100,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 75,
+    "texture": "MythicRelicsTerraria/Assets/Relics/KhepriScarab"
   },
   {
     "number": 40,
@@ -1051,7 +1129,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 83,
+    "texture": "MythicRelicsTerraria/Assets/Relics/BaldurShield"
   },
   {
     "number": 41,
@@ -1074,7 +1154,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 27,
+    "texture": "MythicRelicsTerraria/Assets/Relics/AmaterasuMirror"
   },
   {
     "number": 42,
@@ -1099,7 +1181,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 69,
+    "texture": "MythicRelicsTerraria/Assets/Relics/TezcatlipocaMirror"
   },
   {
     "number": 43,
@@ -1125,7 +1209,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 3,
+    "texture": "MythicRelicsTerraria/Assets/Relics/SekhmetJewel"
   },
   {
     "number": 44,
@@ -1151,7 +1237,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 19,
+    "texture": "MythicRelicsTerraria/Assets/Relics/FenrirFang"
   },
   {
     "number": 45,
@@ -1174,7 +1262,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 7,
+    "texture": "MythicRelicsTerraria/Assets/Relics/CerberusWrath"
   },
   {
     "number": 46,
@@ -1200,7 +1290,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 33,
+    "texture": "MythicRelicsTerraria/Assets/Relics/KaliHands"
   },
   {
     "number": 47,
@@ -1226,7 +1318,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 36,
+    "texture": "MythicRelicsTerraria/Assets/Relics/MauiBracelet"
   },
   {
     "number": 48,
@@ -1249,7 +1343,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 42,
+    "texture": "MythicRelicsTerraria/Assets/Relics/CuchulainnHelm"
   },
   {
     "number": 49,
@@ -1273,7 +1369,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 48,
+    "texture": "MythicRelicsTerraria/Assets/Relics/AresBanner"
   },
   {
     "number": 50,
@@ -1296,7 +1394,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 56,
+    "texture": "MythicRelicsTerraria/Assets/Relics/ThorBelt"
   },
   {
     "number": 51,
@@ -1320,7 +1420,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 55,
+    "texture": "MythicRelicsTerraria/Assets/Relics/SobekBelt"
   },
   {
     "number": 52,
@@ -1347,7 +1449,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 59,
+    "texture": "MythicRelicsTerraria/Assets/Relics/LughInsignia"
   },
   {
     "number": 53,
@@ -1371,7 +1475,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 70,
+    "texture": "MythicRelicsTerraria/Assets/Relics/TlaltecuhtliHeart"
   },
   {
     "number": 54,
@@ -1398,7 +1504,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 9,
+    "texture": "MythicRelicsTerraria/Assets/Relics/MerlinRobe"
   },
   {
     "number": 55,
@@ -1423,7 +1531,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 72,
+    "texture": "MythicRelicsTerraria/Assets/Relics/EnkiSeal"
   },
   {
     "number": 56,
@@ -1448,7 +1558,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 12,
+    "texture": "MythicRelicsTerraria/Assets/Relics/ZeusNecklace"
   },
   {
     "number": 57,
@@ -1473,7 +1585,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 29,
+    "texture": "MythicRelicsTerraria/Assets/Relics/PoseidonFragment"
   },
   {
     "number": 58,
@@ -1497,7 +1611,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 30,
+    "texture": "MythicRelicsTerraria/Assets/Relics/RaEye"
   },
   {
     "number": 59,
@@ -1520,7 +1636,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 10,
+    "texture": "MythicRelicsTerraria/Assets/Relics/DiachronicBracelet"
   },
   {
     "number": 60,
@@ -1544,7 +1662,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 34,
+    "texture": "MythicRelicsTerraria/Assets/Relics/ChangeRing"
   },
   {
     "number": 61,
@@ -1569,7 +1689,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 35,
+    "texture": "MythicRelicsTerraria/Assets/Relics/BrigidRing"
   },
   {
     "number": 62,
@@ -1594,7 +1716,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 37,
+    "texture": "MythicRelicsTerraria/Assets/Relics/TlalocBracelet"
   },
   {
     "number": 63,
@@ -1618,7 +1742,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 38,
+    "texture": "MythicRelicsTerraria/Assets/Relics/QuetzalcoatlNecklace"
   },
   {
     "number": 64,
@@ -1641,7 +1767,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 43,
+    "texture": "MythicRelicsTerraria/Assets/Relics/RaijinCrown"
   },
   {
     "number": 65,
@@ -1665,7 +1793,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 49,
+    "texture": "MythicRelicsTerraria/Assets/Relics/HuitzilopochtliTotem"
   },
   {
     "number": 66,
@@ -1693,7 +1823,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 60,
+    "texture": "MythicRelicsTerraria/Assets/Relics/DagdaHarp"
   },
   {
     "number": 67,
@@ -1718,7 +1850,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 61,
+    "texture": "MythicRelicsTerraria/Assets/Relics/ShivaAshes"
   },
   {
     "number": 68,
@@ -1744,7 +1878,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 65,
+    "texture": "MythicRelicsTerraria/Assets/Relics/PeleHeart"
   },
   {
     "number": 69,
@@ -1768,7 +1904,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 66,
+    "texture": "MythicRelicsTerraria/Assets/Relics/KanaloaConch"
   },
   {
     "number": 70,
@@ -1793,7 +1931,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 68,
+    "texture": "MythicRelicsTerraria/Assets/Relics/KaneSpring"
   },
   {
     "number": 71,
@@ -1817,7 +1957,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 73,
+    "texture": "MythicRelicsTerraria/Assets/Relics/ShamashCrown"
   },
   {
     "number": 72,
@@ -1842,7 +1984,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 6,
+    "texture": "MythicRelicsTerraria/Assets/Relics/HadesRing"
   },
   {
     "number": 73,
@@ -1866,7 +2010,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 20,
+    "texture": "MythicRelicsTerraria/Assets/Relics/AnubisMask"
   },
   {
     "number": 74,
@@ -1892,7 +2038,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 25,
+    "texture": "MythicRelicsTerraria/Assets/Relics/SolomonSeal"
   },
   {
     "number": 75,
@@ -1916,7 +2064,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 51,
+    "texture": "MythicRelicsTerraria/Assets/Relics/MorriganCloak"
   },
   {
     "number": 76,
@@ -1941,7 +2091,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 76,
+    "texture": "MythicRelicsTerraria/Assets/Relics/Gjallarhorn"
   },
   {
     "number": 77,
@@ -1969,7 +2121,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 77,
+    "texture": "MythicRelicsTerraria/Assets/Relics/HecateLantern"
   },
   {
     "number": 78,
@@ -1994,7 +2148,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 78,
+    "texture": "MythicRelicsTerraria/Assets/Relics/OsirisAnkh"
   },
   {
     "number": 79,
@@ -2019,7 +2175,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 79,
+    "texture": "MythicRelicsTerraria/Assets/Relics/KitsuneScroll"
   },
   {
     "number": 80,
@@ -2044,7 +2202,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 80,
+    "texture": "MythicRelicsTerraria/Assets/Relics/MonkeyKingGourd"
   },
   {
     "number": 81,
@@ -2068,7 +2228,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 84,
+    "texture": "MythicRelicsTerraria/Assets/Relics/TartarusSeed"
   },
   {
     "number": 82,
@@ -2095,7 +2257,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 64,
+    "texture": "MythicRelicsTerraria/Assets/Relics/GilgameshBelt"
   },
   {
     "number": 83,
@@ -2119,7 +2283,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 11,
+    "texture": "MythicRelicsTerraria/Assets/Relics/OuroborosRing"
   },
   {
     "number": 84,
@@ -2143,7 +2309,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 50,
+    "texture": "MythicRelicsTerraria/Assets/Relics/NyxCloak"
   },
   {
     "number": 85,
@@ -2167,7 +2335,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 57,
+    "texture": "MythicRelicsTerraria/Assets/Relics/UzumeBell"
   },
   {
     "number": 86,
@@ -2191,7 +2361,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 82,
+    "texture": "MythicRelicsTerraria/Assets/Relics/AmaltheiaCornucopia"
   },
   {
     "number": 87,
@@ -2215,7 +2387,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 81,
+    "texture": "MythicRelicsTerraria/Assets/Relics/LokiCrown"
   },
   {
     "number": 88,
@@ -2240,7 +2414,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 87,
+    "texture": "MythicRelicsTerraria/Assets/Relics/CronosRing"
   },
   {
     "number": 89,
@@ -2265,7 +2441,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 88,
+    "texture": "MythicRelicsTerraria/Assets/Relics/AtumEssence"
   },
   {
     "number": 90,
@@ -2290,7 +2468,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 89,
+    "texture": "MythicRelicsTerraria/Assets/Relics/DioscuriBond"
   },
   {
     "number": 91,
@@ -2316,7 +2496,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 91,
+    "texture": "MythicRelicsTerraria/Assets/Relics/ArtemisQuiver"
   },
   {
     "number": 92,
@@ -2338,7 +2520,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 92,
+    "texture": "MythicRelicsTerraria/Assets/Relics/ErosBow"
   },
   {
     "number": 93,
@@ -2359,7 +2543,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 93,
+    "texture": "MythicRelicsTerraria/Assets/Relics/HouYiBow"
   },
   {
     "number": 94,
@@ -2381,7 +2567,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 94,
+    "texture": "MythicRelicsTerraria/Assets/Relics/ArgosEye"
   },
   {
     "number": 95,
@@ -2408,7 +2596,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 95,
+    "texture": "MythicRelicsTerraria/Assets/Relics/MoiraiSpindle"
   },
   {
     "number": 96,
@@ -2432,7 +2622,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 96,
+    "texture": "MythicRelicsTerraria/Assets/Relics/PandoraBox"
   },
   {
     "number": 97,
@@ -2456,7 +2648,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 97,
+    "texture": "MythicRelicsTerraria/Assets/Relics/PrometheusFlame"
   },
   {
     "number": 98,
@@ -2479,7 +2673,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 98,
+    "texture": "MythicRelicsTerraria/Assets/Relics/PrometheusChains"
   },
   {
     "number": 99,
@@ -2505,7 +2701,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 99,
+    "texture": "MythicRelicsTerraria/Assets/Relics/OrpheusLyre"
   },
   {
     "number": 100,
@@ -2528,7 +2726,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 100,
+    "texture": "MythicRelicsTerraria/Assets/Relics/ThanatosScythe"
   },
   {
     "number": 101,
@@ -2552,7 +2752,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 101,
+    "texture": "MythicRelicsTerraria/Assets/Relics/PersephoneVeil"
   },
   {
     "number": 102,
@@ -2575,7 +2777,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 102,
+    "texture": "MythicRelicsTerraria/Assets/Relics/KairosHourglass"
   },
   {
     "number": 103,
@@ -2598,7 +2802,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 103,
+    "texture": "MythicRelicsTerraria/Assets/Relics/JormungandrFang"
   },
   {
     "number": 104,
@@ -2623,7 +2829,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 104,
+    "texture": "MythicRelicsTerraria/Assets/Relics/LeviathanScales"
   },
   {
     "number": 105,
@@ -2645,7 +2853,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 105,
+    "texture": "MythicRelicsTerraria/Assets/Relics/HolyGrail"
   },
   {
     "number": 106,
@@ -2669,7 +2879,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 106,
+    "texture": "MythicRelicsTerraria/Assets/Relics/Ananta"
   },
   {
     "number": 107,
@@ -2693,7 +2905,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 107,
+    "texture": "MythicRelicsTerraria/Assets/Relics/TsukumogamiArmor"
   },
   {
     "number": 108,
@@ -2718,7 +2932,9 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 108,
+    "texture": "MythicRelicsTerraria/Assets/Relics/TsukumogamiSword"
   },
   {
     "number": 109,
@@ -2742,6 +2958,8 @@
     "gameplay_test_status": "Pendente",
     "multiplayer_validation": "Pendente",
     "fusion_status": "Planejada; consulte FUSION_CATALOG.md",
-    "compatibility": "Sem dependências obrigatórias de mods de conteúdo"
+    "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
+    "catalog_number": 109,
+    "texture": "MythicRelicsTerraria/Assets/Relics/TritonTrident"
   }
 ]
