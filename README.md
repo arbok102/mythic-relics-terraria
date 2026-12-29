@@ -1,7 +1,9 @@
 # Mythic Relics — Terraria Edition
 
 Mod de relíquias para tModLoader 2026.10 / .NET 8, em desenvolvimento.
-**Versão 0.6.0: 128 relíquias, exploração, Fragmentos Divinos e armazenamento com itens no cursor.**
+**Versão 0.6.1: corrigido o travamento do Arsenal ao usar o botão direito.**
+
+O Arsenal aceita armas não consumíveis. Materiais rejeitados permanecem no cursor; a interface informa o motivo.
 
 As relíquias comuns são encontradas na exploração e também fabricadas com Fragmentos Divinos.
 O botão Reciclar relíquias quebra exemplares com confirmação. Veja [obtenção e receitas](RECIPES.md).

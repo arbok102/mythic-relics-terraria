@@ -1,3 +1,20 @@
+# Regressão da versão 0.6.1
+
+A 0.6.0 foi reproduzida com a mesma exceção de coleção modificada do registro do usuário.
+O novo teste mantém o botão direito ativo durante a travessia real dos filhos do painel;
+os testes anteriores acionavam os cliques diretamente, fora dessa travessia.
+
+A 0.6.1 passou em 68 verificações focadas, no cliente gráfico solo e em um cliente conectado
+a servidor dedicado local. Cobertura: Arsenal de 20 espaços, rejeição de blocos mantendo o
+cursor, passagem dos ticks do jogo, ida e volta de arma, repetição de pilhas, intervalo de
+repetição preservado, fechamento/reabertura e armazenamento compartilhado sem perda de itens.
+Também passaram os 51 testes locais e as 2.081 verificações de API.
+
+O resumo com o hash do pacote está em [playtest-0.6.1.json](Documentation/playtest-0.6.1.json).
+Esta atualização usa testes focados de interface; a última varredura gráfica completa das
+128 relíquias e 18 fusões é a 0.6.0, documentada abaixo. O modpack completo do usuário não foi
+usado na regressão: a falha também ocorreu em perfil isolado, sem outros mods de conteúdo.
+
 # Verificação da versão 0.6.0
 
 A suíte configurada executa 51 testes: núcleo C#, catálogo, artes, localizações e compilação.

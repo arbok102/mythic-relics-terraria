@@ -1,0 +1,29 @@
+{
+  "version": "0.6.1",
+  "artifact_sha256": "d90483e1081854834cb4bf8613273dc6a4b990523849429c90b72867b82ddb26",
+  "api_assertions": 2081,
+  "regression_assertions": 68,
+  "failed": 0,
+  "baseline": {
+    "version": "0.6.0",
+    "artifact_sha256": "e7dedac87c8e1405a80a08e58ddc55e0fdf9fe0bf75272bdf8429a3859e4a2a3",
+    "reproduced_exception": "InvalidOperationException: Collection was modified during UIElement.Update"
+  },
+  "fix": "Defer panel rebuilding and view changes until UI child traversal finishes; preserve repeat delay across rebuilds and physical mouse button state.",
+  "scenarios": [
+    "held right button inside UI child traversal",
+    "20-slot Arsenal",
+    "invalid block rejection without losing cursor",
+    "weapon round trip",
+    "native inventory hold",
+    "shared stack hold and repeat delay",
+    "solo and client/dedicated server"
+  ],
+  "previous_full_playtest": "playtest-0.6.0.json",
+  "limits": [
+    "focused UI regression, not a new full equipment/fusion sweep",
+    "isolated profiles without the full user modpack",
+    "multiplayer client and dedicated server on loopback"
+  ],
+  "raw_evidence": "kept locally; no user logs, screenshots, characters or worlds published"
+}

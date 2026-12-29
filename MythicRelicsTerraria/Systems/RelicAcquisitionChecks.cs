@@ -38,7 +38,7 @@ internal static class RelicAcquisitionChecks
             var changed=Command(WorkbenchOperation.CursorLeft);player.inventory[58].stack--;
             check(system.Execute(player,changed)=="InvalidItem"&&system.Shared.Items[0].type==ItemID.TerraBlade,"cursor_stale_source_rejected");
             player.inventory[1]=new(FusionRecipes.ItemType(RelicId.GilgameshBelt));
-            check(system.Execute(player,Command(WorkbenchOperation.CursorLeft,kind:RelicWorkbench.Arsenal))=="InvalidItem"&&player.inventory[58].stack==9,"arsenal_rejects_ore_cursor");
+            check(system.Execute(player,Command(WorkbenchOperation.CursorLeft,kind:RelicWorkbench.Arsenal))=="WeaponsOnly"&&player.inventory[58].stack==9,"arsenal_rejects_ore_cursor");
             player.inventory[2]=new(FusionRecipes.ItemType(RelicId.GiantHeart));
             var salvage=Command(WorkbenchOperation.SalvageRelic,2,kind:RelicWorkbench.Salvage);
             int yield=RelicAcquisition.SalvageYield(RelicId.GiantHeart);

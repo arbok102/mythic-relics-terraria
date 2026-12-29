@@ -2777,6 +2777,9 @@ Mods: {
 				ConfirmSalvage: CONFIRM: break down relic
 				NoSpace: Free a slot for the fragments.
 				CursorHelp: Click: pick/place · right: 1 · Shift: transfer
+				ArsenalItems: weapons only
+				WeaponsOnly: The Arsenal only accepts non-consumable weapons.
+				MeleeOnly: Use a melee weapon in this slot.
 			}
 
 			InscriptionLevel: Seshat inscription +{0}

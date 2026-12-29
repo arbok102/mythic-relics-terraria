@@ -37,6 +37,9 @@ public sealed class PlaytestSystem : ModSystem
     private string screenshot;
     private int screenshotFrames;
     private bool quitAfterResult;
+    private int holdFrames;
+    private string holdArea;
+    private int holdSlot;
     public bool BatchActive => batch >= 0;
     private bool Enabled => role != null;
     private static readonly BindingFlags Members = BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic;
@@ -145,25 +148,45 @@ public sealed class PlaytestSystem : ModSystem
                 if (batch >= 0) RunBatch();
             }
             if (ticks % 60 == 0) Write("heartbeat.json", Snapshot());
+            if(holdFrames>0)RunHeldRight();
             if (pendingId != 0 && batch < 0 && --wait <= 0) { Finish(); return; }
             if (pendingId != 0 || batch >= 0) return;
             string path = Path.Combine(area, "command.json"); if (!File.Exists(path)) return;
             JsonElement parsed; try { parsed = JsonDocument.Parse(File.ReadAllText(path)).RootElement.Clone(); } catch (JsonException) { return; } catch (IOException) { return; }
             int id = parsed.GetProperty("id").GetInt32(); if (id <= handled) return;
-            command = parsed; handled = pendingId = id; checks.Clear(); Execute(); wait = 30;
+            command = parsed; handled = pendingId = id; checks.Clear(); Execute(); wait = Math.Max(30,holdFrames+5);
         }
         catch (Exception error)
         {
-            Check(false, "exception", error.ToString()); batch = -1;
+            Check(false, "exception", error.ToString()); batch = -1;holdFrames=0;
             Write("result.json", new { id = pendingId, role, checks }); pendingId = 0;
         }
     }
     private string Arg(string name, string fallback = "") => command.TryGetProperty(name, out var value) ? value.GetString() : fallback;
     private int Number(string name, int fallback = 0) => command.TryGetProperty(name, out var value) ? value.GetInt32() : fallback;
+    private UIElement StorageCell(object menu,string area,int slot)=>Descendants((UIElement)menu).First(e=>e.GetType().Name=="RelicItemSlot"&&(string)e.GetType().GetProperty("SlotArea").GetValue(e)==area&&(int)e.GetType().GetProperty("SlotIndex").GetValue(e)==slot);
+    private void RunHeldRight()
+    {
+        var menu=Get(ModContent.GetInstance<RelicWorkbenchUI>(),"menu");
+        UIElement cell=StorageCell(menu,holdArea,holdSlot);
+        bool previousRight=Main.mouseRight,previousRelease=Main.mouseRightRelease;
+        try
+        {
+            cell.MouseOver(new UIMouseEvent(cell,cell.GetDimensions().Center()));
+            Main.mouseRight=true;Main.mouseRightRelease=false;
+            // Traverse the actual root and its children. Direct click tests do not exercise
+            // a repeat callback rebuilding its parent during UIElement.Update enumeration.
+            ((UIElement)menu).Update(new GameTime());
+            if(--holdFrames==0)Check(true,"held_right_completed_without_ui_exception");
+        }
+        finally{Main.mouseRight=previousRight;Main.mouseRightRelease=previousRelease;}
+    }
     private void Execute()
     {
         string op = Arg("op");
         if (op == "snapshot") return;
+        if(op=="hold_slot")
+        {holdArea=Arg("area","vault");holdSlot=Number("slot");holdFrames=Math.Clamp(Number("frames",45),1,180);return;}
         if(op=="loot")
         {
             Player owner=Main.player.First(p=>p.active);
@@ -358,6 +381,7 @@ public sealed class PlaytestSystem : ModSystem
         sharedRevision = RelicWorkbenchSystem.Instance.Shared.Revision,
         shared = RelicWorkbenchSystem.Instance.Shared.Items.Select((item, slot) => new { slot, item.type, item.stack }).Where(x => x.type != 0).ToArray(),
         menus = Main.dedServ ? null : Menus().Select(m => new { m.name, visible = (bool?)(m.menu.GetType().GetProperty("Visible", Members)?.GetValue(m.menu) ?? Get(m.menu, "open")),
+            status=Get(m.menu,"status") as string,
             slots = Descendants((UIElement)m.menu).Count(e=>e.GetType().Name=="RelicItemSlot"),
             paragraphs=Descendants((UIElement)m.menu).Where(e=>e.GetType().Name=="RelicParagraph").Select(e=>Get(e,"text")).ToArray(),
             panel = (Get(m.menu, "panel") as UIElement)?.GetDimensions().ToRectangle().ToString(),

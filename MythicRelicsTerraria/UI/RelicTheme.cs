@@ -106,7 +106,9 @@ internal sealed class RelicItemSlot : UIElement
     public bool RepeatRight {get;set;}
     public string SlotArea {get;set;}
     public int SlotIndex {get;set;}
-    private ulong nextRight;
+    // The same physical hold survives panel rebuilds and moving over another slot.
+    private static ulong nextRight;
+    internal static void ResetRepeatDelay()=>nextRight=0;
     public RelicItemSlot(Func<Item> item,Action<bool> click=null,int size=42)
     { this.item=item;this.click=click;Width.Set(size,0);Height.Set(size,0); }
     public override void LeftClick(UIMouseEvent evt) { base.LeftClick(evt);if(!Locked)click?.Invoke(false); }
@@ -114,7 +116,11 @@ internal sealed class RelicItemSlot : UIElement
     public override void Update(GameTime gameTime)
     {
         base.Update(gameTime);
-        if(RepeatRight&&!Locked&&IsMouseHovering&&Main.mouseRight&&!Main.mouseRightRelease&&Main.GameUpdateCount>=nextRight)
+        if(!RepeatRight||Locked||!IsMouseHovering||!Main.mouseRight||Main.mouseRightRelease)return;
+        Item current=item();
+        bool stackable=current.IsAir?!Main.mouseItem.IsAir&&Main.mouseItem.maxStack>1:
+            current.maxStack>1&&(Main.mouseItem.IsAir||Main.mouseItem.type==current.type);
+        if(stackable&&Main.GameUpdateCount>=nextRight)
         {nextRight=Main.GameUpdateCount+8;click?.Invoke(true);}
     }
     protected override void DrawSelf(SpriteBatch batch)

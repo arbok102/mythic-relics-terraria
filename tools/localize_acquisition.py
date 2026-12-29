@@ -4,6 +4,9 @@ import json
 from locale_data import load_locale
 ROOT=Path(__file__).resolve().parents[1]
 WORK={
+ 'ArsenalItems':('somente armas','weapons only'),
+ 'WeaponsOnly':('O Arsenal aceita apenas armas não consumíveis.','The Arsenal only accepts non-consumable weapons.'),
+ 'MeleeOnly':('Use uma arma corpo a corpo neste espaço.','Use a melee weapon in this slot.'),
  'Salvage':('Reciclar relíquias','Salvage relics'),
  'SalvagePreview':('Você receberá:','You will receive:'),
  'DivineFragments':('Fragmentos Divinos','Divine Fragments'),

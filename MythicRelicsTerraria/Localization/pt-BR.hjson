@@ -2776,6 +2776,9 @@ Mods: {
 				ConfirmSalvage: CONFIRMAR: quebrar relíquia
 				NoSpace: Libere um espaço para receber os fragmentos.
 				CursorHelp: Clique: pegar/colocar · direito: 1 · Shift: transferir
+				ArsenalItems: somente armas
+				WeaponsOnly: O Arsenal aceita apenas armas não consumíveis.
+				MeleeOnly: Use uma arma corpo a corpo neste espaço.
 			}
 
 			InscriptionLevel: Inscrição de Seshat +{0}

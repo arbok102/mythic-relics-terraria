@@ -40,7 +40,7 @@ public sealed class RelicWorkbenchUI : ModSystem
         layers.Insert(index < 0 ? layers.Count : index, new LegacyGameInterfaceLayer("MythicRelics: Workbench", () =>
         { if (!Main.gameMenu && Main.playerInventory && menu.Visible) controller.Draw(Main.spriteBatch, time); return true; }, InterfaceScaleType.UI));
     }
-    public override void OnWorldUnload() => menu?.Close();
+    public override void OnWorldUnload() {menu?.Close();RelicItemSlot.ResetRepeatDelay();}
 }
 
 internal sealed class WorkbenchMenu : UIState
@@ -49,6 +49,8 @@ internal sealed class WorkbenchMenu : UIState
     private RelicWorkbench kind;
     private int selectedInventory = -1, selectedVault, selectedOption, revision = -1;
     private bool confirm, busy, storageDirty, divineSkin;
+    private bool updatingChildren, refreshPending;
+    private Action pendingView;
     private SearchInput storageSearch;
     private int filter;
     private ulong previewStamp;
@@ -60,19 +62,33 @@ internal sealed class WorkbenchMenu : UIState
     public bool Visible { get; private set; }
     public void Open(RelicWorkbench value)
     {
+        if(updatingChildren){pendingView=()=>Open(value);return;}
+        pendingView=null;refreshPending=false;
         kind = value; selectedInventory = -1; selectedVault = selectedOption = 0; confirm = busy = false;
         divineSkin=kind==RelicWorkbench.Armor;storageSearch=new SearchInput(()=>storageDirty=true);filter=0;
         Main.playerInventory = Visible = true; status = "Ready"; RemoveAllChildren(); Append(panel); Refresh();
         Send(WorkbenchOperation.Open);
     }
-    public void Close() { storageSearch?.Blur();Visible = false; RemoveAllChildren(); }
+    public void Close()
+    {
+        if(updatingChildren){Visible=false;pendingView=Close;return;}
+        pendingView=null;refreshPending=false;storageSearch?.Blur();Visible=false;RemoveAllChildren();
+    }
     public void Result(string value) { busy = false; status = value; if (Visible) Refresh(); }
     public override void Update(GameTime gameTime)
     {
-        base.Update(gameTime);
+        updatingChildren=true;
+        try{base.Update(gameTime);}
+        finally
+        {
+            updatingChildren=false;
+            Action view=pendingView;pendingView=null;view?.Invoke();
+        }
+        if(!Visible)return;
         if (panel.IsMouseHovering) Main.LocalPlayer.mouseInterface = true;
-        if (busy && Main.GameUpdateCount > timeout) { busy = false; status = "Retry"; Refresh(); }
-        if (revision != Vault.Revision||storageDirty){storageDirty=false;Refresh();}
+        if (busy && Main.GameUpdateCount > timeout) { busy = false; status = "Retry"; refreshPending=true; }
+        if (revision != Vault.Revision||storageDirty){storageDirty=false;refreshPending=true;}
+        if(refreshPending)Refresh();
     }
     private void Send(WorkbenchOperation operation, int slot = -1, int option = -1)
     {
@@ -84,6 +100,10 @@ internal sealed class WorkbenchMenu : UIState
     }
     private void Refresh()
     {
+        // Repeat callbacks run inside UIElement.Update's child enumeration. Rebuild only
+        // after that traversal; clearing the panel here used to abort the whole game tick.
+        if(updatingChildren){refreshPending=true;return;}
+        refreshPending=false;
         if (selectedInventory >= 0 && Main.LocalPlayer.inventory[selectedInventory].IsAir && kind is not (RelicWorkbench.Hermes or RelicWorkbench.Arsenal)) selectedInventory = -1;
         revision = Vault.Revision; panel.RemoveAllChildren();panel.EyeTint=null;
         if(kind is RelicWorkbench.Hermes or RelicWorkbench.Arsenal){Storage();return;}
@@ -196,7 +216,7 @@ internal sealed class WorkbenchMenu : UIState
         float width=Math.Min(Main.screenWidth/Main.UIScale-24,slot*10+140),gridX=kind==RelicWorkbench.Arsenal?58:12;
         panel.Width.Set(width,0);panel.Height.Set(height,0);
         Label(T(kind.ToString()),gridX,0,.92f);Button("×",width-65,0,30,Close);
-        Label($"{Vault.Items.Take(RelicWorkbenchSystem.StorageCapacity(Main.LocalPlayer,kind)).Count(i=>i.IsAir)}/{RelicWorkbenchSystem.StorageCapacity(Main.LocalPlayer,kind)} "+T("SlotsAvailable"),gridX,27,.67f);
+        Label($"{Vault.Items.Take(RelicWorkbenchSystem.StorageCapacity(Main.LocalPlayer,kind)).Count(i=>i.IsAir)}/{RelicWorkbenchSystem.StorageCapacity(Main.LocalPlayer,kind)} "+T("SlotsAvailable")+(kind==RelicWorkbench.Arsenal?" · "+T("ArsenalItems"):""),gridX,27,.67f);
         storageSearch.Left.Set(gridX,0);storageSearch.Top.Set(51,0);storageSearch.Width.Set(slot*10-82,0);storageSearch.Height.Set(29,0);panel.Append(storageSearch);
         Button(T("Sort"),gridX+slot*10-78,51,74,()=>Send(WorkbenchOperation.SortStorage));
         Button(T("Filter"+filter),gridX,84,slot*5-4,()=>{filter=(filter+1)%5;Refresh();});
@@ -220,11 +240,15 @@ internal sealed class WorkbenchMenu : UIState
             {
                 if(busy||RelicCursorNetwork.Pending)return;selectedInventory=index;confirm=false;
                 if(Main.keyState.IsKeyDown(Keys.LeftShift)||Main.keyState.IsKeyDown(Keys.RightShift)){Deposit(index,one);return;}
-                Main.mouseLeftRelease=true;Main.mouseRightRelease=true;Main.mouseRight=one;Main.mouseLeft=!one;
-                if(one)ItemSlot.RightClick(Main.LocalPlayer.inventory,ItemSlot.Context.InventoryItem,index);
-                else ItemSlot.LeftClick(Main.LocalPlayer.inventory,ItemSlot.Context.InventoryItem,index);
+                bool left=Main.mouseLeft,right=Main.mouseRight;
+                try
+                {
+                    Main.mouseLeftRelease=true;Main.mouseRightRelease=true;Main.mouseRight=one;Main.mouseLeft=!one;
+                    if(one)ItemSlot.RightClick(Main.LocalPlayer.inventory,ItemSlot.Context.InventoryItem,index);
+                    else ItemSlot.LeftClick(Main.LocalPlayer.inventory,ItemSlot.Context.InventoryItem,index);
+                }
+                finally{Main.mouseLeft=left;Main.mouseRight=right;Main.mouseLeftRelease=Main.mouseRightRelease=false;}
                 Main.LocalPlayer.inventory[58]=Main.mouseItem;
-                Main.mouseLeftRelease=Main.mouseRightRelease=false;
                 if(Main.netMode==NetmodeID.MultiplayerClient){NetMessage.SendData(MessageID.SyncEquipment,number:Main.myPlayer,number2:index);NetMessage.SendData(MessageID.SyncEquipment,number:Main.myPlayer,number2:58);}
             },(int)slot){Selected=selectedInventory==i,RepeatRight=true,SlotArea="inventory",SlotIndex=i};
             cell.Left.Set(gridX+i%10*slot,0);cell.Top.Set(invY+23+i/10*slot,0);panel.Append(cell);

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.6.1 — correção do travamento no Arsenal
+
+- Corrigida a exceção de coleção modificada ao segurar o botão direito durante a atualização dos espaços.
+- Reconstruções do painel e mudanças de interface aguardam o fim da atualização dos elementos.
+- A repetição mantém seu intervalo após reconstruções e não repete ações de itens não empilháveis.
+- Cliques no inventário preservam o estado físico dos botões do mouse.
+- O Arsenal informa que recebe apenas armas não consumíveis e mantém materiais rejeitados no cursor.
+- Regressão reproduzida na 0.6.0 e verificada no solo e em cliente/servidor local na 0.6.1.
+
 ## 0.6.0 — exploração e interação com itens
 
 - Relíquias comuns encontradas em inimigos e baús de mundos novos, além das receitas por Fragmentos Divinos.

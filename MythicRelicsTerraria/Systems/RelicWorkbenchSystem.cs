@@ -169,6 +169,8 @@ public sealed class RelicWorkbenchSystem : ModSystem
                 if(c.Workbench is not (RelicWorkbench.Hermes or RelicWorkbench.Arsenal)||c.InventorySlot!=58||source==null||!Matches(source,c))return "InvalidItem";
                 bool bladeMove=c.Operation is WorkbenchOperation.CursorBladeLeft or WorkbenchOperation.CursorBladeRight;
                 bool one=c.Operation is WorkbenchOperation.CursorRight or WorkbenchOperation.CursorBladeRight;
+                if(!source.IsAir&&c.Workbench==RelicWorkbench.Arsenal&&(source.damage<=0||source.consumable))return "WeaponsOnly";
+                if(bladeMove&&!source.IsAir&&!source.DamageType.CountsAsClass(DamageClass.Melee))return "MeleeOnly";
                 int storageSlot=c.Slot;
                 if(bladeMove)
                 {
@@ -200,7 +202,8 @@ public sealed class RelicWorkbenchSystem : ModSystem
                 SyncInventory(player,c.InventorySlot);if(target!=c.InventorySlot)SyncInventory(player,target);return "Success";
             case WorkbenchOperation.Deposit:case WorkbenchOperation.DepositOne:
                 if (c.Workbench is not (RelicWorkbench.Hermes or RelicWorkbench.Arsenal) || c.Slot >= vault.Items.Length || source == null || source.IsAir ||
-                    !Matches(source, c) || c.Slot >= StorageCapacity(player, c.Workbench) || (c.Workbench == RelicWorkbench.Arsenal && (source.damage <= 0 || source.consumable))) return "InvalidItem";
+                    !Matches(source, c) || c.Slot >= StorageCapacity(player, c.Workbench)) return "InvalidItem";
+                if(c.Workbench==RelicWorkbench.Arsenal&&(source.damage<=0||source.consumable))return "WeaponsOnly";
                 Item deposited=source.Clone();Item destination=vault.Items[c.Slot].Clone();
                 if(!MoveStack(deposited,ref destination,c.Operation==WorkbenchOperation.DepositOne?1:int.MaxValue))return "InvalidItem";
                 if(!FitsItem(destination))return "TooLarge";
