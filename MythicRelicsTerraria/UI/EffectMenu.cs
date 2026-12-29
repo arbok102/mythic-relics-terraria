@@ -24,7 +24,7 @@ internal sealed class EffectMenu : UIState
     private int category;
     private BigInteger previousMask, previousPreferences;
     private string previousCulture = "";
-    private readonly string[] categories = { "All", "Defense", "Movement", "Utility", "Magic", "Combat", "Summoning", "Special" };
+    private readonly string[] categories = { "All", "Defense", "Movement", "Utility", "Magic", "Combat", "Summoning", "Special", "Authority", "Progression" };
     private List<EffectDefinition> visible = new();
     private RelicPlayer Relics => Main.LocalPlayer.GetModPlayer<RelicPlayer>();
     internal static string Text(string key) => Language.GetTextValue("Mods.MythicRelicsTerraria.UI." + key);

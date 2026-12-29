@@ -1,6 +1,6 @@
 # Efeitos de runtime
 
-Versão 0.3.1. Cada efeito pode ser desativado individualmente. O servidor pode bloquear IDs em RelicConfig.DisabledEffects. Os limites gerais estão em KNOWN_ISSUES.md.
+Versão 0.4.0. Cada efeito pode ser desativado individualmente. O servidor pode bloquear IDs em RelicConfig.DisabledEffects. Os limites gerais estão em KNOWN_ISSUES.md.
 
 | ID | Origem | Evento | Comportamento atual |
 |---|---|---|---|
@@ -283,3 +283,22 @@ Versão 0.3.1. Cada efeito pode ser desativado individualmente. O servidor pode 
 | `KairosHourglass_TemporalCharge` | KairosHourglass | Equip | Combate acumula até cinco segundos de cargas; acelera recargas ofensivas elegíveis e ajuda a regenerar mana. |
 | `TsukumogamiArmor_ArmorAssimilation` | TsukumogamiArmor | Equip | Botão direito consome armaduras com confirmação e registra seus dados. Ative até uma peça por posição; transfere defesa, hooks de equipamento e bônus do conjunto selecionado. |
 | `TsukumogamiSword_WeaponAssimilation` | TsukumogamiSword | Equip | Botão direito consome armas com confirmação; selecione até três memórias. Acertos geram ecos de dano reduzido, com custo de mana/munição e limite de projéteis. |
+| `TempestAuthority_AuthoritySynergy` | TempestAuthority | Periodic | Tempestade coordenada: três descargas encadeadas durante combate e +10% de dano elétrico da Autoridade. |
+| `OceanAuthority_AuthoritySynergy` | OceanAuthority | Periodic | Domínio oceânico: redemoinhos puxam inimigos comuns, tridentes coordenados e +15% de dano enquanto submerso. |
+| `SolarAuthority_AuthoritySynergy` | SolarAuthority | Periodic | Sol orbital dispara raios perfurantes, aplica julgamento e fortalece ataques solares durante o dia. |
+| `LunarAuthority_AuthoritySynergy` | LunarAuthority | Periodic | Lua espectral dispara crescentes; durante a noite, +15% de dano Ranged e crescente fortalecido. |
+| `DeathAuthority_AuthoritySynergy` | DeathAuthority | Periodic | Legião ampliada para oito seleções, até 40 almas e ceifadores espectrais após abates. |
+| `WarAuthority_AuthoritySynergy` | WarAuthority | Hit | Seis acertos carregam um combo divino que libera três golpes espectrais; combos concedem velocidade Melee. |
+| `CreationAuthority_AuthoritySynergy` | CreationAuthority | Equip | Forja superior: mineração mais rápida, +2 de alcance, desconto adicional de reforja e inscrições, economia de fabricação e mais minérios. |
+| `FortuneAuthority_AuthoritySynergy` | FortuneAuthority | Equip | Prosperidade divina: +0,25 Luck, mais 15% de moedas e mais 10% de chance de recursos e capturas extras elegíveis. |
+| `NatureAuthority_AuthoritySynergy` | NatureAuthority | Periodic | Santuário natural: +50 de vida, regeneração, crescimento de até três ervas e raízes que enfraquecem inimigos próximos. |
+| `MagicAuthority_AuthoritySynergy` | MagicAuthority | Periodic | Três orbes especializados alternam fogo, gelo e eletricidade; +80 de mana máxima. |
+| `CelestialAuthority_AuthoritySynergy` | CelestialAuthority | Movement | Mobilidade celestial: aceleração e velocidade adicionais, defesa aérea e rajadas de seis penas durante voo. |
+| `IllusionAuthority_AuthoritySynergy` | IllusionAuthority | Hit | Metamorfose fortalecida, menor aggro e três ecos ilusórios de ataques elegíveis, sem recursão. |
+| `EternityAuthority_AuthoritySynergy` | EternityAuthority | FatalDamage | Acelera recargas passivas elegíveis, sem acelerar ressurreições ou bloqueios. Impede uma morte recuperando 25% da vida; recarga de 300 s, compartilhando o bloqueio de salvamento do mesmo golpe. |
+| `LifeAuthority_AuthoritySynergy` | LifeAuthority | Periodic | Aura vital recupera vida e purifica aliados próximos a cada 2 s, com regeneração adicional do portador. |
+| `DestructionAuthority_AuthoritySynergy` | DestructionAuthority | Hit | Ataques no chão provocam cinco espinhos sísmicos e três projéteis vulcânicos; não destrói blocos do mundo. |
+| `ImmortalityAuthority_AuthoritySynergy` | ImmortalityAuthority | Hurt | Camadas coordenadas: +12 defesa; bloqueia um golpe forte elegível a cada 15 s e contra-ataca com estrelas. Proteções não gastam recursos duas vezes no mesmo golpe. |
+| `ArsenalAuthority_AuthoritySynergy` | ArsenalAuthority | Periodic | Arsenal de 40 armas e salvas coordenadas de três portais; preserva armas armazenadas e consome mana/munição normalmente. |
+| `KnowledgeAuthority_AuthoritySynergy` | KnowledgeAuthority | Periodic | Detecção e informações universais, +10 penetração e análise periódica que expõe inimigos próximos. |
+| `DivineSpark_SparkEvolution` | DivineSpark | Periodic | Evolui em oito estágios pelos chefes do mundo, sem perder estágios conquistados. Concede vida, mana, defesa e dano; do estágio 3 em diante lança pulsos de luz e do estágio 4 em diante cura aliados. No estágio 7 catalisa as fusões sem ser consumida. |

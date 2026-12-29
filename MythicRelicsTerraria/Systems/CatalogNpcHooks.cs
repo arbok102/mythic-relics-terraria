@@ -25,7 +25,7 @@ public sealed class CatalogNpcHooks : GlobalNPC
         coinAdjusted = true;
         int index = npc.lastInteraction;
         if (index >= 0 && index < Main.maxPlayers && Main.player[index].active)
-            npc.value *= 1 + Math.Clamp(Main.player[index].GetModPlayer<ExpandedRelicPlayer>().Value(PassiveKind.CoinValue), 0, 1);
+            npc.value *= 1 + Math.Clamp(Main.player[index].GetModPlayer<ExpandedRelicPlayer>().Value(PassiveKind.CoinValue) + Main.player[index].GetModPlayer<AuthorityPlayer>().CoinBonus, 0, 1);
         return true;
     }
 }

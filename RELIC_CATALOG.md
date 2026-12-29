@@ -1,6 +1,6 @@
-# Catálogo das 109 relíquias
+# Catálogo das 128 relíquias
 
-Itens disponíveis na versão 0.3.1. Efeitos atuais estão no catálogo de habilidades; os poderes narrativos originais não são uma declaração de paridade integral. Consulte KNOWN_ISSUES.md.
+Itens disponíveis na versão 0.4.0. Efeitos atuais estão no catálogo de habilidades; os poderes narrativos originais não são uma declaração de paridade integral. Consulte KNOWN_ISSUES.md.
 
 | Nº | Relíquia | ID | Efeitos configuráveis | Interface |
 |---|---|---|---|---|
@@ -113,3 +113,22 @@ Itens disponíveis na versão 0.3.1. Efeitos atuais estão no catálogo de habil
 | 107 | Armadura Tsukumogami | `TsukumogamiArmor` | 2 | Assimilação de Armaduras |
 | 108 | Espada Tsukumogami | `TsukumogamiSword` | 3 | Assimilação de Armas |
 | 109 | Tridente de Tritão | `TritonTrident` | 2 | Menu global |
+| 110 | Autoridade da Tempestade | `TempestAuthority` | 12 | Menu global |
+| 111 | Autoridade do Oceano | `OceanAuthority` | 14 | Menu global |
+| 112 | Autoridade Solar | `SolarAuthority` | 12 | Menu global |
+| 113 | Autoridade Lunar | `LunarAuthority` | 7 | Menu global |
+| 114 | Autoridade da Morte | `DeathAuthority` | 13 | Legião dos Condenados |
+| 115 | Autoridade da Guerra | `WarAuthority` | 18 | Menu global |
+| 116 | Autoridade da Criação | `CreationAuthority` | 15 | Mineração Divina, Escrituras Divinas, Forja Celestial |
+| 117 | Autoridade da Fortuna | `FortuneAuthority` | 11 | Menu global |
+| 118 | Autoridade da Natureza | `NatureAuthority` | 14 | Menu global |
+| 119 | Autoridade da Magia | `MagicAuthority` | 18 | Menu global |
+| 120 | Autoridade Celestial | `CelestialAuthority` | 27 | Correio dos Deuses |
+| 121 | Autoridade das Ilusões | `IllusionAuthority` | 11 | Bestiário da Metamorfose |
+| 122 | Autoridade da Eternidade | `EternityAuthority` | 12 | Menu global |
+| 123 | Autoridade da Vida | `LifeAuthority` | 14 | Menu global |
+| 124 | Autoridade da Destruição | `DestructionAuthority` | 14 | Menu global |
+| 125 | Autoridade da Imortalidade | `ImmortalityAuthority` | 15 | Menu global |
+| 126 | Autoridade do Arsenal | `ArsenalAuthority` | 7 | Arsenal da Babilônia |
+| 127 | Autoridade do Conhecimento | `KnowledgeAuthority` | 7 | Menu global |
+| 128 | Centelha Divina | `DivineSpark` | 1 | Menu global |

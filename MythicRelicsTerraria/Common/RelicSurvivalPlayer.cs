@@ -48,9 +48,10 @@ public sealed class RelicSurvivalPlayer : ModPlayer
     }
     public override bool ConsumableDodge(Player.HurtInfo info)
     {
+        if (Player.GetModPlayer<ExpandedRelicPlayer>().ProtectedThisTick) { hasPendingHit = false; return false; }
         if (!LocalAuthority || !hasPendingHit || !pendingHit.FullyAbsorbed) return false;
         CommitBarrier();
-        GrantImmunity(20);
+        GrantImmunity(20); Player.GetModPlayer<ExpandedRelicPlayer>().MarkProtection();
         return true;
     }
     public override void OnHurt(Player.HurtInfo info)

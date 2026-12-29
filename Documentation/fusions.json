@@ -1,0 +1,317 @@
+[
+  {
+    "number": 110,
+    "id": "TempestAuthority",
+    "components": [
+      "ZeusNecklace",
+      "RaijinCrown",
+      "TlalocBracelet",
+      "SusanooSandals"
+    ],
+    "fragment": "FragmentVortex",
+    "value": 90,
+    "interval": 90,
+    "element": "Lightning",
+    "trigger": "Periodic",
+    "synergy_pt": "Tempestade coordenada: três descargas encadeadas durante combate e +10% de dano elétrico da Autoridade.",
+    "synergy_en": "Coordinated storm: three chained discharges during combat and +10% Authority lightning damage."
+  },
+  {
+    "number": 111,
+    "id": "OceanAuthority",
+    "components": [
+      "PoseidonFragment",
+      "NjordRing",
+      "SobekBelt",
+      "KanaloaConch",
+      "TritonTrident"
+    ],
+    "fragment": "FragmentVortex",
+    "value": 85,
+    "interval": 120,
+    "element": "Water",
+    "trigger": "Periodic",
+    "synergy_pt": "Domínio oceânico: redemoinhos puxam inimigos comuns, tridentes coordenados e +15% de dano enquanto submerso.",
+    "synergy_en": "Ocean dominion: whirlpools pull ordinary enemies, coordinated tridents and +15% damage while submerged."
+  },
+  {
+    "number": 112,
+    "id": "SolarAuthority",
+    "components": [
+      "RaEye",
+      "ApolloEye",
+      "AmaterasuMirror",
+      "ShamashCrown",
+      "HuitzilopochtliTotem"
+    ],
+    "fragment": "FragmentSolar",
+    "value": 100,
+    "interval": 75,
+    "element": "Light",
+    "trigger": "Periodic",
+    "synergy_pt": "Sol orbital dispara raios perfurantes, aplica julgamento e fortalece ataques solares durante o dia.",
+    "synergy_en": "An orbiting sun fires piercing rays, applies judgment and strengthens solar attacks during daylight."
+  },
+  {
+    "number": 113,
+    "id": "LunarAuthority",
+    "components": [
+      "ChangeRing",
+      "NyxCloak",
+      "ArtemisQuiver"
+    ],
+    "fragment": "FragmentNebula",
+    "value": 90,
+    "interval": 90,
+    "element": "Moon",
+    "trigger": "Periodic",
+    "synergy_pt": "Lua espectral dispara crescentes; durante a noite, +15% de dano Ranged e crescente fortalecido.",
+    "synergy_en": "A spectral moon fires crescents; at night, +15% ranged damage and stronger crescents."
+  },
+  {
+    "number": 114,
+    "id": "DeathAuthority",
+    "components": [
+      "HadesRing",
+      "AnubisMask",
+      "CerberusWrath",
+      "EreshkigalMantle",
+      "OsirisAnkh",
+      "TartarusSeed"
+    ],
+    "fragment": "FragmentStardust",
+    "value": 80,
+    "interval": 100,
+    "element": "Soul",
+    "trigger": "Periodic",
+    "synergy_pt": "Legião ampliada para oito seleções, até 40 almas e ceifadores espectrais após abates.",
+    "synergy_en": "Legion expanded to eight selections, up to 40 souls and spectral reapers after kills."
+  },
+  {
+    "number": 115,
+    "id": "WarAuthority",
+    "components": [
+      "AresBanner",
+      "KaliHands",
+      "FenrirFang",
+      "GuanYuBreastplate",
+      "CuchulainnHelm",
+      "ThorBelt",
+      "LughInsignia"
+    ],
+    "fragment": "FragmentSolar",
+    "value": 110,
+    "interval": 150,
+    "element": "Blood",
+    "trigger": "Hit",
+    "synergy_pt": "Seis acertos carregam um combo divino que libera três golpes espectrais; combos concedem velocidade Melee.",
+    "synergy_en": "Six hits charge a divine combo that releases three spectral strikes; combos grant melee speed."
+  },
+  {
+    "number": 116,
+    "id": "CreationAuthority",
+    "components": [
+      "BrokkBracelet",
+      "SindriBracelet",
+      "HephaestusGloves",
+      "SeshatSeal",
+      "FlamingGoldenEyes"
+    ],
+    "fragment": "FragmentSolar",
+    "value": 1,
+    "interval": 120,
+    "element": "Earth",
+    "trigger": "Equip",
+    "synergy_pt": "Forja superior: mineração mais rápida, +2 de alcance, desconto adicional de reforja e inscrições, economia de fabricação e mais minérios.",
+    "synergy_en": "Superior forge: faster mining, +2 reach, additional reforge/inscription discounts, craft economy and more ore."
+  },
+  {
+    "number": 117,
+    "id": "FortuneAuthority",
+    "components": [
+      "MidasCrown",
+      "FreyaNecklace",
+      "LakshmiLotus",
+      "InariMantle"
+    ],
+    "fragment": "FragmentVortex",
+    "value": 1,
+    "interval": 300,
+    "element": "Light",
+    "trigger": "Equip",
+    "synergy_pt": "Prosperidade divina: +0,25 Luck, mais 15% de moedas e mais 10% de chance de recursos e capturas extras elegíveis.",
+    "synergy_en": "Divine prosperity: +0.25 luck, another 15% coins and another 10% chance for eligible extra resources and catches."
+  },
+  {
+    "number": 118,
+    "id": "NatureAuthority",
+    "components": [
+      "DemeterRing",
+      "LonoSeed",
+      "KaneSpring",
+      "NuwaStone"
+    ],
+    "fragment": "FragmentStardust",
+    "value": 1,
+    "interval": 180,
+    "element": "Earth",
+    "trigger": "Periodic",
+    "synergy_pt": "Santuário natural: +50 de vida, regeneração, crescimento de até três ervas e raízes que enfraquecem inimigos próximos.",
+    "synergy_en": "Natural sanctuary: +50 life, regeneration, growth of up to three herbs and roots that weaken nearby enemies."
+  },
+  {
+    "number": 119,
+    "id": "MagicAuthority",
+    "components": [
+      "MerlinRobe",
+      "EnkiSeal",
+      "ThothMonocle",
+      "SphinxNemesis",
+      "HecateLantern"
+    ],
+    "fragment": "FragmentNebula",
+    "value": 85,
+    "interval": 80,
+    "element": "Arcane",
+    "trigger": "Periodic",
+    "synergy_pt": "Três orbes especializados alternam fogo, gelo e eletricidade; +80 de mana máxima.",
+    "synergy_en": "Three specialized orbs alternate fire, frost and lightning; +80 maximum mana."
+  },
+  {
+    "number": 120,
+    "id": "CelestialAuthority",
+    "components": [
+      "HermesBoots",
+      "ReinforcedIcarusWings",
+      "SleipnirFootsteps",
+      "NezhaWheels",
+      "QuetzalcoatlNecklace"
+    ],
+    "fragment": "FragmentVortex",
+    "value": 70,
+    "interval": 90,
+    "element": "Wind",
+    "trigger": "Movement",
+    "synergy_pt": "Mobilidade celestial: aceleração e velocidade adicionais, defesa aérea e rajadas de seis penas durante voo.",
+    "synergy_en": "Celestial mobility: extra acceleration and speed, aerial defense and six-feather volleys while flying."
+  },
+  {
+    "number": 121,
+    "id": "IllusionAuthority",
+    "components": [
+      "LokiCrown",
+      "TezcatlipocaMirror",
+      "WukongSash",
+      "KitsuneScroll"
+    ],
+    "fragment": "FragmentNebula",
+    "value": 65,
+    "interval": 150,
+    "element": "Arcane",
+    "trigger": "Hit",
+    "synergy_pt": "Metamorfose fortalecida, menor aggro e três ecos ilusórios de ataques elegíveis, sem recursão.",
+    "synergy_en": "Enhanced metamorphosis, lower aggro and three illusion echoes of eligible attacks, without recursion."
+  },
+  {
+    "number": 122,
+    "id": "EternityAuthority",
+    "components": [
+      "CronosRing",
+      "OuroborosRing",
+      "PhoenixFeather",
+      "KhepriScarab",
+      "KairosHourglass"
+    ],
+    "fragment": "FragmentStardust",
+    "value": 0.25,
+    "interval": 18000,
+    "element": "Light",
+    "trigger": "FatalDamage",
+    "synergy_pt": "Acelera recargas passivas elegíveis, sem acelerar ressurreições ou bloqueios. Impede uma morte recuperando 25% da vida; recarga de 300 s, compartilhando o bloqueio de salvamento do mesmo golpe.",
+    "synergy_en": "Accelerates eligible passive cooldowns, without accelerating resurrection or blocks. Prevents one death, restoring 25% life; 300 s cooldown and a shared same-hit rescue guard."
+  },
+  {
+    "number": 123,
+    "id": "LifeAuthority",
+    "components": [
+      "IsisTear",
+      "BrigidRing",
+      "AmaltheiaCornucopia",
+      "VishnuConch",
+      "SekhmetJewel"
+    ],
+    "fragment": "FragmentStardust",
+    "value": 10,
+    "interval": 120,
+    "element": "Light",
+    "trigger": "Periodic",
+    "synergy_pt": "Aura vital recupera vida e purifica aliados próximos a cada 2 s, com regeneração adicional do portador.",
+    "synergy_en": "A life aura heals and cleanses nearby allies every 2 s, with extra wearer regeneration."
+  },
+  {
+    "number": 124,
+    "id": "DestructionAuthority",
+    "components": [
+      "ShivaAshes",
+      "PeleHeart",
+      "TlaltecuhtliHeart",
+      "HerculesCuirass"
+    ],
+    "fragment": "FragmentSolar",
+    "value": 120,
+    "interval": 240,
+    "element": "Earth",
+    "trigger": "Hit",
+    "synergy_pt": "Ataques no chão provocam cinco espinhos sísmicos e três projéteis vulcânicos; não destrói blocos do mundo.",
+    "synergy_en": "Grounded attacks release five seismic spikes and three volcanic projectiles; does not destroy world tiles."
+  },
+  {
+    "number": 125,
+    "id": "ImmortalityAuthority",
+    "components": [
+      "BaldurShield",
+      "AthenaAegis",
+      "GiantHeart",
+      "IshtarAmulet"
+    ],
+    "fragment": "FragmentSolar",
+    "value": 90,
+    "interval": 900,
+    "element": "Light",
+    "trigger": "Hurt",
+    "synergy_pt": "Camadas coordenadas: +12 defesa; bloqueia um golpe forte elegível a cada 15 s e contra-ataca com estrelas. Proteções não gastam recursos duas vezes no mesmo golpe.",
+    "synergy_en": "Coordinated layers: +12 defense; blocks one eligible heavy hit every 15 s and counters with stars. Protections do not spend resources twice on the same hit."
+  },
+  {
+    "number": 126,
+    "id": "ArsenalAuthority",
+    "components": [
+      "GilgameshBelt",
+      "MauiBracelet",
+      "ArgosEye"
+    ],
+    "fragment": "FragmentVortex",
+    "value": 80,
+    "interval": 120,
+    "element": "Star",
+    "trigger": "Periodic",
+    "synergy_pt": "Arsenal de 40 armas e salvas coordenadas de três portais; preserva armas armazenadas e consome mana/munição normalmente.",
+    "synergy_en": "A 40-weapon arsenal and coordinated three-portal volleys; preserves stored weapons and normally consumes mana/ammo."
+  },
+  {
+    "number": 127,
+    "id": "KnowledgeAuthority",
+    "components": [
+      "HeimdallEye",
+      "HorusEye",
+      "OdinVision"
+    ],
+    "fragment": "FragmentNebula",
+    "value": 60,
+    "interval": 120,
+    "element": "Light",
+    "trigger": "Periodic",
+    "synergy_pt": "Detecção e informações universais, +10 penetração e análise periódica que expõe inimigos próximos.",
+    "synergy_en": "Universal detection and information, +10 armor penetration and periodic analysis exposing nearby enemies."
+  }
+]

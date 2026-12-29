@@ -7,14 +7,21 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def main():
     rows = json.loads((ROOT / "Documentation/catalog-runtime.json").read_text(encoding="utf-8"))
-    assert len(rows) == 109 and sorted(r["number"] for r in rows) == list(range(1, 110))
-    assert len({r["id"] for r in rows}) == 109
+    assert len(rows) == 128 and sorted(r["number"] for r in rows) == list(range(1, 129))
+    assert len({r["id"] for r in rows}) == 128
     assert all(r["rules"] or r["id"] == "GiantHeart" for r in rows)
     source = (ROOT / "MythicRelicsTerraria/Core/EffectCatalog.cs").read_text(encoding="utf-8")
     enum = re.search(r"public enum EffectId\s*\{(.*?)\}", source, re.S).group(1)
     ids = [v.strip() for v in enum.split(",") if v.strip()]
     stable = json.loads((ROOT / "Documentation/effect-order.json").read_text(encoding="utf-8"))
     assert ids[:len(stable)] == stable, "Existing effect numbers must remain stable"
+    relic_enum = re.search(r"public enum RelicId\s*\{(.*?)\}", source, re.S).group(1)
+    relic_ids = [v.strip() for v in relic_enum.split(",") if v.strip()]
+    old_relic_ids = json.loads((ROOT / "Documentation/relic-id-order.json").read_text(encoding="utf-8"))
+    assert relic_ids[:len(old_relic_ids)] == old_relic_ids, "Existing relic IDs must remain stable"
+    fusions = json.loads((ROOT / "Documentation/fusions.json").read_text(encoding="utf-8"))
+    assert len(fusions) == 18 and len({f["id"] for f in fusions}) == 18
+    assert all(set(f["components"]) <= set(old_relic_ids) and f["id"] not in f["components"] for f in fusions)
     keys = [r["id"] + "_" + rule["kind"] for r in rows for rule in r["rules"]]
     assert len(keys) == len(set(keys)) and all(key in ids for key in keys)
     assert len(ids) == 21 + len(keys)

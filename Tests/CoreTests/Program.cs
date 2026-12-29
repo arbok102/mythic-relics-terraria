@@ -115,7 +115,7 @@ var tests = new Dictionary<string, Action>
     ["catalog_unique_stable_ids"] = () => {
         Check(EffectCatalog.All.Select(e => e.Key).Distinct().Count() == EffectCatalog.All.Count, "Unique IDs");
         for (int i = 0; i < EffectCatalog.All.Count; i++) Check((int)EffectCatalog.All[i].Id == i, "Stable wire index");
-        Check(EffectCatalog.All.Count > 128 && RelicWire.Version == 3, "Workbench catalog uses protocol v3");
+        Check(EffectCatalog.All.Count > 128 && RelicWire.Version == 4, "Authority catalog uses protocol v4");
     },
     ["wire_roundtrip"] = () => {
         var packets = new[] {
@@ -158,11 +158,11 @@ var tests = new Dictionary<string, Action>
         writer.Write((ushort)65535); ExpectInvalid(bytes.ToArray());
         bytes.SetLength(3); bytes.Position = 3; writer.Write((ushort)10); writer.Write((byte)1); ExpectInvalid(bytes.ToArray());
     },
-    ["all_109_runtime_definitions"] = () => {
-        Check(RelicRuntimeCatalog.All.Count == 109 && RelicRuntimeCatalog.All.Select(r => r.Number).SequenceEqual(Enumerable.Range(1,109)), "Complete numbered catalog");
+    ["all_128_runtime_definitions"] = () => {
+        Check(RelicRuntimeCatalog.All.Count == 128 && RelicRuntimeCatalog.All.Select(r => r.Number).SequenceEqual(Enumerable.Range(1,128)), "Complete numbered catalog");
         Check(RelicRuntimeCatalog.All.Count(r => r.Legacy) == 7, "Seven original type names preserved");
         Check(RelicRuntimeCatalog.All.Where(r => !r.Legacy).All(r => r.Rules.Length > 0), "Every new item has runtime rules");
-        Check(RelicRuntimeCatalog.All.Select(r => r.Key).Distinct().Count() == 109, "Distinct content names");
+        Check(RelicRuntimeCatalog.All.Select(r => r.Key).Distinct().Count() == 128, "Distinct content names");
     },
     ["effect_timers_persistence_and_exclusions"] = () => {
         var timers = new EffectTimers();
@@ -220,10 +220,10 @@ tests["inventory_coin_change"] = () => {
 };
 
 tests["art_catalog_separates_public_numbers"] = () => {
-    Check(RelicArtCatalog.All.Count == 128 && RelicArtCatalog.All.Count(a => a.Active) == 109, "128 artworks and 109 playable relics");
+    Check(RelicArtCatalog.All.Count == 128 && RelicArtCatalog.All.Count(a => a.Active) == 128, "128 artworks and 128 playable relics");
     Check(RelicArtCatalog.Get(RelicId.GiantHeart).Number == 2 && RelicRuntimeCatalog.ById[RelicId.GiantHeart].Number == 28, "Art numbering must not change gameplay classification");
     Check(RelicArtCatalog.Get(RelicId.BaldurShield).Number == 83 && RelicArtCatalog.Get(RelicId.IcarusWings).Number == 90, "Supplied atlas ordering");
-    Check(RelicArtCatalog.ByNumber[128].Key == "DivineSpark" && !RelicArtCatalog.ByNumber[128].Active, "Progression artwork is reserved");
+    Check(RelicArtCatalog.ByNumber[128].Key == "DivineSpark" && RelicArtCatalog.ByNumber[128].Active, "Progression artwork is playable");
 };
 tests["art_catalog_all_item_textures"] = () => {
     foreach (RelicId id in Enum.GetValues<RelicId>()) {
@@ -232,6 +232,53 @@ tests["art_catalog_all_item_textures"] = () => {
         Check(art.TexturePath == "MythicRelicsTerraria/Assets/Relics/" + id, "Stable texture path");
     }
     Check(RelicArtCatalog.All.Select(a => a.Number).SequenceEqual(Enumerable.Range(1,128)), "No missing or duplicated public numbers");
+};
+
+tests["fusion_graph_components_and_interfaces"] = () => {
+    Check(FusionCatalog.All.Count == 18, "18 authorities");
+    foreach (var fusion in FusionCatalog.All) {
+        var closure = FusionCatalog.SourcesFor(fusion.Id);
+        Check(closure.Count == fusion.Components.Count + 1 && closure.Distinct().Count() == closure.Count, "Acyclic nonduplicated inheritance");
+        Check(closure[0] == fusion.Id && fusion.Components.All(c => FusionCatalog.Grants(fusion.Id,c)), "Every recipe component is inherited");
+        Check(!FusionCatalog.Grants(fusion.Id,RelicId.DivineSpark), "Catalyst is not inherited as an extra accessory");
+    }
+    Check(RelicInterfaces.For(RelicId.CreationAuthority).Order().SequenceEqual(new[]{RelicId.BrokkBracelet,RelicId.FlamingGoldenEyes,RelicId.SeshatSeal}.Order()), "All three forge/mining menus inherited");
+    Check(RelicInterfaces.For(RelicId.DeathAuthority).Single() == RelicId.TartarusSeed, "Legion menu inherited");
+    Check(RelicInterfaces.For(RelicId.CelestialAuthority).Single() == RelicId.HermesBoots, "Shared vault inherited");
+};
+tests["fusion_effects_deduplicate_and_retain_origins"] = () => {
+    var equipped = new EquippedEffects(); equipped.Equip(RelicId.TempestAuthority);
+    var expected = FusionCatalog.SourcesFor(RelicId.TempestAuthority).SelectMany(s => EffectCatalog.ByRelic[s]).Distinct().ToArray();
+    Check(FlagCount(equipped.Mask) == expected.Length, "Every inherited effect appears once");
+    var inherited = RelicRuntimeCatalog.ById[RelicId.ZeusNecklace].Rules[0].Id;
+    Check(equipped.Origins(inherited) == EffectCatalog.SourceFlag(RelicId.TempestAuthority), "Origin is the actual fusion");
+    equipped.Equip(RelicId.ZeusNecklace); equipped.Equip(RelicId.TempestAuthority);
+    Check(FlagCount(equipped.Mask) == expected.Length, "Component plus fusion never duplicates effects");
+    Check(equipped.Origins(inherited) == (EffectCatalog.SourceFlag(RelicId.TempestAuthority) | EffectCatalog.SourceFlag(RelicId.ZeusNecklace)), "Both real origins retained");
+    equipped.Reset(); Check(equipped.Mask == 0 && equipped.Origins(inherited) == 0, "No inherited state after unequip");
+};
+tests["spark_progression_is_monotonic_and_bounded"] = () => {
+    var stages = new[]{new SparkMilestones(), new SparkMilestones(FirstBoss:true),new SparkMilestones(EvilOrDungeon:true),new SparkMilestones(Hardmode:true),new SparkMilestones(MechanicalBosses:true),new SparkMilestones(Plantera:true),new SparkMilestones(Golem:true),new SparkMilestones(MoonLord:true)};
+    for (int i = 0; i < stages.Length; i++) Check(SparkProgression.WorldStage(stages[i]) == i, "Correct boss milestone");
+    Check(SparkProgression.Observe(7,default) == 7 && SparkProgression.Observe(2,stages[6]) == 6, "Retains stage in older world and advances");
+    Check(SparkProgression.Clamp(-1) == 0 && SparkProgression.Clamp(255) == 7, "Untrusted saved values bounded");
+    Check(!SparkProgression.CanCatalyze(6) && SparkProgression.CanCatalyze(7), "Only ascended stage catalyzes");
+};
+tests["spark_benefits_follow_stage_unlocks"] = () => {
+    for (int i = 1; i <= 7; i++) {
+        var prior = SparkProgression.Benefits(i-1); var now = SparkProgression.Benefits(i);
+        Check(now.Life > prior.Life && now.Mana > prior.Mana && now.Defense > prior.Defense && now.Damage > prior.Damage, "Monotonic equipped benefits");
+    }
+    Check(SparkProgression.Benefits(2).PulseDamage == 0 && SparkProgression.Benefits(3).PulseDamage > 0, "Light pulse unlock");
+    Check(SparkProgression.Benefits(3).AuraHealing == 0 && SparkProgression.Benefits(4).AuraHealing > 0, "Healing aura unlock");
+};
+tests["authority_rescue_cooldowns_never_accelerate"] = () => {
+    var timers = new EffectTimers();
+    timers.TryStart(EffectId.EternityAuthority_AuthoritySynergy,18000); timers.TryStart(EffectId.ImmortalityAuthority_AuthoritySynergy,900);
+    timers.TryStart(EffectId.TempestAuthority_AuthoritySynergy,900);
+    for (int i=0;i<100;i++) timers.Tick(1.5f);
+    Check(timers[EffectId.EternityAuthority_AuthoritySynergy] == 17900 && timers[EffectId.ImmortalityAuthority_AuthoritySynergy] == 800, "Defensive cooldowns preserve time");
+    Check(timers[EffectId.TempestAuthority_AuthoritySynergy] == 750, "Offensive synergy can accelerate");
 };
 
 foreach (var test in tests.Where(t => selected == null || t.Key == selected))

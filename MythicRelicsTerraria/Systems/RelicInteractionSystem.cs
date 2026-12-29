@@ -14,18 +14,28 @@ public sealed class RelicInteractionSystem : ModSystem
     public static void Open(Player player, RelicId relic)
     {
         if (Main.dedServ || player.whoAmI != Main.myPlayer) return;
+        if (FusionCatalog.IsFusion(relic))
+        {
+            var inherited = RelicInterfaces.For(relic);
+            if (inherited.Length == 1) Open(player, inherited[0]);
+            else if (inherited.Length > 1) ModContent.GetInstance<FusionInterfaceMenu>().Open(relic);
+            return;
+        }
         if (relic is RelicId.LokiCrown or RelicId.TartarusSeed) Request(RelicInteraction.Bestiary);
         if (RelicWorkbenchSystem.TryKind(relic, out var kind)) ModContent.GetInstance<RelicWorkbenchUI>().Open(kind);
         else ModContent.GetInstance<RelicSelectionSystem>().Open(relic);
     }
     public static bool Owns(Player player, RelicId relic)
     {
-        foreach (var rule in RelicRuntimeCatalog.ById[relic].Rules)
-            if (player.GetModPlayer<RelicPlayer>().Equipped.Has(rule.Id)) return true;
-        foreach (Item item in player.inventory) if (item.ModItem?.Mod is MythicRelicsTerraria && item.ModItem.Name == relic.ToString()) return true;
-        foreach (Item item in player.armor) if (item.ModItem?.Mod is MythicRelicsTerraria && item.ModItem.Name == relic.ToString()) return true;
+        var config = ModContent.GetInstance<RelicConfig>();
+        if (!config.AllowsRelic(relic)) return false;
+        foreach (EffectId effect in EffectCatalog.ByRelic[relic]) if (player.GetModPlayer<RelicPlayer>().Enabled(effect)) return true;
+        foreach (Item item in player.inventory) if (Grants(item, relic, config)) return true;
+        foreach (Item item in player.armor) if (Grants(item, relic, config)) return true;
         return false;
     }
+    private static bool Grants(Item item, RelicId capability, RelicConfig config) => item.ModItem?.Mod is MythicRelicsTerraria &&
+        Enum.TryParse<RelicId>(item.ModItem.Name, out var source) && FusionCatalog.Grants(source, capability) && config.AllowsRelic(source);
     public static void Request(RelicInteraction operation, int target = -1)
     {
         var packet = new RelicPacket(RelicMessage.Interaction, (byte)Main.myPlayer, Operation: operation, Target: target);

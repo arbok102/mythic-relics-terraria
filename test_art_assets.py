@@ -56,7 +56,8 @@ class RelicArtTests(unittest.TestCase):
         self.assertEqual({row["key"] for row in self.order if row["status"]=="active"},{row["id"] for row in runtime})
         anchors = {1:"HermesBoots",2:"GiantHeart",4:"ReinforcedIcarusWings",9:"MerlinRobe",23:"NjordRing",24:"PhoenixFeather",46:"HerculesCuirass",64:"GilgameshBelt",81:"LokiCrown",83:"BaldurShield",84:"TartarusSeed",90:"IcarusWings",109:"TritonTrident",110:"TempestAuthority",127:"KnowledgeAuthority",128:"DivineSpark"}
         for number,key in anchors.items(): self.assertEqual(self.order[number-1]["key"],key)
-        self.assertEqual(sum(row["status"]=="planned-fusion" for row in self.order),18)
+        self.assertTrue(all(row["status"] == "active" for row in self.order))
+        self.assertEqual(len(json.loads((ROOT/"Documentation/fusions.json").read_text(encoding="utf-8"))),18)
 
     def test_all_pngs_have_transparency_and_no_label_band(self):
         for art in self.manifest["entries"]:

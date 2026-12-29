@@ -94,7 +94,7 @@ internal sealed class WorkbenchMenu : UIState
         {
             case RelicWorkbench.Hermes:
             case RelicWorkbench.Arsenal:
-                for (int i = 0; i < Vault.Items.Length; i++)
+                for (int i = 0; i < RelicWorkbenchSystem.VisibleStorageSlots(Main.LocalPlayer, kind); i++)
                 {
                     int index = i; Item item = Vault.Items[i];
                     Row(right, (selectedVault == i ? "[x] " : "") + (i + 1) + ": " + (item.IsAir ? T("Empty") : item.Name + " ×" + item.stack) +
@@ -130,7 +130,7 @@ internal sealed class WorkbenchMenu : UIState
                 {
                     Item item = Main.LocalPlayer.inventory[selectedInventory]; int level = item.GetGlobalItem<MythicInscription>().Level;
                     Row(right, T("Level") + " " + level + "/10", () => { });
-                    Row(right, T("Price") + " " + Math.Max(10000L, item.value / 2L) * (level + 1) + " " + T("Copper"), () => { });
+                    Row(right, T("Price") + " " + RelicWorkbenchSystem.UpgradeCost(Main.LocalPlayer, item, level) + " " + T("Copper"), () => { });
                 }
                 Button(T("Upgrade"), 0, height - 90, 220, () => Send(WorkbenchOperation.Upgrade)); break;
             case RelicWorkbench.Armor:
@@ -147,7 +147,7 @@ internal sealed class WorkbenchMenu : UIState
                 Button(T(confirm ? "ConfirmDestroy" : "Assimilate"), 0, height - 90, 330, () =>
                 { if (!confirm) { confirm = true; Refresh(); } else { confirm = false; Send(WorkbenchOperation.Assimilate); } }); break;
             case RelicWorkbench.Legion:
-                Button(T("LegionSlot") + " " + (selectedVault + 1), 0, height - 90, 220, () => { selectedVault = (selectedVault + 1) % 5; Refresh(); });
+                Button(T("LegionSlot") + " " + (selectedVault + 1), 0, height - 90, 220, () => { selectedVault = (selectedVault + 1) % RelicWorkbenchSystem.VisibleLegionSlots(Main.LocalPlayer); Refresh(); });
                 Row(right, T("Empty"), () => Send(WorkbenchOperation.SelectCreature, selectedVault, 0));
                 foreach (int type in Main.LocalPlayer.GetModPlayer<Common.ExpandedRelicPlayer>().Captured.OrderBy(t => Lang.GetNPCNameValue(t)))
                 {

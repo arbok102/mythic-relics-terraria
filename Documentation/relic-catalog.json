@@ -2961,5 +2961,742 @@
     "compatibility": "Sem dependências obrigatórias de mods de conteúdo",
     "catalog_number": 109,
     "texture": "MythicRelicsTerraria/Assets/Relics/TritonTrident"
+  },
+  {
+    "number": 110,
+    "id": "TempestAuthority",
+    "name": "Autoridade da Tempestade",
+    "category": "Autoridades Divinas",
+    "planned_effects": [
+      "Tempestade coordenada: três descargas encadeadas durante combate e +10% de dano elétrico da Autoridade."
+    ],
+    "progression": "Pós-Moon Lord; Centelha Ascendida",
+    "recipe": "Colar de Zeus + Coroa de Raijin + Bracelete de Tlaloc + Sandálias de Susanoo + 10 Barras de Luminita + 20 Fragmentos do Vórtice + Centelha estágio 7 (não consumida); Ancient Manipulator",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "TempestAuthority_AuthoritySynergy"
+    ],
+    "catalog_number": 110,
+    "texture": "MythicRelicsTerraria/Assets/Relics/TempestAuthority",
+    "inherited_relics": [
+      "ZeusNecklace",
+      "RaijinCrown",
+      "TlalocBracelet",
+      "SusanooSandals"
+    ],
+    "inherited_effects": [
+      "SusanooSandals_MoveSpeed",
+      "SusanooSandals_RunShot",
+      "SusanooSandals_Reflect",
+      "ZeusNecklace_HitShot",
+      "ZeusNecklace_PeriodicShot",
+      "TlalocBracelet_PeriodicShot",
+      "TlalocBracelet_RainPower",
+      "RaijinCrown_ChargeAttack",
+      "SusanooSandals_LightningStack",
+      "ZeusNecklace_ChainLightning",
+      "RaijinCrown_ChainLightning"
+    ]
+  },
+  {
+    "number": 111,
+    "id": "OceanAuthority",
+    "name": "Autoridade do Oceano",
+    "category": "Autoridades Divinas",
+    "planned_effects": [
+      "Domínio oceânico: redemoinhos puxam inimigos comuns, tridentes coordenados e +15% de dano enquanto submerso."
+    ],
+    "progression": "Pós-Moon Lord; Centelha Ascendida",
+    "recipe": "Fragmento do Tridente de Poseidon + Anel de Njord + Cinto de Sobek + Concha de Kanaloa + Tridente de Tritão + 10 Barras de Luminita + 20 Fragmentos do Vórtice + Centelha estágio 7 (não consumida); Ancient Manipulator",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "OceanAuthority_AuthoritySynergy"
+    ],
+    "catalog_number": 111,
+    "texture": "MythicRelicsTerraria/Assets/Relics/OceanAuthority",
+    "inherited_relics": [
+      "PoseidonFragment",
+      "NjordRing",
+      "SobekBelt",
+      "KanaloaConch",
+      "TritonTrident"
+    ],
+    "inherited_effects": [
+      "NjordBreathing",
+      "NjordSwimming",
+      "NjordLiquidMovement",
+      "NjordRegeneration",
+      "SobekBelt_PeriodicShot",
+      "SobekBelt_WaterMove",
+      "PoseidonFragment_HitShot",
+      "PoseidonFragment_PeriodicShot",
+      "KanaloaConch_Companions",
+      "KanaloaConch_Reflect",
+      "TritonTrident_Companions",
+      "TritonTrident_PeriodicShot",
+      "NjordRing_UnderwaterMining"
+    ]
+  },
+  {
+    "number": 112,
+    "id": "SolarAuthority",
+    "name": "Autoridade Solar",
+    "category": "Autoridades Divinas",
+    "planned_effects": [
+      "Sol orbital dispara raios perfurantes, aplica julgamento e fortalece ataques solares durante o dia."
+    ],
+    "progression": "Pós-Moon Lord; Centelha Ascendida",
+    "recipe": "Olho de Rá + Olho de Apolo + Espelho de Amaterasu + Coroa de Shamash + Totem de Huitzilopochtli + 10 Barras de Luminita + 20 Fragmentos Solares + Centelha estágio 7 (não consumida); Ancient Manipulator",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "SolarAuthority_AuthoritySynergy"
+    ],
+    "catalog_number": 112,
+    "texture": "MythicRelicsTerraria/Assets/Relics/SolarAuthority",
+    "inherited_relics": [
+      "RaEye",
+      "ApolloEye",
+      "AmaterasuMirror",
+      "ShamashCrown",
+      "HuitzilopochtliTotem"
+    ],
+    "inherited_effects": [
+      "ApolloEye_Light",
+      "ApolloEye_NightVision",
+      "ApolloEye_PeriodicShot",
+      "AmaterasuMirror_Reflect",
+      "AmaterasuMirror_ReactiveShot",
+      "RaEye_Companions",
+      "RaEye_DebuffHit",
+      "HuitzilopochtliTotem_Companions",
+      "HuitzilopochtliTotem_Light",
+      "ShamashCrown_ExposeMark",
+      "ShamashCrown_HitShot"
+    ]
+  },
+  {
+    "number": 113,
+    "id": "LunarAuthority",
+    "name": "Autoridade Lunar",
+    "category": "Autoridades Divinas",
+    "planned_effects": [
+      "Lua espectral dispara crescentes; durante a noite, +15% de dano Ranged e crescente fortalecido."
+    ],
+    "progression": "Pós-Moon Lord; Centelha Ascendida",
+    "recipe": "Anel de Chang'e + Capa de Nyx + Aljava de Ártemis + 10 Barras de Luminita + 20 Fragmentos da Nebulosa + Centelha estágio 7 (não consumida); Ancient Manipulator",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "LunarAuthority_AuthoritySynergy"
+    ],
+    "catalog_number": 113,
+    "texture": "MythicRelicsTerraria/Assets/Relics/LunarAuthority",
+    "inherited_relics": [
+      "ChangeRing",
+      "NyxCloak",
+      "ArtemisQuiver"
+    ],
+    "inherited_effects": [
+      "ChangeRing_NightPower",
+      "ChangeRing_PeriodicShot",
+      "NyxCloak_StillStealth",
+      "ArtemisQuiver_RangedDamage",
+      "ArtemisQuiver_AmmoEconomy",
+      "ArtemisQuiver_ArrowShot"
+    ]
+  },
+  {
+    "number": 114,
+    "id": "DeathAuthority",
+    "name": "Autoridade da Morte",
+    "category": "Autoridades Divinas",
+    "planned_effects": [
+      "Legião ampliada para oito seleções, até 40 almas e ceifadores espectrais após abates."
+    ],
+    "progression": "Pós-Moon Lord; Centelha Ascendida",
+    "recipe": "Anel de Hades + Máscara de Anúbis + Cólera de Cérbero + Manto de Ereshkigal + Ankh de Osíris + Semente do Tártaro + 10 Barras de Luminita + 20 Fragmentos de Poeira Estelar + Centelha estágio 7 (não consumida); Ancient Manipulator",
+    "internal_interface": "Legião dos Condenados",
+    "interface_status": "Interfaces herdadas",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "DeathAuthority_AuthoritySynergy"
+    ],
+    "catalog_number": 114,
+    "texture": "MythicRelicsTerraria/Assets/Relics/DeathAuthority",
+    "inherited_relics": [
+      "HadesRing",
+      "AnubisMask",
+      "CerberusWrath",
+      "EreshkigalMantle",
+      "OsirisAnkh",
+      "TartarusSeed"
+    ],
+    "inherited_effects": [
+      "EreshkigalMantle_SoulGuard",
+      "EreshkigalMantle_HealOnKill",
+      "CerberusWrath_Companions",
+      "HadesRing_Minions",
+      "HadesRing_SummonDamage",
+      "HadesRing_KillShot",
+      "AnubisMask_Companions",
+      "AnubisMask_SoulGuard",
+      "OsirisAnkh_Companions",
+      "OsirisAnkh_DamageResistance",
+      "TartarusSeed_CapturedLegion",
+      "OsirisAnkh_BarrierPool"
+    ]
+  },
+  {
+    "number": 115,
+    "id": "WarAuthority",
+    "name": "Autoridade da Guerra",
+    "category": "Autoridades Divinas",
+    "planned_effects": [
+      "Seis acertos carregam um combo divino que libera três golpes espectrais; combos concedem velocidade Melee."
+    ],
+    "progression": "Pós-Moon Lord; Centelha Ascendida",
+    "recipe": "Estandarte de Ares + Mãos de Kali + Presa de Fenrir + Peitoral de Guan Yu + Elmo de Cuchulainn + Cinturão de Thor + Insígnia de Lugh + 10 Barras de Luminita + 20 Fragmentos Solares + Centelha estágio 7 (não consumida); Ancient Manipulator",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "WarAuthority_AuthoritySynergy"
+    ],
+    "catalog_number": 115,
+    "texture": "MythicRelicsTerraria/Assets/Relics/WarAuthority",
+    "inherited_relics": [
+      "AresBanner",
+      "KaliHands",
+      "FenrirFang",
+      "GuanYuBreastplate",
+      "CuchulainnHelm",
+      "ThorBelt",
+      "LughInsignia"
+    ],
+    "inherited_effects": [
+      "GuanYuBreastplate_Block",
+      "GuanYuBreastplate_CounterPower",
+      "GuanYuBreastplate_ReactiveShot",
+      "FenrirFang_MeleeDamage",
+      "FenrirFang_DebuffHit",
+      "FenrirFang_HitShot",
+      "KaliHands_MeleeSpeed",
+      "KaliHands_ComboPower",
+      "KaliHands_HitShot",
+      "CuchulainnHelm_LowLifeFrenzy",
+      "AresBanner_CrowdPower",
+      "AresBanner_KillPower",
+      "ThorBelt_CritShot",
+      "LughInsignia_ComboPower",
+      "LughInsignia_Crit",
+      "LughInsignia_ArmorPenetration",
+      "LughInsignia_HitShot"
+    ]
+  },
+  {
+    "number": 116,
+    "id": "CreationAuthority",
+    "name": "Autoridade da Criação",
+    "category": "Autoridades Divinas",
+    "planned_effects": [
+      "Forja superior: mineração mais rápida, +2 de alcance, desconto adicional de reforja e inscrições, economia de fabricação e mais minérios."
+    ],
+    "progression": "Pós-Moon Lord; Centelha Ascendida",
+    "recipe": "Bracelete de Brokk + Bracelete de Sindri + Luvas de Hefesto + Selo de Seshat + Olhos Dourados Flamejantes de Sun Wukong + 10 Barras de Luminita + 20 Fragmentos Solares + Centelha estágio 7 (não consumida); Ancient Manipulator",
+    "internal_interface": "Mineração Divina, Escrituras Divinas, Forja Celestial",
+    "interface_status": "Interfaces herdadas",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "CreationAuthority_AuthoritySynergy"
+    ],
+    "catalog_number": 116,
+    "texture": "MythicRelicsTerraria/Assets/Relics/CreationAuthority",
+    "inherited_relics": [
+      "BrokkBracelet",
+      "SindriBracelet",
+      "HephaestusGloves",
+      "SeshatSeal",
+      "FlamingGoldenEyes"
+    ],
+    "inherited_effects": [
+      "BrokkBracelet_MiningSpeed",
+      "BrokkBracelet_Reach",
+      "SindriBracelet_TreasureSight",
+      "SindriBracelet_OreBonus",
+      "HephaestusGloves_ReforgeDiscount",
+      "HephaestusGloves_AmmoEconomy",
+      "FlamingGoldenEyes_ReforgeDiscount",
+      "SeshatSeal_PrefixPower",
+      "SeshatSeal_ReforgeDiscount",
+      "BrokkBracelet_AreaMining",
+      "HephaestusGloves_ConsumeEconomy",
+      "HephaestusGloves_CraftEconomy",
+      "FlamingGoldenEyes_ControlledReforge",
+      "SeshatSeal_Inscription"
+    ]
+  },
+  {
+    "number": 117,
+    "id": "FortuneAuthority",
+    "name": "Autoridade da Fortuna",
+    "category": "Autoridades Divinas",
+    "planned_effects": [
+      "Prosperidade divina: +0,25 Luck, mais 15% de moedas e mais 10% de chance de recursos e capturas extras elegíveis."
+    ],
+    "progression": "Pós-Moon Lord; Centelha Ascendida",
+    "recipe": "Coroa de Midas + Colar de Freya + Lótus de Lakshmi + Manto de Inari + 10 Barras de Luminita + 20 Fragmentos do Vórtice + Centelha estágio 7 (não consumida); Ancient Manipulator",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "FortuneAuthority_AuthoritySynergy"
+    ],
+    "catalog_number": 117,
+    "texture": "MythicRelicsTerraria/Assets/Relics/FortuneAuthority",
+    "inherited_relics": [
+      "MidasCrown",
+      "FreyaNecklace",
+      "LakshmiLotus",
+      "InariMantle"
+    ],
+    "inherited_effects": [
+      "MidasCrown_CoinValue",
+      "MidasCrown_DebuffHit",
+      "FreyaNecklace_Discount",
+      "FreyaNecklace_FishingPower",
+      "LakshmiLotus_Luck",
+      "LakshmiLotus_OreBonus",
+      "InariMantle_Collector",
+      "InariMantle_HerbHarvest",
+      "FreyaNecklace_FishingBonus",
+      "LakshmiLotus_ResourceLuck"
+    ]
+  },
+  {
+    "number": 118,
+    "id": "NatureAuthority",
+    "name": "Autoridade da Natureza",
+    "category": "Autoridades Divinas",
+    "planned_effects": [
+      "Santuário natural: +50 de vida, regeneração, crescimento de até três ervas e raízes que enfraquecem inimigos próximos."
+    ],
+    "progression": "Pós-Moon Lord; Centelha Ascendida",
+    "recipe": "Anel de Deméter + Semente de Lono + Fonte de Kāne + Pedra de Nuwa + 10 Barras de Luminita + 20 Fragmentos de Poeira Estelar + Centelha estágio 7 (não consumida); Ancient Manipulator",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "NatureAuthority_AuthoritySynergy"
+    ],
+    "catalog_number": 118,
+    "texture": "MythicRelicsTerraria/Assets/Relics/NatureAuthority",
+    "inherited_relics": [
+      "DemeterRing",
+      "LonoSeed",
+      "KaneSpring",
+      "NuwaStone"
+    ],
+    "inherited_effects": [
+      "DemeterRing_HerbHarvest",
+      "LonoSeed_CropHealing",
+      "LonoSeed_HealAura",
+      "NuwaStone_RestWard",
+      "NuwaStone_RestRegeneration",
+      "NuwaStone_FireImmunity",
+      "KaneSpring_HealAura",
+      "KaneSpring_ManaAura",
+      "DemeterRing_HerbYield",
+      "DemeterRing_HerbGrowth",
+      "LonoSeed_CropProvision",
+      "NuwaStone_BarrierPool",
+      "NuwaStone_ElementResistance"
+    ]
+  },
+  {
+    "number": 119,
+    "id": "MagicAuthority",
+    "name": "Autoridade da Magia",
+    "category": "Autoridades Divinas",
+    "planned_effects": [
+      "Três orbes especializados alternam fogo, gelo e eletricidade; +80 de mana máxima."
+    ],
+    "progression": "Pós-Moon Lord; Centelha Ascendida",
+    "recipe": "Túnica de Merlin + Selo de Enki + Monóculo de Thoth + Nêmesis da Esfinge + Lanterna de Hécate + 10 Barras de Luminita + 20 Fragmentos da Nebulosa + Centelha estágio 7 (não consumida); Ancient Manipulator",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "MagicAuthority_AuthoritySynergy"
+    ],
+    "catalog_number": 119,
+    "texture": "MythicRelicsTerraria/Assets/Relics/MagicAuthority",
+    "inherited_relics": [
+      "MerlinRobe",
+      "EnkiSeal",
+      "ThothMonocle",
+      "SphinxNemesis",
+      "HecateLantern"
+    ],
+    "inherited_effects": [
+      "MerlinMana",
+      "MerlinDamage",
+      "MerlinEconomy",
+      "ThothMonocle_Information",
+      "ThothMonocle_BuffDuration",
+      "SphinxNemesis_DiversityWard",
+      "SphinxNemesis_ReactiveShot",
+      "EnkiSeal_ManaRegen",
+      "EnkiSeal_TemporalRate",
+      "EnkiSeal_ManaRecoveryShot",
+      "HecateLantern_Companions",
+      "HecateLantern_DamageResistance",
+      "HecateLantern_HealAura",
+      "ThothMonocle_EnemyAnalysis",
+      "SphinxNemesis_RuneBarrier",
+      "MerlinRobe_PeriodicShot",
+      "HecateLantern_CompanionSupport"
+    ]
+  },
+  {
+    "number": 120,
+    "id": "CelestialAuthority",
+    "name": "Autoridade Celestial",
+    "category": "Autoridades Divinas",
+    "planned_effects": [
+      "Mobilidade celestial: aceleração e velocidade adicionais, defesa aérea e rajadas de seis penas durante voo."
+    ],
+    "progression": "Pós-Moon Lord; Centelha Ascendida",
+    "recipe": "Botas de Hermes + Asas Reforçadas de Ícaro + Pegadas de Sleipnir + Rodas de Vento e Fogo de Nezha + Colar de Quetzalcóatl + 10 Barras de Luminita + 20 Fragmentos do Vórtice + Centelha estágio 7 (não consumida); Ancient Manipulator",
+    "internal_interface": "Correio dos Deuses",
+    "interface_status": "Interfaces herdadas",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "CelestialAuthority_AuthoritySynergy"
+    ],
+    "catalog_number": 120,
+    "texture": "MythicRelicsTerraria/Assets/Relics/CelestialAuthority",
+    "inherited_relics": [
+      "HermesBoots",
+      "ReinforcedIcarusWings",
+      "SleipnirFootsteps",
+      "NezhaWheels",
+      "QuetzalcoatlNecklace"
+    ],
+    "inherited_effects": [
+      "HermesMovement",
+      "HermesRunning",
+      "HermesAcceleration",
+      "HermesTerrain",
+      "SleipnirFootsteps_ExtraJumps",
+      "SleipnirFootsteps_AirSpeed",
+      "SleipnirFootsteps_JumpBoost",
+      "SleipnirFootsteps_WallSlide",
+      "SleipnirFootsteps_FallImmunity",
+      "SleipnirFootsteps_LandingShot",
+      "NezhaWheels_MoveSpeed",
+      "NezhaWheels_RunShot",
+      "NezhaWheels_FlyShot",
+      "NezhaWheels_LandingShot",
+      "NezhaWheels_FireImmunity",
+      "ReinforcedIcarusWings_InfiniteWings",
+      "ReinforcedIcarusWings_AirSpeed",
+      "ReinforcedIcarusWings_JumpBoost",
+      "ReinforcedIcarusWings_FallImmunity",
+      "ReinforcedIcarusWings_FlyShot",
+      "ReinforcedIcarusWings_Reflect",
+      "QuetzalcoatlNecklace_HitShot",
+      "QuetzalcoatlNecklace_PeriodicShot",
+      "HermesBoots_SharedStorage",
+      "NezhaWheels_FlameTrail",
+      "ReinforcedIcarusWings_VerticalFlight"
+    ]
+  },
+  {
+    "number": 121,
+    "id": "IllusionAuthority",
+    "name": "Autoridade das Ilusões",
+    "category": "Autoridades Divinas",
+    "planned_effects": [
+      "Metamorfose fortalecida, menor aggro e três ecos ilusórios de ataques elegíveis, sem recursão."
+    ],
+    "progression": "Pós-Moon Lord; Centelha Ascendida",
+    "recipe": "Coroa de Loki + Espelho Fumegante de Tezcatlipoca + Faixa de Sun Wukong + Pergaminho dos Kitsune + 10 Barras de Luminita + 20 Fragmentos da Nebulosa + Centelha estágio 7 (não consumida); Ancient Manipulator",
+    "internal_interface": "Bestiário da Metamorfose",
+    "interface_status": "Interfaces herdadas",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "IllusionAuthority_AuthoritySynergy"
+    ],
+    "catalog_number": 121,
+    "texture": "MythicRelicsTerraria/Assets/Relics/IllusionAuthority",
+    "inherited_relics": [
+      "LokiCrown",
+      "TezcatlipocaMirror",
+      "WukongSash",
+      "KitsuneScroll"
+    ],
+    "inherited_effects": [
+      "WukongSash_MeleeSize",
+      "WukongSash_MeleeSpeed",
+      "WukongSash_MoveSpeed",
+      "WukongSash_HitShot",
+      "TezcatlipocaMirror_Dodge",
+      "TezcatlipocaMirror_HitShot",
+      "KitsuneScroll_Companions",
+      "KitsuneScroll_DebuffHit",
+      "LokiCrown_Morph",
+      "KitsuneScroll_FoxEvolution"
+    ]
+  },
+  {
+    "number": 122,
+    "id": "EternityAuthority",
+    "name": "Autoridade da Eternidade",
+    "category": "Autoridades Divinas",
+    "planned_effects": [
+      "Acelera apenas recargas ofensivas elegíveis e impede uma morte recuperando 25% da vida; recarga de 300 s, compartilhando o bloqueio de salvamento do mesmo golpe."
+    ],
+    "progression": "Pós-Moon Lord; Centelha Ascendida",
+    "recipe": "Anel de Cronos + Anel de Ouroboros + Pena da Fênix + Escaravelho de Khepri + Ampulheta de Kairós + 10 Barras de Luminita + 20 Fragmentos de Poeira Estelar + Centelha estágio 7 (não consumida); Ancient Manipulator",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "EternityAuthority_AuthoritySynergy"
+    ],
+    "catalog_number": 122,
+    "texture": "MythicRelicsTerraria/Assets/Relics/EternityAuthority",
+    "inherited_relics": [
+      "CronosRing",
+      "OuroborosRing",
+      "PhoenixFeather",
+      "KhepriScarab",
+      "KairosHourglass"
+    ],
+    "inherited_effects": [
+      "PhoenixRebirth",
+      "KhepriScarab_Companions",
+      "KhepriScarab_Dodge",
+      "OuroborosRing_TemporalRate",
+      "CronosRing_SlowProjectiles",
+      "CronosRing_HitShot",
+      "KairosHourglass_TemporalRate",
+      "PhoenixFeather_ResurrectionBlast",
+      "KhepriScarab_EmergencyWard",
+      "OuroborosRing_ResetChance",
+      "KairosHourglass_TemporalCharge"
+    ]
+  },
+  {
+    "number": 123,
+    "id": "LifeAuthority",
+    "name": "Autoridade da Vida",
+    "category": "Autoridades Divinas",
+    "planned_effects": [
+      "Aura vital recupera vida e purifica aliados próximos a cada 2 s, com regeneração adicional do portador."
+    ],
+    "progression": "Pós-Moon Lord; Centelha Ascendida",
+    "recipe": "Lágrima de Ísis + Anel de Brigid + Cornucópia de Amalteia + Concha de Vishnu + Joia de Sekhmet + 10 Barras de Luminita + 20 Fragmentos de Poeira Estelar + Centelha estágio 7 (não consumida); Ancient Manipulator",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "LifeAuthority_AuthoritySynergy"
+    ],
+    "catalog_number": 123,
+    "texture": "MythicRelicsTerraria/Assets/Relics/LifeAuthority",
+    "inherited_relics": [
+      "IsisTear",
+      "BrigidRing",
+      "AmaltheiaCornucopia",
+      "VishnuConch",
+      "SekhmetJewel"
+    ],
+    "inherited_effects": [
+      "IsisTear_HealBoost",
+      "IsisTear_LifeRegen",
+      "IsisTear_Purify",
+      "VishnuConch_DamageResistance",
+      "VishnuConch_HealAura",
+      "SekhmetJewel_LifeSteal",
+      "SekhmetJewel_HitShot",
+      "SekhmetJewel_HealOnKill",
+      "BrigidRing_HealBoost",
+      "BrigidRing_HealingPower",
+      "BrigidRing_PeriodicShot",
+      "AmaltheiaCornucopia_Provision",
+      "VishnuConch_AllyWard"
+    ]
+  },
+  {
+    "number": 124,
+    "id": "DestructionAuthority",
+    "name": "Autoridade da Destruição",
+    "category": "Autoridades Divinas",
+    "planned_effects": [
+      "Ataques no chão provocam cinco espinhos sísmicos e três projéteis vulcânicos; não destrói blocos do mundo."
+    ],
+    "progression": "Pós-Moon Lord; Centelha Ascendida",
+    "recipe": "Cinzas de Shiva + Coração de Pele + Coração de Tlaltecuhtli + Couraça de Hércules + 10 Barras de Luminita + 20 Fragmentos Solares + Centelha estágio 7 (não consumida); Ancient Manipulator",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "DestructionAuthority_AuthoritySynergy"
+    ],
+    "catalog_number": 124,
+    "texture": "MythicRelicsTerraria/Assets/Relics/DestructionAuthority",
+    "inherited_relics": [
+      "ShivaAshes",
+      "PeleHeart",
+      "TlaltecuhtliHeart",
+      "HerculesCuirass"
+    ],
+    "inherited_effects": [
+      "HerculesDefense",
+      "HerculesKnockback",
+      "HerculesContactResistance",
+      "TlaltecuhtliHeart_LandingShot",
+      "TlaltecuhtliHeart_HitShot",
+      "ShivaAshes_DelayedBlast",
+      "ShivaAshes_KillShot",
+      "PeleHeart_LavaImmunity",
+      "PeleHeart_FireImmunity",
+      "PeleHeart_LandingShot",
+      "PeleHeart_PeriodicShot",
+      "HerculesCuirass_HitShot",
+      "ShivaAshes_ChainBlast"
+    ]
+  },
+  {
+    "number": 125,
+    "id": "ImmortalityAuthority",
+    "name": "Autoridade da Imortalidade",
+    "category": "Autoridades Divinas",
+    "planned_effects": [
+      "Camadas coordenadas: +12 defesa; bloqueia um golpe forte elegível a cada 15 s e contra-ataca com estrelas. Proteções não gastam recursos duas vezes no mesmo golpe."
+    ],
+    "progression": "Pós-Moon Lord; Centelha Ascendida",
+    "recipe": "Escudo do Imortal Baldur + Égide de Atena + Coração de Gigante + Amuleto de Ishtar + 10 Barras de Luminita + 20 Fragmentos Solares + Centelha estágio 7 (não consumida); Ancient Manipulator",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "ImmortalityAuthority_AuthoritySynergy"
+    ],
+    "catalog_number": 125,
+    "texture": "MythicRelicsTerraria/Assets/Relics/ImmortalityAuthority",
+    "inherited_relics": [
+      "BaldurShield",
+      "AthenaAegis",
+      "GiantHeart",
+      "IshtarAmulet"
+    ],
+    "inherited_effects": [
+      "GiantLife",
+      "GiantDefense",
+      "GiantKnockback",
+      "GiantBarrier",
+      "BaldurDefense",
+      "BaldurResistance",
+      "AthenaAegis_Block",
+      "AthenaAegis_Reflect",
+      "AthenaAegis_CounterPower",
+      "IshtarAmulet_ReactiveShot",
+      "IshtarAmulet_RestWard",
+      "IshtarAmulet_BarrierPool",
+      "BaldurShield_HeavyGuard",
+      "BaldurShield_DebuffResistance"
+    ]
+  },
+  {
+    "number": 126,
+    "id": "ArsenalAuthority",
+    "name": "Autoridade do Arsenal",
+    "category": "Autoridades Divinas",
+    "planned_effects": [
+      "Arsenal de 40 armas e salvas coordenadas de três portais; preserva armas armazenadas e consome mana/munição normalmente."
+    ],
+    "progression": "Pós-Moon Lord; Centelha Ascendida",
+    "recipe": "Cinto de Gilgamesh + Bracelete de Maui + Olho de Argos + 10 Barras de Luminita + 20 Fragmentos do Vórtice + Centelha estágio 7 (não consumida); Ancient Manipulator",
+    "internal_interface": "Arsenal da Babilônia",
+    "interface_status": "Interfaces herdadas",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "ArsenalAuthority_AuthoritySynergy"
+    ],
+    "catalog_number": 126,
+    "texture": "MythicRelicsTerraria/Assets/Relics/ArsenalAuthority",
+    "inherited_relics": [
+      "GilgameshBelt",
+      "MauiBracelet",
+      "ArgosEye"
+    ],
+    "inherited_effects": [
+      "MauiBracelet_Pull",
+      "MauiBracelet_ArmorPenetration",
+      "MauiBracelet_HitShot",
+      "GilgameshBelt_ArsenalEcho",
+      "ArgosEye_Companions",
+      "MauiBracelet_HeavyTarget"
+    ]
+  },
+  {
+    "number": 127,
+    "id": "KnowledgeAuthority",
+    "name": "Autoridade do Conhecimento",
+    "category": "Autoridades Divinas",
+    "planned_effects": [
+      "Detecção e informações universais, +10 penetração e análise periódica que expõe inimigos próximos."
+    ],
+    "progression": "Pós-Moon Lord; Centelha Ascendida",
+    "recipe": "Olho de Heimdall + Olho de Hórus + Visão de Odin + 10 Barras de Luminita + 20 Fragmentos da Nebulosa + Centelha estágio 7 (não consumida); Ancient Manipulator",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "KnowledgeAuthority_AuthoritySynergy"
+    ],
+    "catalog_number": 127,
+    "texture": "MythicRelicsTerraria/Assets/Relics/KnowledgeAuthority",
+    "inherited_relics": [
+      "HeimdallEye",
+      "HorusEye",
+      "OdinVision"
+    ],
+    "inherited_effects": [
+      "HeimdallEye_CreatureSight",
+      "HorusEye_TreasureSight",
+      "HorusEye_TrapSight",
+      "OdinVision_ExposeMark",
+      "HeimdallEye_EnemyAnalysis",
+      "OdinVision_EnemyAnalysis"
+    ]
+  },
+  {
+    "number": 128,
+    "id": "DivineSpark",
+    "name": "Centelha Divina",
+    "category": "Progression",
+    "planned_effects": [
+      "Eight persistent stages; reusable fusion catalyst."
+    ],
+    "progression": "Oito estágios pelo progresso dos chefes do mundo, preservados no item",
+    "recipe": "5 Fallen Stars + 5 Gold Bars + Life Crystal + Mana Crystal; Anvil; também drop de King Slime e Eye of Cthulhu",
+    "internal_interface": null,
+    "interface_status": "Menu global",
+    "implementation_status": "Efeitos de runtime implementados; adaptações e limites em KNOWN_ISSUES.md",
+    "runtime_effects": [
+      "DivineSpark_SparkEvolution"
+    ],
+    "catalog_number": 128,
+    "texture": "MythicRelicsTerraria/Assets/Relics/DivineSpark"
   }
 ]

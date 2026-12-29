@@ -80,6 +80,7 @@ def main():
         path = ROOT / "MythicRelicsTerraria/Localization" / (culture + ".hjson")
         data = load_locale(path); mod = data["Mods"]["MythicRelicsTerraria"]
         for row in rows:
+            if row["number"] >= 110: continue
             descriptions = []
             for rule in row["rules"]:
                 title, template = base.TEXT[rule["kind"]][index]; value = rule["value"]
@@ -98,6 +99,8 @@ def main():
         mod["UI"]["InscriptionLevel"] = ("Inscrição de Seshat +{0}", "Seshat inscription +{0}")[index]
         mod["UI"]["EnemyAnalysis"] = ("{0} · Vida {1}/{2} · Defesa {3} · {4} blocos", "{0} · Life {1}/{2} · Defense {3} · {4} tiles")[index]
         path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    from localize_fusions import main as localize_new_fusions
+    localize_new_fusions()
     print("WORKBENCH_LOCALIZATION_OK pt-BR/en-US")
 
 if __name__ == "__main__": main()

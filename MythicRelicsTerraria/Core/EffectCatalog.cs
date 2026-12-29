@@ -116,7 +116,26 @@ public enum RelicId
     Ananta,
     TsukumogamiArmor,
     TsukumogamiSword,
-    TritonTrident
+    TritonTrident,
+    TempestAuthority,
+    OceanAuthority,
+    SolarAuthority,
+    LunarAuthority,
+    DeathAuthority,
+    WarAuthority,
+    CreationAuthority,
+    FortuneAuthority,
+    NatureAuthority,
+    MagicAuthority,
+    CelestialAuthority,
+    IllusionAuthority,
+    EternityAuthority,
+    LifeAuthority,
+    DestructionAuthority,
+    ImmortalityAuthority,
+    ArsenalAuthority,
+    KnowledgeAuthority,
+    DivineSpark
 }
 public enum EffectId
 {
@@ -398,7 +417,26 @@ public enum EffectId
     PandoraBox_PandoraVariant,
     KairosHourglass_TemporalCharge,
     TsukumogamiArmor_ArmorAssimilation,
-    TsukumogamiSword_WeaponAssimilation
+    TsukumogamiSword_WeaponAssimilation,
+    TempestAuthority_AuthoritySynergy,
+    OceanAuthority_AuthoritySynergy,
+    SolarAuthority_AuthoritySynergy,
+    LunarAuthority_AuthoritySynergy,
+    DeathAuthority_AuthoritySynergy,
+    WarAuthority_AuthoritySynergy,
+    CreationAuthority_AuthoritySynergy,
+    FortuneAuthority_AuthoritySynergy,
+    NatureAuthority_AuthoritySynergy,
+    MagicAuthority_AuthoritySynergy,
+    CelestialAuthority_AuthoritySynergy,
+    IllusionAuthority_AuthoritySynergy,
+    EternityAuthority_AuthoritySynergy,
+    LifeAuthority_AuthoritySynergy,
+    DestructionAuthority_AuthoritySynergy,
+    ImmortalityAuthority_AuthoritySynergy,
+    ArsenalAuthority_AuthoritySynergy,
+    KnowledgeAuthority_AuthoritySynergy,
+    DivineSpark_SparkEvolution
 }
 
 public sealed record EffectDefinition(EffectId Id, string Key, RelicId Relic, string Category, string Trigger);
@@ -482,7 +520,8 @@ public sealed class EquippedEffects
     public void Reset() { Mask = 0; Array.Clear(origins, 0, origins.Length); }
     public void Equip(RelicId source)
     {
-        foreach (EffectId effect in EffectCatalog.ByRelic[source]) Add(effect, source);
+        foreach (RelicId provided in FusionCatalog.SourcesFor(source))
+            foreach (EffectId effect in EffectCatalog.ByRelic[provided]) Add(effect, source);
     }
     // A fusion can register an inherited effect with its own source; application still happens once.
     public void Add(EffectId effect, RelicId source)

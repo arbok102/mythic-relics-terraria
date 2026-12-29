@@ -41,9 +41,9 @@ def main():
         mod = data["Mods"]["MythicRelicsTerraria"]
         if culture == "pt-BR":
             for row in entries:
-                if row["status"] == "active": mod["Items"][row["key"]]["DisplayName"] = row["name_pt"]
+                if row["status"] == "active": mod["Items"].setdefault(row["key"], {})["DisplayName"] = row["name_pt"]
         mod["UI"]["CatalogNumber"] = "Catálogo de relíquias nº {0}" if culture == "pt-BR" else "Relic catalog no. {0}"
         path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    print("ART_CATALOG_OK 128 images; 109 active; 19 reserved; gameplay numbers unchanged")
+    print("ART_CATALOG_OK 128 images; 128 active; gameplay numbers preserved")
 
 if __name__ == "__main__": main()

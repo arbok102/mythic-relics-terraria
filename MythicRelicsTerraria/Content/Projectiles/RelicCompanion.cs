@@ -34,7 +34,7 @@ public sealed class RelicCompanion : ModProjectile
         var state = owner.GetModPlayer<ExpandedRelicPlayer>();
         if (rule.Kind == PassiveKind.CapturedLegion && state.OwnerReady)
         {
-            int selected = global::MythicRelicsTerraria.Systems.RelicWorkbenchSystem.SelectedCreature(global::MythicRelicsTerraria.Systems.RelicWorkbenchSystem.Instance.For(owner), (int)Projectile.ai[1]);
+            int selected = global::MythicRelicsTerraria.Systems.RelicWorkbenchSystem.SelectedCreature(global::MythicRelicsTerraria.Systems.RelicWorkbenchSystem.Instance.For(owner), (int)Projectile.ai[1], owner.GetModPlayer<AuthorityPlayer>().CombatLegionSlots);
             if (selected == 0) { Projectile.Kill(); return; }
             if (Projectile.ai[2] != selected) { Projectile.ai[2] = selected; Projectile.netUpdate = true; }
         }

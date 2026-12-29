@@ -24,14 +24,17 @@ public sealed class CatalogRelic : RelicAccessory
     {
         Item.width = 28; Item.height = 28; Item.accessory = true; Item.maxStack = 1;
         Item.rare = Math.Min(ItemRarityID.Red, ItemRarityID.Blue + Definition.Tier);
-        Item.value = Item.buyPrice(gold: 2 + Definition.Tier * 2);
+        Item.value = Item.buyPrice(gold: FusionCatalog.IsFusion(relic) ? 80 : 2 + Definition.Tier * 2);
+        if (FusionCatalog.IsFusion(relic)) Item.rare = ItemRarityID.Red;
     }
     public override void UpdateAccessory(Player player, bool hideVisual) => player.GetModPlayer<RelicPlayer>().Equip(relic);
-    public override bool CanRightClick() => relic is RelicId.LokiCrown or RelicId.DioscuriBond || RelicWorkbenchSystem.TryKind(relic, out _);
+    public override bool CanRightClick() => RelicInterfaces.For(relic).Length > 0;
     public override bool ConsumeItem(Player player) => false;
     public override void RightClick(Player player) => RelicInteractionSystem.Open(player, relic);
     public override void AddRecipes()
     {
+        if (FusionCatalog.ById.TryGetValue(relic, out var fusion)) { FusionRecipes.AddAuthorityRecipe(this, fusion); return; }
+        if (relic == RelicId.DivineSpark) { FusionRecipes.AddSparkRecipe(this); return; }
         Recipe recipe = CreateRecipe();
         int tier = Definition.Tier;
         switch (tier)

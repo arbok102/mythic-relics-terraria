@@ -17,12 +17,15 @@ public sealed class RelicConfig : ModConfig
     [DefaultValue(true)] public bool PhoenixEnabled = true;
     [DefaultValue(true)] public bool BaldurEnabled = true;
     [DefaultValue(true)] public bool CatalogRelicsEnabled = true;
+    [DefaultValue(true)] public bool AuthoritiesEnabled = true;
+    [DefaultValue(true)] public bool DivineSparkEnabled = true;
     public List<string> DisabledRelics = new();
     public List<string> DisabledEffects = new();
 
-    public bool Allows(EffectDefinition effect)
+    public bool Allows(EffectDefinition effect) => AllowsRelic(effect.Relic) && (DisabledEffects == null || !DisabledEffects.Contains(effect.Key));
+    public bool AllowsRelic(RelicId relic)
     {
-        bool enabled = effect.Relic switch
+        bool enabled = relic switch
         {
             RelicId.GiantHeart => GiantHeartEnabled,
             RelicId.HermesBoots => HermesEnabled,
@@ -33,7 +36,7 @@ public sealed class RelicConfig : ModConfig
             RelicId.BaldurShield => BaldurEnabled,
             _ => CatalogRelicsEnabled
         };
-        return enabled && (DisabledRelics == null || !DisabledRelics.Contains(effect.Relic.ToString())) &&
-            (DisabledEffects == null || !DisabledEffects.Contains(effect.Key));
+        return enabled && (!FusionCatalog.IsFusion(relic) || AuthoritiesEnabled) && (relic != RelicId.DivineSpark || DivineSparkEnabled) &&
+            (DisabledRelics == null || !DisabledRelics.Contains(relic.ToString()));
     }
 }

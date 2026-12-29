@@ -108,22 +108,22 @@ number	key	name_pt	status
 107	TsukumogamiArmor	Armadura Tsukumogami	active
 108	TsukumogamiSword	Espada Tsukumogami	active
 109	TritonTrident	Tridente de Tritão	active
-110	TempestAuthority	Autoridade da Tempestade	planned-fusion
-111	OceanAuthority	Autoridade do Oceano	planned-fusion
-112	SolarAuthority	Autoridade Solar	planned-fusion
-113	LunarAuthority	Autoridade Lunar	planned-fusion
-114	DeathAuthority	Autoridade da Morte	planned-fusion
-115	WarAuthority	Autoridade da Guerra	planned-fusion
-116	CreationAuthority	Autoridade da Criação	planned-fusion
-117	FortuneAuthority	Autoridade da Fortuna	planned-fusion
-118	NatureAuthority	Autoridade da Natureza	planned-fusion
-119	MagicAuthority	Autoridade da Magia	planned-fusion
-120	CelestialAuthority	Autoridade Celestial	planned-fusion
-121	IllusionAuthority	Autoridade das Ilusões	planned-fusion
-122	EternityAuthority	Autoridade da Eternidade	planned-fusion
-123	LifeAuthority	Autoridade da Vida	planned-fusion
-124	DestructionAuthority	Autoridade da Destruição	planned-fusion
-125	ImmortalityAuthority	Autoridade da Imortalidade	planned-fusion
-126	ArsenalAuthority	Autoridade do Arsenal	planned-fusion
-127	KnowledgeAuthority	Autoridade do Conhecimento	planned-fusion
-128	DivineSpark	Centelha Divina	reserved-progression
+110	TempestAuthority	Autoridade da Tempestade	active
+111	OceanAuthority	Autoridade do Oceano	active
+112	SolarAuthority	Autoridade Solar	active
+113	LunarAuthority	Autoridade Lunar	active
+114	DeathAuthority	Autoridade da Morte	active
+115	WarAuthority	Autoridade da Guerra	active
+116	CreationAuthority	Autoridade da Criação	active
+117	FortuneAuthority	Autoridade da Fortuna	active
+118	NatureAuthority	Autoridade da Natureza	active
+119	MagicAuthority	Autoridade da Magia	active
+120	CelestialAuthority	Autoridade Celestial	active
+121	IllusionAuthority	Autoridade das Ilusões	active
+122	EternityAuthority	Autoridade da Eternidade	active
+123	LifeAuthority	Autoridade da Vida	active
+124	DestructionAuthority	Autoridade da Destruição	active
+125	ImmortalityAuthority	Autoridade da Imortalidade	active
+126	ArsenalAuthority	Autoridade do Arsenal	active
+127	KnowledgeAuthority	Autoridade do Conhecimento	active
+128	DivineSpark	Centelha Divina	active

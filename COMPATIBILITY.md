@@ -4,6 +4,16 @@ O mod compila contra os assemblies da instalação indicada em `TMLPath`, com TM
 net8.0 e C# 12. O repositório upstream pode estar adiante da instalação.
 Os projetos e scripts aceitam o caminho pela variável de ambiente. Não há dependências de mods de conteúdo.
 
+Na versão 0.4.0, são 128 itens e o protocolo de rede é v4: atualize clientes e servidor juntos.
+Os IDs das 109 relíquias e dos 279 efeitos anteriores foram preservados. As Autoridades usam os
+mesmos efeitos, recargas e configurações dos componentes, sem empilhá-los duas vezes. Bloquear
+uma Autoridade no servidor remove seus efeitos herdados, mantendo componentes permitidos que
+estejam equipados separadamente.
+
+A Centelha salva e sincroniza o estágio no próprio item. As fusões usam receitas nativas do tML,
+com condição de Moon Lord e catalisador ascendido no inventário, sem consumir esse catalisador.
+Cofres e memórias herdados permanecem no mesmo armazenamento por personagem e mundo.
+
 0.2.0: os 109 itens e os cinco slots extras usam APIs nativas. Houve teste de carregamento dedicado,
 registro, clonagem e serialização dos itens; isso não valida GUI, combate ou multiplayer real.
 Eros só ajusta flechas vanilla elegíveis; reflexão e Cronos usam whitelist de flechas hostis comuns.
@@ -53,4 +63,5 @@ Calamity Extra Music e suplementos musicais não são usados nesta etapa; nenhum
 | Magic Storage | Pendente |
 
 Não há modificações globais aos acessórios de outros mods, dependências obrigatórias de Fargo/Calamity/Thorium,
-Curios, menus radiais ou teclas de poderes. Projéteis, fusões e slots adicionais exigirão testes próprios.
+Curios, menus radiais ou teclas de poderes. Integração de APIs, fusões e slots adicionais foi
+verificada no servidor isolado; partidas com dois clientes e interação gráfica permanecem pendentes.

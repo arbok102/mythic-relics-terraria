@@ -28,7 +28,7 @@ public sealed class RelicEconomySystem : ModSystem
                 if (decrafting || Main.dedServ || type >= ItemLoader.ItemCount || amount < 2) return;
                 Item ingredient = ContentSamples.ItemsByType[type];
                 if (ingredient.damage > 0 || ingredient.accessory || ingredient.defense > 0 || ingredient.type >= ItemID.CopperCoin && ingredient.type <= ItemID.PlatinumCoin) return;
-                float economy = Main.LocalPlayer.GetModPlayer<ExpandedRelicPlayer>().Value(PassiveKind.CraftEconomy);
+                float economy = Main.LocalPlayer.GetModPlayer<ExpandedRelicPlayer>().Value(PassiveKind.CraftEconomy) + Main.LocalPlayer.GetModPlayer<AuthorityPlayer>().CraftEconomy;
                 int saved = 0; for (int count = 0; count < Math.Min(amount - 1, 9999); count++) if (Main.rand.NextFloat() < economy) saved++;
                 amount = Math.Max(1, amount - saved);
             });
@@ -65,7 +65,7 @@ public sealed class FishingRewards : ModPlayer
     public override void CatchFish(FishingAttempt attempt, ref int itemDrop, ref int npcSpawn, ref AdvancedPopupRequest sonar, ref Vector2 sonarPosition)
     {
         if (itemDrop <= 0 || itemDrop >= ItemLoader.ItemCount || ContentSamples.ItemsByType[itemDrop].questItem || npcSpawn > 0) return;
-        float chance = Player.GetModPlayer<ExpandedRelicPlayer>().Value(PassiveKind.FishingBonus);
+        float chance = Math.Min(.6f, Player.GetModPlayer<ExpandedRelicPlayer>().Value(PassiveKind.FishingBonus) + Player.GetModPlayer<AuthorityPlayer>().FishingBonus);
         if (chance > 0 && Main.rand.NextFloat() < chance) Player.QuickSpawnItem(Player.GetSource_Misc("MythicRelics:Fishing"), itemDrop);
     }
 }

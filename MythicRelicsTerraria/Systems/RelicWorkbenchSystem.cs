@@ -14,14 +14,14 @@ namespace MythicRelicsTerraria.Systems;
 public sealed class RelicVault
 {
     public int Revision;
-    public Item[] Items = Enumerable.Range(0, 20).Select(_ => new Item()).ToArray();
-    public bool[] Selected = Enumerable.Repeat(true, 20).ToArray();
+    public Item[] Items = Enumerable.Range(0, 40).Select(_ => new Item()).ToArray();
+    public bool[] Selected = Enumerable.Repeat(true, 40).ToArray();
     public List<TagCompound> ArmorTraits = new(), WeaponTraits = new();
     public HashSet<int> ActiveArmor = new(), ActiveWeapons = new();
     public int MiningWidth = 3, MiningHeight = 3, VeinLimit = 40, ArsenalMode;
     public bool Veins, AreaMining = true;
-    public int[] Legion = new int[5];
-    public string[] LegionNames = new string[5];
+    public int[] Legion = new int[8];
+    public string[] LegionNames = new string[8];
     public HashSet<string> Captures = new();
 }
 
@@ -45,11 +45,22 @@ public sealed class RelicWorkbenchSystem : ModSystem
         RelicWorkbench.Armor => RelicId.TsukumogamiArmor, RelicWorkbench.Weapon => RelicId.TsukumogamiSword,
         RelicWorkbench.Legion => RelicId.TartarusSeed, _ => RelicId.BrokkBracelet
     };
-    public static int SelectedCreature(RelicVault vault, int index)
+    public static int SelectedCreature(RelicVault vault, int index, int slots = 5)
     {
-        foreach (int type in vault.Legion) if (type > 0 && index-- == 0) return type;
+        foreach (int type in vault.Legion.Take(slots)) if (type > 0 && index-- == 0) return type;
         return 0;
     }
+    private static bool ExpandedCapability(Player player, RelicId authority) => RelicInteractionSystem.Owns(player, authority) &&
+        player.GetModPlayer<RelicPlayer>().Preferences.IsEnabled(AuthorityPlayer.Rule(authority).Id) && ModContent.GetInstance<RelicConfig>().Allows(EffectCatalog.Get(AuthorityPlayer.Rule(authority).Id));
+    public static int StorageCapacity(Player player, RelicWorkbench kind) => kind == RelicWorkbench.Arsenal && ExpandedCapability(player, RelicId.ArsenalAuthority) ? 40 : 20;
+    public static int VisibleStorageSlots(Player player, RelicWorkbench kind)
+    {
+        if (kind == RelicWorkbench.Hermes) return 20;
+        var items = Instance.For(player).Items; int last = Array.FindLastIndex(items, item => !item.IsAir) + 1;
+        return Math.Max(StorageCapacity(player, kind), last);
+    }
+    public static int LegionCapacity(Player player) => ExpandedCapability(player, RelicId.DeathAuthority) ? 8 : 5;
+    public static int VisibleLegionSlots(Player player) => Math.Max(LegionCapacity(player), Array.FindLastIndex(Instance.For(player).Legion, type => type > 0) + 1);
     public static bool TryKind(RelicId id, out RelicWorkbench kind)
     {
         foreach (var candidate in Enum.GetValues<RelicWorkbench>()) if (Required(candidate) == id) { kind = candidate; return true; }
@@ -87,7 +98,7 @@ public sealed class RelicWorkbenchSystem : ModSystem
         var vault = new RelicVault { Revision = Math.Clamp(tag.GetInt("revision"), 0, int.MaxValue - 1) };
         var items = tag.GetList<TagCompound>("items");
         for (int i = 0; i < Math.Min(items.Count, vault.Items.Length); i++) vault.Items[i] = ItemIO.Load(items[i]);
-        var selected = tag.GetList<bool>("selected"); for (int i = 0; i < Math.Min(selected.Count, 20); i++) vault.Selected[i] = selected[i];
+        var selected = tag.GetList<bool>("selected"); for (int i = 0; i < Math.Min(selected.Count, vault.Selected.Length); i++) vault.Selected[i] = selected[i];
         vault.ArmorTraits = tag.GetList<TagCompound>("armor").Take(128).ToList();
         vault.WeaponTraits = tag.GetList<TagCompound>("weapons").Take(128).ToList();
         vault.ActiveArmor = tag.GetList<int>("activeArmor").Where(i => i >= 0 && i < vault.ArmorTraits.Count).ToHashSet();
@@ -95,9 +106,9 @@ public sealed class RelicWorkbenchSystem : ModSystem
         vault.MiningWidth = Math.Clamp(tag.GetInt("width"), 1, 9); vault.MiningHeight = Math.Clamp(tag.GetInt("height"), 1, 9);
         vault.VeinLimit = Math.Clamp(tag.GetInt("veinLimit"), 1, 160); vault.Veins = tag.GetBool("veins");
         vault.AreaMining = !tag.ContainsKey("area") || tag.GetBool("area"); vault.ArsenalMode = Math.Clamp(tag.GetInt("mode"), 0, 4);
-        var legion = tag.GetList<int>("legion"); for (int i = 0; i < Math.Min(5, legion.Count); i++) vault.Legion[i] = Math.Clamp(legion[i], 0, NPCLoader.NPCCount - 1);
+        var legion = tag.GetList<int>("legion"); for (int i = 0; i < Math.Min(vault.Legion.Length, legion.Count); i++) vault.Legion[i] = Math.Clamp(legion[i], 0, NPCLoader.NPCCount - 1);
         var keys = tag.GetList<string>("legionKeys");
-        for (int i = 0; i < Math.Min(5, keys.Count); i++) { vault.LegionNames[i] = keys[i]; vault.Legion[i] = RelicCreatureRegistry.Resolve(keys[i]); }
+        for (int i = 0; i < Math.Min(vault.LegionNames.Length, keys.Count); i++) { vault.LegionNames[i] = keys[i]; vault.Legion[i] = RelicCreatureRegistry.Resolve(keys[i]); }
         vault.Captures = tag.GetList<string>("captures").Where(k => !string.IsNullOrWhiteSpace(k) && k.Length <= 192).Take(4096).ToHashSet();
         return vault;
     }
@@ -150,7 +161,7 @@ public sealed class RelicWorkbenchSystem : ModSystem
         {
             case WorkbenchOperation.Deposit:
                 if (c.Workbench is not (RelicWorkbench.Hermes or RelicWorkbench.Arsenal) || c.Slot >= vault.Items.Length || source == null || source.IsAir ||
-                    !Matches(source, c) || !vault.Items[c.Slot].IsAir || (c.Workbench == RelicWorkbench.Arsenal && (source.damage <= 0 || source.consumable))) return "InvalidItem";
+                    !Matches(source, c) || !vault.Items[c.Slot].IsAir || c.Slot >= StorageCapacity(player, c.Workbench) || (c.Workbench == RelicWorkbench.Arsenal && (source.damage <= 0 || source.consumable))) return "InvalidItem";
                 var saved = ItemIO.Save(source); using (var probe = new MemoryStream())
                 { TagIO.ToStream(saved, probe); if (probe.Length > 48000) return "TooLarge"; }
                 vault.Items[c.Slot] = ItemIO.Load(saved); if (!Fits(vault)) { vault.Items[c.Slot] = new(); return "TooLarge"; } source.TurnToAir(); SyncInventory(player, c.InventorySlot); return "Success";
@@ -158,7 +169,7 @@ public sealed class RelicWorkbenchSystem : ModSystem
                 if (c.Workbench is not (RelicWorkbench.Hermes or RelicWorkbench.Arsenal) || c.Slot >= vault.Items.Length || vault.Items[c.Slot].IsAir || source == null || !source.IsAir) return "InvalidItem";
                 player.inventory[c.InventorySlot] = vault.Items[c.Slot]; vault.Items[c.Slot] = new(); SyncInventory(player, c.InventorySlot); return "Success";
             case WorkbenchOperation.ToggleWeapon:
-                if (c.Workbench != RelicWorkbench.Arsenal || c.Slot >= 20) return "Denied";
+                if (c.Workbench != RelicWorkbench.Arsenal || c.Slot >= vault.Selected.Length) return "Denied";
                 vault.Selected[c.Slot] = !vault.Selected[c.Slot]; return "Success";
             case WorkbenchOperation.ConfigureArsenal:
                 if (c.Workbench != RelicWorkbench.Arsenal || c.Option > 4) return "Denied";
@@ -175,7 +186,7 @@ public sealed class RelicWorkbenchSystem : ModSystem
                 if (c.Workbench != RelicWorkbench.Seshat || source == null || source.IsAir || !Matches(source, c) || (source.damage <= 0 && source.defense <= 0 && !source.accessory)) return "InvalidItem";
                 var inscription = source.GetGlobalItem<MythicInscription>();
                 if (inscription.Level >= 10) return "Maximum";
-                if (!Pay(player, Math.Max(10000L, source.value / 2L) * (inscription.Level + 1))) return "NoMoney";
+                if (!Pay(player, UpgradeCost(player, source, inscription.Level))) return "NoMoney";
                 inscription.Level++; SyncInventory(player, c.InventorySlot); return "Success";
             case WorkbenchOperation.Assimilate:
                 if (c.Workbench is not (RelicWorkbench.Armor or RelicWorkbench.Weapon) || source == null || source.IsAir || !Matches(source, c) ||
@@ -199,7 +210,7 @@ public sealed class RelicWorkbenchSystem : ModSystem
                 if (active.Count >= 3) return "Maximum";
                 active.Add(c.Slot); return "Success";
             case WorkbenchOperation.SelectCreature:
-                if (c.Workbench != RelicWorkbench.Legion || c.Slot >= 5 || c.Option != 0 && !player.GetModPlayer<ExpandedRelicPlayer>().Captured.Contains(c.Option)) return "Denied";
+                if (c.Workbench != RelicWorkbench.Legion || c.Slot >= record.Legion.Length || c.Option != 0 && (c.Slot >= LegionCapacity(player) || !player.GetModPlayer<ExpandedRelicPlayer>().Captured.Contains(c.Option))) return "Denied";
                 record.Legion[c.Slot] = c.Option; record.LegionNames[c.Slot] = RelicCreatureRegistry.Key(c.Option); return "Success";
             case WorkbenchOperation.ConfigureMining:
                 if (c.Workbench != RelicWorkbench.Mining) return "Denied";
@@ -212,7 +223,8 @@ public sealed class RelicWorkbenchSystem : ModSystem
     private static bool Fits(RelicVault vault)
     { using var stream = new MemoryStream(); TagIO.ToStream(SaveVault(vault), stream); return stream.Length <= 1000000; }
     public static int ReforgeCost(Item item, Player player) => (int)Math.Clamp((long)(Math.Max(10000L, (long)item.value * 3) *
-        (1 - Math.Clamp(player.GetModPlayer<ExpandedRelicPlayer>().Value(PassiveKind.ReforgeDiscount), 0, .5f))), 1, int.MaxValue);
+        (1 - Math.Clamp(player.GetModPlayer<ExpandedRelicPlayer>().Value(PassiveKind.ReforgeDiscount) + player.GetModPlayer<AuthorityPlayer>().CraftDiscount, 0, .65f))), 1, int.MaxValue);
+    public static long UpgradeCost(Player player, Item item, int level) => Math.Max(1000L, (long)(Math.Max(10000L, item.value / 2L) * (Math.Clamp(level, 0, 10) + 1) * (1 - player.GetModPlayer<AuthorityPlayer>().CraftDiscount)));
     public static bool Pay(Player player, long price)
     {
         long total = 0; var spaces = new List<int>();

@@ -136,7 +136,7 @@ NOTES = {
 
 
 def main():
-    rows = json.loads((ROOT / "Documentation/catalog-runtime.json").read_text(encoding="utf-8"))
+    rows = [row for row in json.loads((ROOT / "Documentation/catalog-runtime.json").read_text(encoding="utf-8")) if row["number"] < 110]
     original = json.loads((ROOT / "Documentation/relic-catalog.json").read_text(encoding="utf-8"))
     names = {record["number"]: record["name"] for record in original}
     missing = {rule["kind"] for row in rows for rule in row["rules"]} - TEXT.keys()
@@ -188,6 +188,8 @@ def main():
         mod.setdefault("Projectiles", {})["RelicBolt"] = {"DisplayName": ("Poder de relíquia", "Relic power")[index]}
         mod["Projectiles"]["RelicCompanion"] = {"DisplayName": ("Companheiro mítico", "Mythic companion")[index]}
         path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    from localize_fusions import main as localize_new_fusions
+    localize_new_fusions()
     print(f"LOCALIZATION_OK 109 item names, {len(TEXT)} mechanics, pt-BR/en-US")
 
 

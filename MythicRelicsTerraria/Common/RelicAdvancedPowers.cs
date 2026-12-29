@@ -147,7 +147,7 @@ public sealed partial class ExpandedRelicPlayer
     internal void Arsenal(RelicRule rule, NPC target)
     {
         var vault = RelicWorkbenchSystem.Instance.For(Player);
-        var slots = Enumerable.Range(0, 20).Where(i => vault.Selected[i] && !vault.Items[i].IsAir).ToArray();
+        var slots = Enumerable.Range(0, Player.GetModPlayer<AuthorityPlayer>().CombatArsenalSlots).Where(i => vault.Selected[i] && !vault.Items[i].IsAir).ToArray();
         if (slots.Length == 0) return;
         int chosen = slots[arsenalIndex++ % slots.Length]; Item weapon = vault.Items[chosen];
         if (vault.ArsenalMode == 1 && Player.itemAnimation == 0 || vault.ArsenalMode == 2 && weapon.DamageType.CountsAsClass(DamageClass.Melee) == false || vault.ArsenalMode == 3 && !weapon.DamageType.CountsAsClass(DamageClass.Ranged) || vault.ArsenalMode == 4 && !weapon.DamageType.CountsAsClass(DamageClass.Magic)) return;

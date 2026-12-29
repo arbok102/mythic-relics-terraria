@@ -27,6 +27,8 @@ def trigger(kind):
 
 
 def category(number):
+    if number == 128: return "Progression"
+    if number >= 110: return "Authority"
     if number <= 10: return "Movement"
     if number <= 27: return "Utility"
     if number <= 42 or number in {95, 104, 105}: return "Defense"
@@ -39,14 +41,14 @@ def category(number):
 def main():
     rows = json.loads((ROOT / "Documentation/catalog-runtime.json").read_text(encoding="utf-8"))
     original = json.loads((ROOT / "Documentation/relic-catalog.json").read_text(encoding="utf-8"))
-    assert len(rows) == 109 and len({r["number"] for r in rows}) == 109
-    assert len(original) == 109
+    assert len(rows) == 128 and len({r["number"] for r in rows}) == 128
+    assert len(original) == 128
     keys = [row["id"] + "_" + rule["kind"] for row in rows for rule in row["rules"]]
     assert len(keys) == len(set(keys)), "Each rule must have a stable unique key"
     all_relic_ids = LEGACY_RELICS + [row["id"] for row in rows if row["id"] not in LEGACY_RELICS]
     stable = json.loads((ROOT / "Documentation/effect-order.json").read_text())
     all_effect_ids = stable + [key for key in keys if key not in stable]
-    assert len(all_relic_ids) == len(set(all_relic_ids)) == 109
+    assert len(all_relic_ids) == len(set(all_relic_ids)) == 128
     source = (CORE / "EffectCatalog.cs").read_text(encoding="utf-8")
     source = re.sub(r"public enum RelicId\s*\{.*?\}", "public enum RelicId\n{\n    " + ",\n    ".join(all_relic_ids) + "\n}", source, count=1, flags=re.S)
     source = re.sub(r"public enum EffectId\s*\{.*?\}", "public enum EffectId\n{\n    " + ",\n    ".join(all_effect_ids) + "\n}", source, count=1, flags=re.S)
@@ -63,7 +65,7 @@ def main():
              "    public static readonly IReadOnlyList<RelicDefinition> All = Array.AsReadOnly(new RelicDefinition[]", "    {"]
     original_legacy = {r["number"]: r["id"] for r in original if r["id"] in LEGACY_RELICS}
     by_number = {row["number"]: row for row in rows}
-    for number in range(1, 110):
+    for number in range(1, 129):
         row = by_number[number]
         lines.append(f'        new({number}, RelicId.{row["id"]}, {row["tier"]}, "{row["icon"]}", {str(row["id"] in LEGACY_RELICS).lower()}, new RelicRule[] {{')
         for rule in row["rules"]:
@@ -78,7 +80,7 @@ def main():
     rule_map = {row["id"] + "_" + rule["kind"]: (row, rule) for row in rows for rule in row["rules"]}
     for key in all_effect_ids[len(LEGACY_EFFECTS):]:
             row, rule = rule_map[key]
-            lines.append(f'        new(EffectId.{key}, "{key}", RelicId.{row["id"]}, "{category(row["number"])}", "{trigger(rule["kind"])}"),')
+            lines.append(f'        new(EffectId.{key}, "{key}", RelicId.{row["id"]}, "{category(row["number"])}", "{rule.get("trigger", trigger(rule["kind"]))}"),')
     lines += ["    };", "}"]
     (CORE / "RelicRuntimeCatalog.g.cs").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"RUNTIME_CATALOG_OK {len(all_relic_ids)} items, {len(all_effect_ids)} effect IDs, {len(kinds)} mechanics")

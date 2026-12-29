@@ -25,7 +25,7 @@ public sealed class CatalogItemHooks : GlobalItem
     }
     public override bool ReforgePrice(Item item, ref int price, ref bool canApplyDiscount)
     {
-        price = Math.Max(1, (int)(price * (1 - Math.Clamp(Main.LocalPlayer.GetModPlayer<ExpandedRelicPlayer>().Value(PassiveKind.ReforgeDiscount), 0, .5f))));
+        price = Math.Max(1, (int)(price * (1 - Math.Clamp(Main.LocalPlayer.GetModPlayer<ExpandedRelicPlayer>().Value(PassiveKind.ReforgeDiscount) + Main.LocalPlayer.GetModPlayer<AuthorityPlayer>().CraftDiscount, 0, .65f))));
         return true;
     }
     public override void OnConsumeItem(Item item, Player player)
@@ -65,7 +65,7 @@ public sealed class CatalogTileHooks : GlobalTile
             { Item.NewItem(owner.GetSource_Misc("MythicRelics:Harvest"), owner.getRect(), ItemID.Apple); CatalogUtility.Heal(owner, 5); }
         }
         float chance = Math.Clamp(state.Value(PassiveKind.OreBonus), 0, .5f);
-        chance = Math.Min(.6f, chance + state.Value(PassiveKind.ResourceLuck));
+        chance = Math.Min(.6f, chance + state.Value(PassiveKind.ResourceLuck) + owner.GetModPlayer<AuthorityPlayer>().OreBonus);
         if (chance == 0 || Main.rand.NextFloat() >= chance) return;
         int ore = type switch
         {

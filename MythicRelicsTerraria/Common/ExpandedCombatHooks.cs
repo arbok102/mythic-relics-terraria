@@ -76,14 +76,15 @@ public sealed partial class ExpandedRelicPlayer
     public override bool ConsumableDodge(Player.HurtInfo info)
     {
         if (!OwnerReady || !info.Dodgeable || info.PvP) return false;
-        if (WardDodge(info)) return true;
+        if (ProtectedThisTick) return false;
+        if (WardDodge(info)) { MarkProtection(); return true; }
         foreach (var rule in Rules)
             if (rule.Kind == PassiveKind.EmergencyWard && Relics.Enabled(rule.Id) && Player.statLife - info.Damage < Player.statLifeMax2 * rule.Value && Timers.TryStart(rule.Id, rule.Interval))
-            { Immunity(60); return true; }
+            { Immunity(60); MarkProtection(); return true; }
         foreach (var rule in Rules)
             if (rule.Kind is PassiveKind.Dodge or PassiveKind.Block && Relics.Enabled(rule.Id) && Timers.Ready(rule.Id) && Main.rand.NextFloat() < rule.Value)
             {
-                Timers.TryStart(rule.Id, rule.Interval); Immunity(30); CounterTicks = 180; return true;
+                Timers.TryStart(rule.Id, rule.Interval); Immunity(30); CounterTicks = 180; MarkProtection(); return true;
             }
         return false;
     }

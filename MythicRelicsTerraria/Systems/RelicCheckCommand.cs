@@ -84,9 +84,9 @@ public sealed class RelicCheckCommand : ModCommand
 
             var mod = ModContent.GetInstance<MythicRelicsTerraria>();
             int[] types = RelicRuntimeCatalog.All.Select(definition => mod.Find<ModItem>(definition.Key).Type).ToArray();
-            Check(types.Length == 109 && types.Distinct().Count() == 109 && types.All(type => type >= Terraria.ID.ItemID.Count), "all_109_items_registered");
-            Check(types.All(type => Main.recipe.Take(Recipe.numRecipes).Any(recipe => recipe.createItem.type == type)), "all_109_recipes_registered");
-            Check(RelicArtCatalog.All.Count == 128 && RelicArtCatalog.All.Count(art => art.Active) == 109, "all_128_art_entries_109_active");
+            Check(types.Length == 128 && types.Distinct().Count() == 128 && types.All(type => type >= Terraria.ID.ItemID.Count), "all_128_items_registered");
+            Check(types.All(type => Main.recipe.Take(Recipe.numRecipes).Any(recipe => recipe.createItem.type == type)), "all_128_recipes_registered");
+            Check(RelicArtCatalog.All.Count == 128 && RelicArtCatalog.All.Count(art => art.Active) == 128, "all_128_art_entries_128_active");
             Check(RelicArtCatalog.Get(RelicId.GiantHeart).Number == 2 && RelicRuntimeCatalog.ById[RelicId.GiantHeart].Number == 28, "art_number_does_not_change_gameplay_number");
             var packagedFiles = mod.GetFileNames().ToHashSet(StringComparer.OrdinalIgnoreCase);
             reply("MYTHIC_ASSET_FORMAT " + string.Join(", ", packagedFiles.Where(path => path.StartsWith("Assets/Relics/")).Take(3)));
@@ -112,7 +112,7 @@ public sealed class RelicCheckCommand : ModCommand
                 item.ModItem.UpdateAccessory(wearer, false); item.ModItem.UpdateAccessory(wearer, false);
                 wearerRelics.PostUpdateEquips(); wearerRelics.PostUpdateRunSpeeds();
                 Check(wearerRelics.Equipped.Mask != 0, "equip_effects_" + definition.Key);
-                Check(wearer.GetModPlayer<ExpandedRelicPlayer>().Rules.Count == definition.Rules.Length, "deduplicated_rules_" + definition.Key);
+                Check(wearer.GetModPlayer<ExpandedRelicPlayer>().Rules.Count == FusionCatalog.SourcesFor(definition.Id).SelectMany(id => RelicRuntimeCatalog.ById[id].Rules).Select(r => r.Id).Distinct().Count(), "deduplicated_rules_" + definition.Key);
             }
             var anantaWearer = new Player(); anantaWearer.armor[3] = new Item(mod.Find<ModItem>("Ananta").Type);
             Check(AnantaAccessorySlot.EnabledCount(anantaWearer) >= 1, "ananta_native_slot_activation");
@@ -143,7 +143,7 @@ public sealed class RelicCheckCommand : ModCommand
             Check(buffPlayer.buffTime[0] == 54000 && buffPlayer.buffTime[1] == 375 && buffPlayer.buffTime[2] == 300, "buff_extension_preserves_long_buffs_and_debuffs");
             buffPlayer.buffType[3] = buffPlayer.buffType[1]; buffPlayer.buffTime[3] = buffPlayer.buffTime[1]; buffPlayer.buffType[1] = 0; buffPlayer.buffTime[1] = 0;
             buffState.PostUpdateBuffs(); Check(buffPlayer.buffTime[3] == 375, "buff_slot_reordering_does_not_reextend");
-            if (Program.LaunchParameters.ContainsKey("-mythicselftest")) { CheckConsent(Check, mod); RelicWorkbenchChecks.Run(Check, mod); }
+            if (Program.LaunchParameters.ContainsKey("-mythicselftest")) { CheckConsent(Check, mod); RelicWorkbenchChecks.Run(Check, mod); AuthorityChecks.Run(Check, mod); }
             reply($"MYTHIC_CHECK_OK {checks}");
         }
         catch (Exception exception) { reply("MYTHIC_CHECK_FAIL " + exception); }

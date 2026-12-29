@@ -30,19 +30,29 @@ public sealed class RelicPlayer : ModPlayer
     public void Equip(RelicId relic)
     {
         Equipped.Equip(relic);
-        Player.GetModPlayer<ExpandedRelicPlayer>().Register(relic);
+        foreach (RelicId source in FusionCatalog.SourcesFor(relic)) Player.GetModPlayer<ExpandedRelicPlayer>().Register(source);
     }
-    public bool Enabled(EffectId effect) => Equipped.Has(effect) && Preferences.IsEnabled(effect) &&
-        ModContent.GetInstance<RelicConfig>().Allows(EffectCatalog.Get(effect));
+    public bool Enabled(EffectId effect)
+    {
+        var config = ModContent.GetInstance<RelicConfig>();
+        if (!Equipped.Has(effect) || !Preferences.IsEnabled(effect) || !config.Allows(EffectCatalog.Get(effect))) return false;
+        var origins = Equipped.Origins(effect);
+        if ((origins & EffectCatalog.SourceFlag(EffectCatalog.Get(effect).Relic)) != 0) return true;
+        foreach (var fusion in FusionCatalog.All)
+            if ((origins & EffectCatalog.SourceFlag(fusion.Id)) != 0 && config.AllowsRelic(fusion.Id)) return true;
+        return false;
+    }
     public override void ResetEffects() => Equipped.Reset();
     public override void UpdateDead() => Equipped.Reset();
     public override void PostUpdateEquips()
     {
         PassiveStats.Apply(Player, this); Player.GetModPlayer<ExpandedRelicPlayer>().ApplyEquipment();
+        Player.GetModPlayer<AuthorityPlayer>().ApplyEquipment();
     }
     public override void PostUpdateRunSpeeds()
     {
         PassiveStats.ApplyMovement(Player, this); Player.GetModPlayer<ExpandedRelicPlayer>().ApplyMovement();
+        Player.GetModPlayer<AuthorityPlayer>().ApplyMovement();
     }
 
     public override void SaveData(TagCompound tag)

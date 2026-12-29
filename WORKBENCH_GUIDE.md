@@ -17,6 +17,21 @@ e pelas preferências do personagem. Configurar não exige consumir a relíquia.
 | Armadura Tsukumogami | Selecione uma armadura, **Assimilar** e confirme o consumo. Clique nas memórias para ativar uma peça por posição. |
 | Espada Tsukumogami | Selecione uma arma, **Assimilar** e confirme o consumo. Ative até três memórias para gerar ecos em ataques. |
 
+As Autoridades Divinas herdam as interfaces dos componentes. Use o botão direito na Autoridade:
+
+| Autoridade | Interface herdada |
+|---|---|
+| Criação | Seletor entre mineração de Brokk, forja dos Olhos Dourados e inscrições de Seshat. |
+| Morte | Legião do Tártaro, ampliada para oito posições selecionadas e até 40 almas armazenadas. |
+| Celestial | Correio de Hermes, mantendo os mesmos 20 espaços compartilhados no mundo. |
+| Ilusões | Metamorfose de Loki, com as criaturas já desbloqueadas. |
+| Arsenal | Arsenal de Gilgamesh, ampliado de 20 para 40 armas. |
+
+Cofres, configurações e memórias continuam ligados ao personagem neste mundo. Consumir uma
+relíquia em uma fusão não apaga esses dados. Ao voltar ao componente original, o combate usa
+novamente os limites de 20 armas e cinco criaturas; espaços extras ocupados permanecem visíveis
+para retirar itens ou limpar seleções. As demais Autoridades não precisam de menu próprio.
+
 A assimilação consome o equipamento selecionado e guarda seus dados como memória neste mundo.
 Memórias não são itens para retirada. Equipamentos do mesmo tipo não podem ser assimilados duas vezes.
 

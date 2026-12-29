@@ -1,11 +1,17 @@
 # Mythic Relics — Terraria Edition
 
 Mod de acessórios passivos para tModLoader 2026.10 / .NET 8, em desenvolvimento.
-**Versão 0.3.1: 109 relíquias, 279 efeitos configuráveis e 10 interfaces exclusivas.**
+**Versão 0.4.0: 128 relíquias, 298 efeitos configuráveis e 10 interfaces exclusivas.**
 
-Os 109 itens usam as artes fornecidas na folha numerada 001–128. Os números aparecem no menu
-e nos tooltips; as imagens 110–128 ficam reservadas para conteúdo planejado.
+Os 128 itens usam as artes fornecidas na folha numerada 001–128. Os números aparecem no menu
+e nos tooltips. As 18 Autoridades Divinas herdam os poderes e interfaces de seus componentes,
+com uma sinergia adicional por Autoridade e sem duplicar efeitos ao equipar o componente junto.
 Veja a [prévia e o mapeamento das artes](Art/README.md).
+
+A [Centelha Divina](PROGRESSION.md) evolui por oito estágios conforme os chefes derrotados no
+mundo, preservando o progresso no item. No estágio 7, serve como catalisador reutilizável para
+as [fusões das Autoridades](FUSION_CATALOG.md): componentes, 10 Barras de Luminita e 20 fragmentos
+lunares no Ancient Manipulator, em um mundo pós-Moon Lord.
 
 As relíquias funcionam em slots nativos de acessórios. Abra o inventário e clique em **Relíquias**
 para pesquisar efeitos e ativá-los individualmente. Configurações do servidor têm prioridade.
@@ -14,6 +20,9 @@ Não existem teclas para ativar poderes.
 Use o **botão direito** nos itens Hermes, Brokk, Olhos Dourados, Seshat, Tártaro, Gilgamesh,
 Loki, Dióscuros e nas duas relíquias Tsukumogami para configurar seus sistemas.
 O [guia das interfaces](WORKBENCH_GUIDE.md) explica depósitos, retiradas, custos e assimilação.
+As Autoridades correspondentes abrem essas mesmas interfaces; Criação oferece um seletor
+entre mineração, forja e inscrições. Arsenal amplia o depósito para 40 armas e Morte permite
+oito criaturas selecionadas, preservando os dados ao trocar de relíquia.
 
 Esta versão inclui armazenamento compartilhado por mundo, arsenal de armas reais, reforja com
 seleção de prefixo, inscrições permanentes, assimilação de equipamentos, legião selecionável,
@@ -41,7 +50,8 @@ O build completo e os testes de integração precisam de uma instalação local 
 As verificações de API não substituem testes gráficos e partidas com dois clientes.
 
 - [Catálogo das relíquias](RELIC_CATALOG.md) e [comportamento dos efeitos](ABILITY_CATALOG.md).
-- [Receitas](RECIPES.md), [testes](TESTING.md), [mudanças](CHANGELOG.md) e [compatibilidade](COMPATIBILITY.md).
+- [Receitas](RECIPES.md), [fusões](FUSION_CATALOG.md) e [progressão da Centelha](PROGRESSION.md).
+- [Testes](TESTING.md), [mudanças](CHANGELOG.md) e [compatibilidade](COMPATIBILITY.md).
 
 Os ícones das relíquias são as artes fornecidas pelo usuário. Outros visuais usam referências
 vanilla pela API do tModLoader. Nenhum asset de outro mod é distribuído.

@@ -978,6 +978,178 @@ Mods: {
 					Automatically attacks nearby enemies for 35 base damage every 2 s.
 					'''
 			}
+
+			TempestAuthority: {
+				DisplayName: Tempest Authority
+				Tooltip:
+					'''
+					Coordinated storm: three chained discharges during combat and +10% Authority lightning damage.
+					Inherits powers from: Zeus Necklace, Raijin Crown, Tlaloc Bracelet, Susanoo Sandals
+					'''
+			}
+
+			OceanAuthority: {
+				DisplayName: Ocean Authority
+				Tooltip:
+					'''
+					Ocean dominion: whirlpools pull ordinary enemies, coordinated tridents and +15% damage while submerged.
+					Inherits powers from: Poseidon Fragment, Njord's Ring, Sobek Belt, Kanaloa Conch, Triton Trident
+					'''
+			}
+
+			SolarAuthority: {
+				DisplayName: Solar Authority
+				Tooltip:
+					'''
+					An orbiting sun fires piercing rays, applies judgment and strengthens solar attacks during daylight.
+					Inherits powers from: Ra Eye, Apollo Eye, Amaterasu Mirror, Shamash Crown, Huitzilopochtli Totem
+					'''
+			}
+
+			LunarAuthority: {
+				DisplayName: Lunar Authority
+				Tooltip:
+					'''
+					A spectral moon fires crescents; at night, +15% ranged damage and stronger crescents.
+					Inherits powers from: Change Ring, Nyx Cloak, Artemis Quiver
+					'''
+			}
+
+			DeathAuthority: {
+				DisplayName: Death Authority
+				Tooltip:
+					'''
+					Legion expanded to eight selections, up to 40 souls and spectral reapers after kills.
+					Inherits powers from: Hades Ring, Anubis Mask, Cerberus Wrath, Ereshkigal Mantle, Osiris Ankh, Tartarus Seed
+					Right-click: configure inherited systems.
+					'''
+			}
+
+			WarAuthority: {
+				DisplayName: War Authority
+				Tooltip:
+					'''
+					Six hits charge a divine combo that releases three spectral strikes; combos grant melee speed.
+					Inherits powers from: Ares Banner, Kali Hands, Fenrir Fang, Guan Yu Breastplate, Cuchulainn Helm, Thor Belt, Lugh Insignia
+					'''
+			}
+
+			CreationAuthority: {
+				DisplayName: Creation Authority
+				Tooltip:
+					'''
+					Superior forge: faster mining, +2 reach, additional reforge/inscription discounts, craft economy and more ore.
+					Inherits powers from: Brokk Bracelet, Sindri Bracelet, Hephaestus Gloves, Seshat Seal, Flaming Golden Eyes
+					Right-click: configure inherited systems.
+					'''
+			}
+
+			FortuneAuthority: {
+				DisplayName: Fortune Authority
+				Tooltip:
+					'''
+					Divine prosperity: +0.25 luck, another 15% coins and another 10% chance for eligible extra resources and catches.
+					Inherits powers from: Midas Crown, Freya Necklace, Lakshmi Lotus, Inari Mantle
+					'''
+			}
+
+			NatureAuthority: {
+				DisplayName: Nature Authority
+				Tooltip:
+					'''
+					Natural sanctuary: +50 life, regeneration, growth of up to three herbs and roots that weaken nearby enemies.
+					Inherits powers from: Demeter Ring, Lono Seed, Kane Spring, Nuwa Stone
+					'''
+			}
+
+			MagicAuthority: {
+				DisplayName: Magic Authority
+				Tooltip:
+					'''
+					Three specialized orbs alternate fire, frost and lightning; +80 maximum mana.
+					Inherits powers from: Merlin's Robe, Enki Seal, Thoth Monocle, Sphinx Nemesis, Hecate Lantern
+					'''
+			}
+
+			CelestialAuthority: {
+				DisplayName: Celestial Authority
+				Tooltip:
+					'''
+					Celestial mobility: extra acceleration and speed, aerial defense and six-feather volleys while flying.
+					Inherits powers from: Hermes' Boots, Reinforced Icarus Wings, Sleipnir Footsteps, Nezha Wheels, Quetzalcoatl Necklace
+					Right-click: configure inherited systems.
+					'''
+			}
+
+			IllusionAuthority: {
+				DisplayName: Illusion Authority
+				Tooltip:
+					'''
+					Enhanced metamorphosis, lower aggro and three illusion echoes of eligible attacks, without recursion.
+					Inherits powers from: Loki Crown, Tezcatlipoca Mirror, Wukong Sash, Kitsune Scroll
+					Right-click: configure inherited systems.
+					'''
+			}
+
+			EternityAuthority: {
+				DisplayName: Eternity Authority
+				Tooltip:
+					'''
+					Accelerates eligible passive cooldowns, without accelerating resurrection or blocks. Prevents one death, restoring 25% life; 300 s cooldown and a shared same-hit rescue guard.
+					Inherits powers from: Cronos Ring, Ouroboros Ring, Phoenix Feather, Khepri Scarab, Kairos Hourglass
+					'''
+			}
+
+			LifeAuthority: {
+				DisplayName: Life Authority
+				Tooltip:
+					'''
+					A life aura heals and cleanses nearby allies every 2 s, with extra wearer regeneration.
+					Inherits powers from: Isis Tear, Brigid Ring, Amaltheia Cornucopia, Vishnu Conch, Sekhmet Jewel
+					'''
+			}
+
+			DestructionAuthority: {
+				DisplayName: Destruction Authority
+				Tooltip:
+					'''
+					Grounded attacks release five seismic spikes and three volcanic projectiles; does not destroy world tiles.
+					Inherits powers from: Shiva Ashes, Pele Heart, Tlaltecuhtli Heart, Hercules' Cuirass
+					'''
+			}
+
+			ImmortalityAuthority: {
+				DisplayName: Immortality Authority
+				Tooltip:
+					'''
+					Coordinated layers: +12 defense; blocks one eligible heavy hit every 15 s and counters with stars. Protections do not spend resources twice on the same hit.
+					Inherits powers from: Baldur's Immortal Shield, Athena Aegis, Giant Heart, Ishtar Amulet
+					'''
+			}
+
+			ArsenalAuthority: {
+				DisplayName: Arsenal Authority
+				Tooltip:
+					'''
+					A 40-weapon arsenal and coordinated three-portal volleys; preserves stored weapons and normally consumes mana/ammo.
+					Inherits powers from: Gilgamesh Belt, Maui Bracelet, Argos Eye
+					Right-click: configure inherited systems.
+					'''
+			}
+
+			KnowledgeAuthority: {
+				DisplayName: Knowledge Authority
+				Tooltip:
+					'''
+					Universal detection and information, +10 armor penetration and periodic analysis exposing nearby enemies.
+					Inherits powers from: Heimdall Eye, Horus Eye, Odin Vision
+					'''
+			}
+
+			DivineSpark: {
+				DisplayName: Divine Spark
+				Tooltip: Evolves through eight world-boss stages, retaining earned stages. Grants life, mana, defense and damage; from stage 3 it fires light pulses and from stage 4 heals allies. At stage 7 it catalyzes fusions without being consumed.
+			}
 		}
 
 		Effects: {
@@ -2375,6 +2547,101 @@ Mods: {
 				Name: Weapon assimilation
 				Description: Right-click consumes weapons with confirmation; select up to three memories. Hits create reduced-damage echoes, with mana/ammo costs and a projectile cap.
 			}
+
+			TempestAuthority_AuthoritySynergy: {
+				Name: Synergy: Tempest Authority
+				Description: Coordinated storm: three chained discharges during combat and +10% Authority lightning damage.
+			}
+
+			OceanAuthority_AuthoritySynergy: {
+				Name: Synergy: Ocean Authority
+				Description: Ocean dominion: whirlpools pull ordinary enemies, coordinated tridents and +15% damage while submerged.
+			}
+
+			SolarAuthority_AuthoritySynergy: {
+				Name: Synergy: Solar Authority
+				Description: An orbiting sun fires piercing rays, applies judgment and strengthens solar attacks during daylight.
+			}
+
+			LunarAuthority_AuthoritySynergy: {
+				Name: Synergy: Lunar Authority
+				Description: A spectral moon fires crescents; at night, +15% ranged damage and stronger crescents.
+			}
+
+			DeathAuthority_AuthoritySynergy: {
+				Name: Synergy: Death Authority
+				Description: Legion expanded to eight selections, up to 40 souls and spectral reapers after kills.
+			}
+
+			WarAuthority_AuthoritySynergy: {
+				Name: Synergy: War Authority
+				Description: Six hits charge a divine combo that releases three spectral strikes; combos grant melee speed.
+			}
+
+			CreationAuthority_AuthoritySynergy: {
+				Name: Synergy: Creation Authority
+				Description: Superior forge: faster mining, +2 reach, additional reforge/inscription discounts, craft economy and more ore.
+			}
+
+			FortuneAuthority_AuthoritySynergy: {
+				Name: Synergy: Fortune Authority
+				Description: Divine prosperity: +0.25 luck, another 15% coins and another 10% chance for eligible extra resources and catches.
+			}
+
+			NatureAuthority_AuthoritySynergy: {
+				Name: Synergy: Nature Authority
+				Description: Natural sanctuary: +50 life, regeneration, growth of up to three herbs and roots that weaken nearby enemies.
+			}
+
+			MagicAuthority_AuthoritySynergy: {
+				Name: Synergy: Magic Authority
+				Description: Three specialized orbs alternate fire, frost and lightning; +80 maximum mana.
+			}
+
+			CelestialAuthority_AuthoritySynergy: {
+				Name: Synergy: Celestial Authority
+				Description: Celestial mobility: extra acceleration and speed, aerial defense and six-feather volleys while flying.
+			}
+
+			IllusionAuthority_AuthoritySynergy: {
+				Name: Synergy: Illusion Authority
+				Description: Enhanced metamorphosis, lower aggro and three illusion echoes of eligible attacks, without recursion.
+			}
+
+			EternityAuthority_AuthoritySynergy: {
+				Name: Synergy: Eternity Authority
+				Description: Accelerates eligible passive cooldowns, without accelerating resurrection or blocks. Prevents one death, restoring 25% life; 300 s cooldown and a shared same-hit rescue guard.
+			}
+
+			LifeAuthority_AuthoritySynergy: {
+				Name: Synergy: Life Authority
+				Description: A life aura heals and cleanses nearby allies every 2 s, with extra wearer regeneration.
+			}
+
+			DestructionAuthority_AuthoritySynergy: {
+				Name: Synergy: Destruction Authority
+				Description: Grounded attacks release five seismic spikes and three volcanic projectiles; does not destroy world tiles.
+			}
+
+			ImmortalityAuthority_AuthoritySynergy: {
+				Name: Synergy: Immortality Authority
+				Description: Coordinated layers: +12 defense; blocks one eligible heavy hit every 15 s and counters with stars. Protections do not spend resources twice on the same hit.
+			}
+
+			ArsenalAuthority_AuthoritySynergy: {
+				Name: Synergy: Arsenal Authority
+				Description: A 40-weapon arsenal and coordinated three-portal volleys; preserves stored weapons and normally consumes mana/ammo.
+			}
+
+			KnowledgeAuthority_AuthoritySynergy: {
+				Name: Synergy: Knowledge Authority
+				Description: Universal detection and information, +10 armor penetration and periodic analysis exposing nearby enemies.
+			}
+
+			DivineSpark_SparkEvolution: {
+				Name: Divine evolution
+				Description: Evolves through eight world-boss stages, retaining earned stages. Grants life, mana, defense and damage; from stage 3 it fires light pulses and from stage 4 heals allies. At stage 7 it catalyzes fusions without being consumed.
+			}
 		}
 
 		UI: {
@@ -2473,6 +2740,31 @@ Mods: {
 			InscriptionLevel: Seshat inscription +{0}
 			EnemyAnalysis: "{0} · Life {1}/{2} · Defense {3} · {4} tiles"
 			CatalogNumber: Relic catalog no. {0}
+			Authority: Authorities
+			Progression: Progression
+			AuthorityMoonLord: After defeating Moon Lord in this world
+			SparkCatalyst: Stage 7 Divine Spark in inventory (not consumed)
+			InheritedInterfaces: Inherited interfaces
+			FusionInherited: Inherits powers from: {0}
+			FusionMenuHint: Right-click: configure inherited systems.
+			SparkStage: Stage {0}/7 — {1}
+			SparkStats: +{0} life, +{1} mana, +{2} defense and +{3}% damage
+			SparkReady: Ascended: reusable Divine Authority catalyst. Put in inventory to fuse.
+			SparkNext0: Next: defeat King Slime or Eye of Cthulhu.
+			SparkNext1: Next: defeat Eater of Worlds, Brain of Cthulhu or Skeletron.
+			SparkNext2: Next: enter Hardmode by defeating Wall of Flesh.
+			SparkNext3: Next: defeat all three mechanical bosses.
+			SparkNext4: Next: defeat Plantera.
+			SparkNext5: Next: defeat Golem.
+			SparkNext6: Next: defeat Moon Lord.
+			SparkStage0: Dormant
+			SparkStage1: Awakened
+			SparkStage2: Purified
+			SparkStage3: Radiant
+			SparkStage4: Forged
+			SparkStage5: Blooming
+			SparkStage6: Celestial
+			SparkStage7: Ascended
 		}
 
 		Configs: {
@@ -2521,12 +2813,22 @@ Mods: {
 
 				CatalogRelicsEnabled: {
 					Label: Enable new relics
-					Tooltip: Allows effects from the 102 additional relics.
+					Tooltip: Allows powers from additional relics, Authorities and the Spark.
 				}
 
 				DisabledRelics: {
 					Label: Disabled relics
 					Tooltip: Internal names of relics blocked by the server.
+				}
+
+				AuthoritiesEnabled: {
+					Label: Enable Divine Authorities
+					Tooltip: Allows fusions, their inherited effects and synergies.
+				}
+
+				DivineSparkEnabled: {
+					Label: Enable Divine Spark powers
+					Tooltip: Allows the Spark's progressive powers.
 				}
 			}
 		}
@@ -2546,6 +2848,8 @@ Mods: {
 		Projectiles: {
 			RelicBolt.DisplayName: Relic power
 			RelicCompanion.DisplayName: Mythic companion
+			DivineStrike.DisplayName: Authority strike
+			AuthoritySigil.DisplayName: Divine manifestation
 		}
 	}
 }

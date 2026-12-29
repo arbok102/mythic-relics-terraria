@@ -32,6 +32,9 @@ public sealed partial class ExpandedRelicPlayer : ModPlayer
     public RelicPlayer Relics => Player.GetModPlayer<RelicPlayer>();
     public bool LocalOwner => Main.netMode != NetmodeID.Server && Player.whoAmI == Main.myPlayer;
     public bool OwnerReady => LocalOwner && (Main.netMode != NetmodeID.MultiplayerClient || Relics.NetworkReady);
+    public ulong LastProtectionTick = ulong.MaxValue;
+    public bool ProtectedThisTick => LastProtectionTick == Main.GameUpdateCount;
+    public void MarkProtection() => LastProtectionTick = Main.GameUpdateCount;
     public bool RescuedThisTick => LastRescueTick == Main.GameUpdateCount;
 
     public override void Initialize()
@@ -40,7 +43,7 @@ public sealed partial class ExpandedRelicPlayer : ModPlayer
         SoulCharges = Overheal = CounterTicks = CombatTicks = KillPowerTicks = HealingPowerTicks = 0;
         RuneMask = Charge = Combo = 0; BondPartner = PendingOffer = -1;
         MorphType = NPCID.Bunny; CapturedType = NPCID.BlueSlime;
-        HasSafePosition = false; SafePositionAge = 0; LastRescueTick = ulong.MaxValue;
+        HasSafePosition = false; SafePositionAge = 0; LastRescueTick = LastProtectionTick = ulong.MaxValue;
         TargetIndex = MarkedTarget = -1; EnemyCount = 0; TargetRefresh = 0; FallingSpeed = 0;
         Ward = WardLife = TimeCharge = 0; cachedRevision = -1; electricMarks = new(); armorMemory = weaponMemory = Array.Empty<Item>();
         priorBuffTimes = Array.Empty<int>(); priorBuffSeen = Array.Empty<uint>(); buffPass = 0;
@@ -72,7 +75,7 @@ public sealed partial class ExpandedRelicPlayer : ModPlayer
     {
         tag["dataVersion"] = 1;
         tag["timers"] = Timers.Saved().Select(value => new TagCompound { ["id"] = value.Key, ["ticks"] = value.Ticks }).ToList();
-        tag["souls"] = Math.Clamp(SoulCharges, 0, 20);
+        tag["souls"] = Math.Clamp(SoulCharges, 0, 40);
         tag["overheal"] = Math.Clamp(Overheal, 0, SurvivalState.MaxSupportedLife / 2);
         tag["captured"] = Captured.Take(NPCLoader.NPCCount).ToList();
         tag["capturedKeys"] = Captured.Select(Systems.RelicCreatureRegistry.Key).ToList();
@@ -84,7 +87,7 @@ public sealed partial class ExpandedRelicPlayer : ModPlayer
         Timers = NewTimers();
         foreach (var timer in tag.GetList<TagCompound>("timers").Take(EffectCatalog.All.Count))
             Timers.Restore(timer.GetString("id"), timer.GetInt("ticks"));
-        SoulCharges = Math.Clamp(tag.GetInt("souls"), 0, 20);
+        SoulCharges = Math.Clamp(tag.GetInt("souls"), 0, 40);
         Overheal = Math.Clamp(tag.GetInt("overheal"), 0, SurvivalState.MaxSupportedLife / 2);
         Captured = tag.GetList<int>("captured").Where(type => type > 0 && type < NPCID.Count).Take(NPCID.Count).ToHashSet();
         foreach (string key in tag.GetList<string>("capturedKeys")) { int type = Systems.RelicCreatureRegistry.Resolve(key); if (type > 0) Captured.Add(type); }
@@ -103,9 +106,10 @@ public sealed partial class ExpandedRelicPlayer : ModPlayer
         CatalogUtility.Update(Player, this);
         AdvancedUpdate();
         CatalogCombat.Update(Player, this);
+        Player.GetModPlayer<AuthorityPlayer>().UpdatePowers();
         LastLife = Player.statLife; LastMana = Player.statMana;
     }
-    public void TickTimers() => Timers.Tick(1 + Value(PassiveKind.TemporalRate) + TimeCharge / 1500f);
+    public void TickTimers() => Timers.Tick(1 + Value(PassiveKind.TemporalRate) + TimeCharge / 1500f + Player.GetModPlayer<AuthorityPlayer>().TemporalBonus);
     private EffectTimers NewTimers() => new()
     {
         Started = (id, ticks) =>

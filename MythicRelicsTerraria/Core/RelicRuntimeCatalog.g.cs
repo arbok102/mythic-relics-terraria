@@ -5,7 +5,7 @@ using System.Linq;
 
 namespace MythicRelicsTerraria.Core;
 
-public enum PassiveKind { AirSpeed, AllyWard, AmmoEconomy, Amplification, AreaMining, ArmorAssimilation, ArmorEcho, ArmorPenetration, ArrowShot, ArsenalEcho, BarrierPool, BindHit, Block, BuffDuration, CapturedLegion, ChainBlast, ChainLightning, ChargeAttack, CoinValue, Collector, CombatFlame, ComboPower, CompanionSupport, Companions, ConsentBond, ConsumeEconomy, ControlImmunity, ControlledReforge, CounterPower, CraftEconomy, CreatureSight, Crit, CritShot, CropHealing, CropProvision, CrowdPower, DamageResistance, DebuffHit, DebuffResistance, DelayedBlast, Discount, DiversityWard, Dodge, ElementResistance, EmergencyWard, EnemyAnalysis, Execute, ExposeMark, ExtraJumps, FallImmunity, FireImmunity, FishingBonus, FishingPower, FlameTrail, FlyShot, FortuneProc, FoxEvolution, Glide, HealAura, HealBoost, HealOnKill, HealingPower, HeavyGuard, HeavyTarget, HerbGrowth, HerbHarvest, HerbYield, HitShot, HomingMark, InfiniteWings, Information, Inscription, JumpBoost, KillPower, KillShot, KnockbackImmunity, LandingShot, LavaImmunity, LifeRegen, LifeSteal, Light, LightningStack, LowLifeFrenzy, Luck, ManaAura, ManaRecoveryShot, ManaRegen, MeleeDamage, MeleeSize, MeleeSpeed, MiningSpeed, Minions, Morph, MoveSpeed, NativeSlots, NightPower, NightVision, OreBonus, OverhealReserve, PandoraPower, PandoraVariant, PeriodicShot, PickupRange, PrefixPower, Provision, Pull, Purify, PurityWard, RainPower, RangedDamage, Reach, ReactiveShot, Reflect, ReforgeDiscount, ResetChance, ResourceLuck, RestRegeneration, RestWard, ResurrectionBlast, RunShot, RuneBarrier, SafeReturn, SeasonAura, SeasonSpirits, Seasons, Sentries, SharedBuffs, SharedStorage, SlowProjectiles, SoulGuard, StillStealth, SummonDamage, TemporalCharge, TemporalRate, TrapSight, TreasureSight, UnderwaterMining, VerticalFlight, WallSlide, WaterMove, WeaponAssimilation, WeaponEcho, Wings }
+public enum PassiveKind { AirSpeed, AllyWard, AmmoEconomy, Amplification, AreaMining, ArmorAssimilation, ArmorEcho, ArmorPenetration, ArrowShot, ArsenalEcho, AuthoritySynergy, BarrierPool, BindHit, Block, BuffDuration, CapturedLegion, ChainBlast, ChainLightning, ChargeAttack, CoinValue, Collector, CombatFlame, ComboPower, CompanionSupport, Companions, ConsentBond, ConsumeEconomy, ControlImmunity, ControlledReforge, CounterPower, CraftEconomy, CreatureSight, Crit, CritShot, CropHealing, CropProvision, CrowdPower, DamageResistance, DebuffHit, DebuffResistance, DelayedBlast, Discount, DiversityWard, Dodge, ElementResistance, EmergencyWard, EnemyAnalysis, Execute, ExposeMark, ExtraJumps, FallImmunity, FireImmunity, FishingBonus, FishingPower, FlameTrail, FlyShot, FortuneProc, FoxEvolution, Glide, HealAura, HealBoost, HealOnKill, HealingPower, HeavyGuard, HeavyTarget, HerbGrowth, HerbHarvest, HerbYield, HitShot, HomingMark, InfiniteWings, Information, Inscription, JumpBoost, KillPower, KillShot, KnockbackImmunity, LandingShot, LavaImmunity, LifeRegen, LifeSteal, Light, LightningStack, LowLifeFrenzy, Luck, ManaAura, ManaRecoveryShot, ManaRegen, MeleeDamage, MeleeSize, MeleeSpeed, MiningSpeed, Minions, Morph, MoveSpeed, NativeSlots, NightPower, NightVision, OreBonus, OverhealReserve, PandoraPower, PandoraVariant, PeriodicShot, PickupRange, PrefixPower, Provision, Pull, Purify, PurityWard, RainPower, RangedDamage, Reach, ReactiveShot, Reflect, ReforgeDiscount, ResetChance, ResourceLuck, RestRegeneration, RestWard, ResurrectionBlast, RunShot, RuneBarrier, SafeReturn, SeasonAura, SeasonSpirits, Seasons, Sentries, SharedBuffs, SharedStorage, SlowProjectiles, SoulGuard, SparkEvolution, StillStealth, SummonDamage, TemporalCharge, TemporalRate, TrapSight, TreasureSight, UnderwaterMining, VerticalFlight, WallSlide, WaterMove, WeaponAssimilation, WeaponEcho, Wings }
 
 public sealed record RelicRule(EffectId Id, RelicId Relic, PassiveKind Kind, float Value, int Interval, string Element);
 public sealed record RelicDefinition(int Number, RelicId Id, int Tier, string Icon, bool Legacy, RelicRule[] Rules)
@@ -491,6 +491,63 @@ public static class RelicRuntimeCatalog
             new(EffectId.TritonTrident_Companions, RelicId.TritonTrident, PassiveKind.Companions, 2f, 90, "Water"),
             new(EffectId.TritonTrident_PeriodicShot, RelicId.TritonTrident, PassiveKind.PeriodicShot, 35f, 120, "Water"),
         }),
+        new(110, RelicId.TempestAuthority, 7, "FallenStar", false, new RelicRule[] {
+            new(EffectId.TempestAuthority_AuthoritySynergy, RelicId.TempestAuthority, PassiveKind.AuthoritySynergy, 90f, 90, "Lightning"),
+        }),
+        new(111, RelicId.OceanAuthority, 7, "FallenStar", false, new RelicRule[] {
+            new(EffectId.OceanAuthority_AuthoritySynergy, RelicId.OceanAuthority, PassiveKind.AuthoritySynergy, 85f, 120, "Water"),
+        }),
+        new(112, RelicId.SolarAuthority, 7, "FallenStar", false, new RelicRule[] {
+            new(EffectId.SolarAuthority_AuthoritySynergy, RelicId.SolarAuthority, PassiveKind.AuthoritySynergy, 100f, 75, "Light"),
+        }),
+        new(113, RelicId.LunarAuthority, 7, "FallenStar", false, new RelicRule[] {
+            new(EffectId.LunarAuthority_AuthoritySynergy, RelicId.LunarAuthority, PassiveKind.AuthoritySynergy, 90f, 90, "Moon"),
+        }),
+        new(114, RelicId.DeathAuthority, 7, "FallenStar", false, new RelicRule[] {
+            new(EffectId.DeathAuthority_AuthoritySynergy, RelicId.DeathAuthority, PassiveKind.AuthoritySynergy, 80f, 100, "Soul"),
+        }),
+        new(115, RelicId.WarAuthority, 7, "FallenStar", false, new RelicRule[] {
+            new(EffectId.WarAuthority_AuthoritySynergy, RelicId.WarAuthority, PassiveKind.AuthoritySynergy, 110f, 150, "Blood"),
+        }),
+        new(116, RelicId.CreationAuthority, 7, "FallenStar", false, new RelicRule[] {
+            new(EffectId.CreationAuthority_AuthoritySynergy, RelicId.CreationAuthority, PassiveKind.AuthoritySynergy, 1f, 120, "Earth"),
+        }),
+        new(117, RelicId.FortuneAuthority, 7, "FallenStar", false, new RelicRule[] {
+            new(EffectId.FortuneAuthority_AuthoritySynergy, RelicId.FortuneAuthority, PassiveKind.AuthoritySynergy, 1f, 300, "Light"),
+        }),
+        new(118, RelicId.NatureAuthority, 7, "FallenStar", false, new RelicRule[] {
+            new(EffectId.NatureAuthority_AuthoritySynergy, RelicId.NatureAuthority, PassiveKind.AuthoritySynergy, 1f, 180, "Earth"),
+        }),
+        new(119, RelicId.MagicAuthority, 7, "FallenStar", false, new RelicRule[] {
+            new(EffectId.MagicAuthority_AuthoritySynergy, RelicId.MagicAuthority, PassiveKind.AuthoritySynergy, 85f, 80, "Arcane"),
+        }),
+        new(120, RelicId.CelestialAuthority, 7, "FallenStar", false, new RelicRule[] {
+            new(EffectId.CelestialAuthority_AuthoritySynergy, RelicId.CelestialAuthority, PassiveKind.AuthoritySynergy, 70f, 90, "Wind"),
+        }),
+        new(121, RelicId.IllusionAuthority, 7, "FallenStar", false, new RelicRule[] {
+            new(EffectId.IllusionAuthority_AuthoritySynergy, RelicId.IllusionAuthority, PassiveKind.AuthoritySynergy, 65f, 150, "Arcane"),
+        }),
+        new(122, RelicId.EternityAuthority, 7, "FallenStar", false, new RelicRule[] {
+            new(EffectId.EternityAuthority_AuthoritySynergy, RelicId.EternityAuthority, PassiveKind.AuthoritySynergy, 0.25f, 18000, "Light"),
+        }),
+        new(123, RelicId.LifeAuthority, 7, "FallenStar", false, new RelicRule[] {
+            new(EffectId.LifeAuthority_AuthoritySynergy, RelicId.LifeAuthority, PassiveKind.AuthoritySynergy, 10f, 120, "Light"),
+        }),
+        new(124, RelicId.DestructionAuthority, 7, "FallenStar", false, new RelicRule[] {
+            new(EffectId.DestructionAuthority_AuthoritySynergy, RelicId.DestructionAuthority, PassiveKind.AuthoritySynergy, 120f, 240, "Earth"),
+        }),
+        new(125, RelicId.ImmortalityAuthority, 7, "FallenStar", false, new RelicRule[] {
+            new(EffectId.ImmortalityAuthority_AuthoritySynergy, RelicId.ImmortalityAuthority, PassiveKind.AuthoritySynergy, 90f, 900, "Light"),
+        }),
+        new(126, RelicId.ArsenalAuthority, 7, "FallenStar", false, new RelicRule[] {
+            new(EffectId.ArsenalAuthority_AuthoritySynergy, RelicId.ArsenalAuthority, PassiveKind.AuthoritySynergy, 80f, 120, "Star"),
+        }),
+        new(127, RelicId.KnowledgeAuthority, 7, "FallenStar", false, new RelicRule[] {
+            new(EffectId.KnowledgeAuthority_AuthoritySynergy, RelicId.KnowledgeAuthority, PassiveKind.AuthoritySynergy, 60f, 120, "Light"),
+        }),
+        new(128, RelicId.DivineSpark, 0, "FallenStar", false, new RelicRule[] {
+            new(EffectId.DivineSpark_SparkEvolution, RelicId.DivineSpark, PassiveKind.SparkEvolution, 1f, 300, "Light"),
+        }),
     });
     public static readonly IReadOnlyDictionary<RelicId, RelicDefinition> ById = All.ToDictionary(r => r.Id);
     public static readonly IReadOnlyList<RelicRule> Rules = Array.AsReadOnly(All.SelectMany(r => r.Rules).ToArray());
@@ -755,5 +812,24 @@ public static class RelicRuntimeCatalog
         new(EffectId.KairosHourglass_TemporalCharge, "KairosHourglass_TemporalCharge", RelicId.KairosHourglass, "Special", "Equip"),
         new(EffectId.TsukumogamiArmor_ArmorAssimilation, "TsukumogamiArmor_ArmorAssimilation", RelicId.TsukumogamiArmor, "Special", "Equip"),
         new(EffectId.TsukumogamiSword_WeaponAssimilation, "TsukumogamiSword_WeaponAssimilation", RelicId.TsukumogamiSword, "Combat", "Equip"),
+        new(EffectId.TempestAuthority_AuthoritySynergy, "TempestAuthority_AuthoritySynergy", RelicId.TempestAuthority, "Authority", "Periodic"),
+        new(EffectId.OceanAuthority_AuthoritySynergy, "OceanAuthority_AuthoritySynergy", RelicId.OceanAuthority, "Authority", "Periodic"),
+        new(EffectId.SolarAuthority_AuthoritySynergy, "SolarAuthority_AuthoritySynergy", RelicId.SolarAuthority, "Authority", "Periodic"),
+        new(EffectId.LunarAuthority_AuthoritySynergy, "LunarAuthority_AuthoritySynergy", RelicId.LunarAuthority, "Authority", "Periodic"),
+        new(EffectId.DeathAuthority_AuthoritySynergy, "DeathAuthority_AuthoritySynergy", RelicId.DeathAuthority, "Authority", "Periodic"),
+        new(EffectId.WarAuthority_AuthoritySynergy, "WarAuthority_AuthoritySynergy", RelicId.WarAuthority, "Authority", "Hit"),
+        new(EffectId.CreationAuthority_AuthoritySynergy, "CreationAuthority_AuthoritySynergy", RelicId.CreationAuthority, "Authority", "Equip"),
+        new(EffectId.FortuneAuthority_AuthoritySynergy, "FortuneAuthority_AuthoritySynergy", RelicId.FortuneAuthority, "Authority", "Equip"),
+        new(EffectId.NatureAuthority_AuthoritySynergy, "NatureAuthority_AuthoritySynergy", RelicId.NatureAuthority, "Authority", "Periodic"),
+        new(EffectId.MagicAuthority_AuthoritySynergy, "MagicAuthority_AuthoritySynergy", RelicId.MagicAuthority, "Authority", "Periodic"),
+        new(EffectId.CelestialAuthority_AuthoritySynergy, "CelestialAuthority_AuthoritySynergy", RelicId.CelestialAuthority, "Authority", "Movement"),
+        new(EffectId.IllusionAuthority_AuthoritySynergy, "IllusionAuthority_AuthoritySynergy", RelicId.IllusionAuthority, "Authority", "Hit"),
+        new(EffectId.EternityAuthority_AuthoritySynergy, "EternityAuthority_AuthoritySynergy", RelicId.EternityAuthority, "Authority", "FatalDamage"),
+        new(EffectId.LifeAuthority_AuthoritySynergy, "LifeAuthority_AuthoritySynergy", RelicId.LifeAuthority, "Authority", "Periodic"),
+        new(EffectId.DestructionAuthority_AuthoritySynergy, "DestructionAuthority_AuthoritySynergy", RelicId.DestructionAuthority, "Authority", "Hit"),
+        new(EffectId.ImmortalityAuthority_AuthoritySynergy, "ImmortalityAuthority_AuthoritySynergy", RelicId.ImmortalityAuthority, "Authority", "Hurt"),
+        new(EffectId.ArsenalAuthority_AuthoritySynergy, "ArsenalAuthority_AuthoritySynergy", RelicId.ArsenalAuthority, "Authority", "Periodic"),
+        new(EffectId.KnowledgeAuthority_AuthoritySynergy, "KnowledgeAuthority_AuthoritySynergy", RelicId.KnowledgeAuthority, "Authority", "Periodic"),
+        new(EffectId.DivineSpark_SparkEvolution, "DivineSpark_SparkEvolution", RelicId.DivineSpark, "Progression", "Periodic"),
     };
 }

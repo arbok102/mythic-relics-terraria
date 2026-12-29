@@ -2417,5 +2417,290 @@
         "element": "Water"
       }
     ]
+  },
+  {
+    "number": 110,
+    "id": "TempestAuthority",
+    "tier": 7,
+    "icon": "FallenStar",
+    "rules": [
+      {
+        "kind": "AuthoritySynergy",
+        "value": 90,
+        "interval": 90,
+        "element": "Lightning",
+        "trigger": "Periodic"
+      }
+    ]
+  },
+  {
+    "number": 111,
+    "id": "OceanAuthority",
+    "tier": 7,
+    "icon": "FallenStar",
+    "rules": [
+      {
+        "kind": "AuthoritySynergy",
+        "value": 85,
+        "interval": 120,
+        "element": "Water",
+        "trigger": "Periodic"
+      }
+    ]
+  },
+  {
+    "number": 112,
+    "id": "SolarAuthority",
+    "tier": 7,
+    "icon": "FallenStar",
+    "rules": [
+      {
+        "kind": "AuthoritySynergy",
+        "value": 100,
+        "interval": 75,
+        "element": "Light",
+        "trigger": "Periodic"
+      }
+    ]
+  },
+  {
+    "number": 113,
+    "id": "LunarAuthority",
+    "tier": 7,
+    "icon": "FallenStar",
+    "rules": [
+      {
+        "kind": "AuthoritySynergy",
+        "value": 90,
+        "interval": 90,
+        "element": "Moon",
+        "trigger": "Periodic"
+      }
+    ]
+  },
+  {
+    "number": 114,
+    "id": "DeathAuthority",
+    "tier": 7,
+    "icon": "FallenStar",
+    "rules": [
+      {
+        "kind": "AuthoritySynergy",
+        "value": 80,
+        "interval": 100,
+        "element": "Soul",
+        "trigger": "Periodic"
+      }
+    ]
+  },
+  {
+    "number": 115,
+    "id": "WarAuthority",
+    "tier": 7,
+    "icon": "FallenStar",
+    "rules": [
+      {
+        "kind": "AuthoritySynergy",
+        "value": 110,
+        "interval": 150,
+        "element": "Blood",
+        "trigger": "Hit"
+      }
+    ]
+  },
+  {
+    "number": 116,
+    "id": "CreationAuthority",
+    "tier": 7,
+    "icon": "FallenStar",
+    "rules": [
+      {
+        "kind": "AuthoritySynergy",
+        "value": 1,
+        "interval": 120,
+        "element": "Earth",
+        "trigger": "Equip"
+      }
+    ]
+  },
+  {
+    "number": 117,
+    "id": "FortuneAuthority",
+    "tier": 7,
+    "icon": "FallenStar",
+    "rules": [
+      {
+        "kind": "AuthoritySynergy",
+        "value": 1,
+        "interval": 300,
+        "element": "Light",
+        "trigger": "Equip"
+      }
+    ]
+  },
+  {
+    "number": 118,
+    "id": "NatureAuthority",
+    "tier": 7,
+    "icon": "FallenStar",
+    "rules": [
+      {
+        "kind": "AuthoritySynergy",
+        "value": 1,
+        "interval": 180,
+        "element": "Earth",
+        "trigger": "Periodic"
+      }
+    ]
+  },
+  {
+    "number": 119,
+    "id": "MagicAuthority",
+    "tier": 7,
+    "icon": "FallenStar",
+    "rules": [
+      {
+        "kind": "AuthoritySynergy",
+        "value": 85,
+        "interval": 80,
+        "element": "Arcane",
+        "trigger": "Periodic"
+      }
+    ]
+  },
+  {
+    "number": 120,
+    "id": "CelestialAuthority",
+    "tier": 7,
+    "icon": "FallenStar",
+    "rules": [
+      {
+        "kind": "AuthoritySynergy",
+        "value": 70,
+        "interval": 90,
+        "element": "Wind",
+        "trigger": "Movement"
+      }
+    ]
+  },
+  {
+    "number": 121,
+    "id": "IllusionAuthority",
+    "tier": 7,
+    "icon": "FallenStar",
+    "rules": [
+      {
+        "kind": "AuthoritySynergy",
+        "value": 65,
+        "interval": 150,
+        "element": "Arcane",
+        "trigger": "Hit"
+      }
+    ]
+  },
+  {
+    "number": 122,
+    "id": "EternityAuthority",
+    "tier": 7,
+    "icon": "FallenStar",
+    "rules": [
+      {
+        "kind": "AuthoritySynergy",
+        "value": 0.25,
+        "interval": 18000,
+        "element": "Light",
+        "trigger": "FatalDamage"
+      }
+    ]
+  },
+  {
+    "number": 123,
+    "id": "LifeAuthority",
+    "tier": 7,
+    "icon": "FallenStar",
+    "rules": [
+      {
+        "kind": "AuthoritySynergy",
+        "value": 10,
+        "interval": 120,
+        "element": "Light",
+        "trigger": "Periodic"
+      }
+    ]
+  },
+  {
+    "number": 124,
+    "id": "DestructionAuthority",
+    "tier": 7,
+    "icon": "FallenStar",
+    "rules": [
+      {
+        "kind": "AuthoritySynergy",
+        "value": 120,
+        "interval": 240,
+        "element": "Earth",
+        "trigger": "Hit"
+      }
+    ]
+  },
+  {
+    "number": 125,
+    "id": "ImmortalityAuthority",
+    "tier": 7,
+    "icon": "FallenStar",
+    "rules": [
+      {
+        "kind": "AuthoritySynergy",
+        "value": 90,
+        "interval": 900,
+        "element": "Light",
+        "trigger": "Hurt"
+      }
+    ]
+  },
+  {
+    "number": 126,
+    "id": "ArsenalAuthority",
+    "tier": 7,
+    "icon": "FallenStar",
+    "rules": [
+      {
+        "kind": "AuthoritySynergy",
+        "value": 80,
+        "interval": 120,
+        "element": "Star",
+        "trigger": "Periodic"
+      }
+    ]
+  },
+  {
+    "number": 127,
+    "id": "KnowledgeAuthority",
+    "tier": 7,
+    "icon": "FallenStar",
+    "rules": [
+      {
+        "kind": "AuthoritySynergy",
+        "value": 60,
+        "interval": 120,
+        "element": "Light",
+        "trigger": "Periodic"
+      }
+    ]
+  },
+  {
+    "number": 128,
+    "id": "DivineSpark",
+    "tier": 0,
+    "icon": "FallenStar",
+    "rules": [
+      {
+        "kind": "SparkEvolution",
+        "value": 1,
+        "interval": 300,
+        "element": "Light",
+        "trigger": "Periodic"
+      }
+    ]
   }
 ]

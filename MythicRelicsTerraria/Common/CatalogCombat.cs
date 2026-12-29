@@ -11,7 +11,7 @@ namespace MythicRelicsTerraria.Common;
 
 internal static class CatalogCombat
 {
-    public static bool Generated(Projectile projectile) => projectile.GetGlobalProjectile<global::MythicRelicsTerraria.Systems.RelicEchoOrigin>().Generated || projectile.ModProjectile is RelicBolt or RelicCompanion || projectile.type == ProjectileID.WoodenArrowHostile;
+    public static bool Generated(Projectile projectile) => projectile.GetGlobalProjectile<global::MythicRelicsTerraria.Systems.RelicEchoOrigin>().Generated || projectile.ModProjectile is RelicBolt or RelicCompanion or DivineStrike or AuthoritySigil || projectile.type == ProjectileID.WoodenArrowHostile;
     public static void Update(Player player, ExpandedRelicPlayer state)
     {
         if (!state.OwnerReady) return;
@@ -81,7 +81,7 @@ internal static class CatalogCombat
                     if (killed && !target.SpawnedFromStatue && state.Timers.TryStart(rule.Id, rule.Interval)) CatalogUtility.Heal(player, (int)rule.Value);
                     break;
                 case PassiveKind.SoulGuard:
-                    if (killed && !target.SpawnedFromStatue) state.SoulCharges = Math.Min(20, state.SoulCharges + 1);
+                    if (killed && !target.SpawnedFromStatue) state.SoulCharges = Math.Min(player.GetModPlayer<AuthorityPlayer>().SoulCapacity, state.SoulCharges + 1);
                     break;
                 case PassiveKind.KillPower: if (killed) state.KillPowerTicks = rule.Interval; break;
                 case PassiveKind.KillShot:
@@ -109,6 +109,7 @@ internal static class CatalogCombat
         if (existing >= 48) return;
         Vector2 start = origin ?? player.Center;
         float baseDamage = rule.Kind == PassiveKind.ArsenalEcho ? Math.Clamp(player.HeldItem.damage * rule.Value, 1, 2000) : rule.Value;
+        baseDamage *= player.GetModPlayer<AuthorityPlayer>().ElementMultiplier(rule.Element);
         int damage = Math.Max(1, (int)player.GetTotalDamage(AttackClass(rule)).ApplyTo(baseDamage));
         count = Math.Clamp(count, 1, Math.Min(5, 48 - existing));
         for (int i = 0; i < count; i++)
@@ -132,7 +133,7 @@ internal static class CatalogCombat
     }
     private static void EnsureCompanions(Player player, ExpandedRelicPlayer state, RelicRule rule)
     {
-        int wanted = rule.Kind == PassiveKind.Collector ? 1 : rule.Kind == PassiveKind.CapturedLegion ? Math.Min(5, global::MythicRelicsTerraria.Systems.RelicWorkbenchSystem.Instance.For(player).Legion.Count(t => t > 0)) : (int)rule.Value;
+        int wanted = rule.Kind == PassiveKind.Collector ? 1 : rule.Kind == PassiveKind.CapturedLegion ? global::MythicRelicsTerraria.Systems.RelicWorkbenchSystem.Instance.For(player).Legion.Take(player.GetModPlayer<AuthorityPlayer>().CombatLegionSlots).Count(t => t > 0) : (int)rule.Value;
         int current = 0;
         foreach (Projectile projectile in Main.ActiveProjectiles)
             if (projectile.owner == player.whoAmI && projectile.ModProjectile is RelicCompanion && (int)projectile.ai[0] == (int)rule.Id) current++;

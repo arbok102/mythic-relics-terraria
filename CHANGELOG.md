@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.4.0 — Autoridades Divinas e Centelha Divina
+
+- Adicionados os itens 110–128 com suas artes: 18 Autoridades e a Centelha, totalizando 128 relíquias e 298 efeitos configuráveis.
+- Cada Autoridade herda os poderes dos componentes e recebe uma sinergia própria; componentes equipados junto não duplicam efeitos.
+- Implementadas 18 receitas no Ancient Manipulator: componentes, 10 Barras de Luminita, 20 fragmentos e Centelha no estágio 7, em mundo pós-Moon Lord.
+- A Centelha não é consumida. A fusão preserva a maior inscrição dos componentes e não permite desmontagem pelo Shimmer.
+- Centelha com oito estágios salvos no item, atributos crescentes, pulsos de luz e aura de cura; receita inicial e drops de King Slime/Eye of Cthulhu.
+- Interfaces herdadas, seletor da Criação, Arsenal com 40 armas e Morte com oito criaturas; dados anteriores e espaços extras preservados.
+- Sinergias incluem tempestades, vórtices, feixes solares, luas, arcanos elementais, combos, ecos, santuários e proteções com recargas compartilhadas por golpe.
+- Preservados os 109 IDs de relíquias e 279 IDs de efeitos anteriores. Protocolo de rede v4; clientes e servidor devem atualizar juntos.
+- Ampliados os testes de progressão, receitas nativas, catalisador, herança, toggles, proteções, armazenamento e projéteis.
+
 ## 0.3.1 — artes do catálogo 001–128
 
 - Aplicados os 109 sprites fornecidos aos itens correspondentes, com PNGs transparentes de 48×48.

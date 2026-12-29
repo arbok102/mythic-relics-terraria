@@ -9,11 +9,11 @@ O importador exclui números, grade e fundo plano da folha; centraliza as silhue
 transparente e amostra a paleta original pelo vizinho mais próximo. Não desenha novas versões.
 Uma prévia dos resultados está em `RelicSpritesPreview.png`.
 
-- 001–109: associados aos 109 itens existentes.
-- 110–127: artes reservadas às 18 Autoridades Divinas planejadas.
-- 128: arte reservada à Centelha Divina de progressão.
+- 001–109: associados às 109 relíquias originais.
+- 110–127: associados às 18 Autoridades Divinas, com poderes e receitas de fusão.
+- 128: associado à Centelha Divina, com oito estágios de progressão.
 
-As reservas de arte não adicionam receitas, poderes ou itens das fusões antes de sua implementação.
+Todos os 128 sprites estão associados a itens ativos na versão 0.4.0.
 O número exibido no catálogo é independente dos identificadores de saves, rede, efeitos e progressão.
 
 Para reproduzir a importação no Windows com PowerShell 7 ou superior:

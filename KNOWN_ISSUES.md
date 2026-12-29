@@ -1,7 +1,7 @@
-# Limitações da versão 0.3.1
+# Limitações da versão 0.4.0
 
-Os 109 itens possuem receitas e efeitos. As dez interfaces estão implementadas, incluindo as oito
-ausentes na versão 0.2.0. Isto ainda é uma versão de desenvolvimento, com diferenças em relação
+Os 128 itens possuem receitas e efeitos. As 18 Autoridades herdam os componentes e suas interfaces,
+com sinergias próprias; a Centelha possui oito estágios persistentes. Isto ainda é uma versão de desenvolvimento, com diferenças em relação
 ao planejamento completo:
 
 - O arsenal e a espada viva reproduzem projéteis compatíveis e atributos das armas. Armas
@@ -16,9 +16,11 @@ ao planejamento completo:
   companheiros, evolução da raposa, vínculos e interações elementais. Os tooltips descrevem a
   implementação atual. Não há paridade completa com todos os poderes narrativos do documento inicial.
 - Reflexão e desaceleração afetam uma whitelist de flechas hostis. Eros guia flechas vanilla elegíveis.
-- As artes fornecidas estão aplicadas aos 109 itens; receitas e balanceamento são provisórios.
-  Fusões, as 18 Autoridades, Primordiais,
-  Onipotência e compatibilidades específicas com outros mods continuam planejadas.
+- As artes fornecidas estão aplicadas aos 128 itens; receitas e balanceamento podem mudar.
+  Divindades Primordiais, Onipotência e compatibilidades específicas com outros mods continuam planejadas.
+- A Centelha acompanha marcos do mundo, não experiência individual. Itens levados a mundos mais
+  avançados reconhecem esse progresso; o estágio já salvo nunca diminui. As Autoridades exigem
+  Moon Lord derrotado também no mundo onde a fusão é feita.
 - Interfaces e Ananta ainda precisam de testes gráficos em resoluções diferentes, troca de loadout,
   controle e multiplayer com dois clientes. As verificações headless exercitam APIs e transações,
   sem provar ausência de problemas em partidas reais.
