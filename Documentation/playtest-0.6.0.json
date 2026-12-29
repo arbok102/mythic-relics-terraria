@@ -1,0 +1,71 @@
+{
+  "version": "0.6.0",
+  "artifact_sha256": "e7dedac87c8e1405a80a08e58ddc55e0fdf9fe0bf75272bdf8429a3859e4a2a3",
+  "relics_per_client": 128,
+  "fusions_per_mode": 18,
+  "network": "two graphical clients and dedicated server on loopback",
+  "scenarios": {
+    "multiplayer": {
+      "assertions": 890,
+      "failed": 0
+    },
+    "single_player": {
+      "assertions": 488,
+      "failed": 0
+    },
+    "reconnect": {
+      "assertions": 8,
+      "failed": 0
+    },
+    "training_and_ui": {
+      "assertions": 26,
+      "failed": 0
+    },
+    "cursor_acquisition_and_whole_values": {
+      "assertions": 52,
+      "failed": 0
+    }
+  },
+  "api_assertions": 2081,
+  "viewports": {
+    "client_a": [
+      1280,
+      720
+    ],
+    "client_b": [
+      1600,
+      900
+    ],
+    "single_player": [
+      960,
+      720
+    ]
+  },
+  "coverage": [
+    "equipment and inherited effects",
+    "attributes and textures",
+    "native combat hits",
+    "interface rendering and button handlers",
+    "native fusion crafting and reusable catalyst",
+    "shared storage and contention",
+    "reforge, inscription and assimilation sync",
+    "consensual bonds and preferences",
+    "owner reconnect, identity, upgraded item and cooldown",
+    "training, research, XP bank and replay protection",
+    "live donor preview and confirmed absorption",
+    "orbiting swords and 120/140 percent UI scale",
+    "native cursor pickup and placement",
+    "single-item right click, merging and shared transfers",
+    "cursor request replay",
+    "external Arsenal and salvage buttons",
+    "confirmed relic salvage",
+    "whole-number training previews",
+    "native fragment crafting"
+  ],
+  "limits": [
+    "automated scenarios, not all power combinations",
+    "no external-network latency or packet-loss coverage",
+    "no content modpacks or long-duration campaign"
+  ],
+  "raw_evidence": "kept locally; profiles, saves, screenshots and logs are excluded from publication"
+}

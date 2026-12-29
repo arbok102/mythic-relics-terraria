@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.6.0 — exploração e interação com itens
+
+- Relíquias comuns encontradas em inimigos e baús de mundos novos, além das receitas por Fragmentos Divinos.
+- Reciclagem com prévia, confirmação e validação de espaço; Autoridades mantêm as fusões.
+- Botão externo para o Arsenal; pegar, colocar, trocar e empilhar itens no cursor, incluindo multiplayer.
+- Melhorias em valores inteiros e percentuais inteiros com indicação do próximo ganho.
+- Removidos HUD compacto, dica repetida e numeração do catálogo nos nomes e tooltips.
+- Protocolo 7, com confirmações e repetição idempotente das trocas de cursor.
+
 ## 0.5.0 — identidade original e progressão por item
 
 - Reutilizados 22 componentes originais de interface, com molduras escaláveis, botões, ícones, seleções e barras violetas. Artes aprovadas e arcos preservados.

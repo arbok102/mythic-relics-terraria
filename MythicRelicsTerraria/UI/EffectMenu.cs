@@ -22,6 +22,7 @@ internal sealed class EffectMenu : UIState
     private UIText status;
     private UITextPanel<string> openButton, equippedButton, categoryButton, visualButton, particleButton, soundButton;
     private bool open, equippedOnly = true, dirty = true;
+    public bool IsOpen=>open;
     private int category;
     private float lastHeight;
     private BigInteger previousMask, previousPreferences;
@@ -30,7 +31,7 @@ internal sealed class EffectMenu : UIState
     private List<EffectDefinition> visible = new();
     private RelicPlayer Relics => Main.LocalPlayer.GetModPlayer<RelicPlayer>();
     internal static string Text(string key) => Language.GetTextValue("Mods.MythicRelicsTerraria.UI." + key);
-    private static string RelicName(RelicId relic) => RelicArtCatalog.Get(relic).Number.ToString("000") + " — " + Language.GetTextValue($"Mods.MythicRelicsTerraria.Items.{relic}.DisplayName");
+    private static string RelicName(RelicId relic) => Language.GetTextValue($"Mods.MythicRelicsTerraria.Items.{relic}.DisplayName");
 
     public override void OnInitialize()
     {

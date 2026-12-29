@@ -71,7 +71,7 @@ internal static class RelicWorkbenchChecks
             using var bytes = new MemoryStream(); TagIO.ToStream(tag, bytes); bytes.Position = 0;
             var reloaded = new RelicWorkbenchSystem(); reloaded.LoadWorldData(TagIO.FromStream(bytes));
             check(reloaded.For(player).ArmorTraits.Count == 1 && reloaded.For(player).ActiveArmor.Contains(0), "vault_world_tagio_roundtrip");
-            foreach (var kind in Enum.GetValues<RelicWorkbench>())
+            foreach (var kind in Enum.GetValues<RelicWorkbench>().Where(k=>k!=RelicWorkbench.Salvage))
             {
                 Item relic = new(mod.Find<ModItem>(RelicWorkbenchSystem.Required(kind).ToString()).Type);
                 check(relic.ModItem.CanRightClick() && !relic.ModItem.ConsumeItem(player), "workbench_right_click_non_consuming_" + kind);

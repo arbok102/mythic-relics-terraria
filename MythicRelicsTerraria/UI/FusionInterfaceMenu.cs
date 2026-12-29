@@ -16,6 +16,7 @@ public sealed class FusionInterfaceMenu : ModSystem
     private UserInterface controller;
     private FusionInterfaceState state;
     private GameTime time = new();
+    public bool IsOpen=>state?.Visible==true;
     public override void Load() { state = new(); state.Activate(); controller = new(); controller.SetState(state); }
     public void Open(RelicId relic) { RelicMenus.CloseAll(); Main.playerInventory = true; state.Open(relic); }
     public void Close() => state?.Close();

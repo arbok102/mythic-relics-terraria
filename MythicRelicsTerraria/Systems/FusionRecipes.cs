@@ -27,8 +27,7 @@ public static class FusionRecipes
         recipe.AddOnCraftCallback((Recipe _, Item output, List<Item> consumed, Item destination) => PreserveUpgrades(output, consumed));
         recipe.DisableDecraft(); recipe.Register();
     }
-    public static void AddSparkRecipe(ModItem item) => item.CreateRecipe().AddIngredient(ItemID.FallenStar, 5).AddIngredient(ItemID.GoldBar, 5)
-        .AddIngredient(ItemID.LifeCrystal).AddIngredient(ItemID.ManaCrystal).AddTile(TileID.Anvils).DisableDecraft().Register();
+    public static void AddSparkRecipe(ModItem item)=>RelicDiscoverySystem.AddRecipe(item,RelicId.DivineSpark);
     public static void PreserveUpgrades(Item output, IReadOnlyList<Item> consumed)
     {
         if (output.ModItem is not CatalogRelic relic || !FusionCatalog.ById.TryGetValue(relic.Definition.Id, out var fusion)) return;

@@ -1150,6 +1150,11 @@ Mods: {
 				DisplayName: Divine Spark
 				Tooltip: Evolves through eight world-boss stages, retaining earned stages. Grants life, mana, defense and damage; from stage 3 it fires light pulses and from stage 4 heals allies. At stage 7 it catalyzes fusions without being consumed.
 			}
+
+			DivineFragment: {
+				DisplayName: Divine Fragment
+				Tooltip: Obtained by salvaging relics. Crafts relics and the Divine Spark.
+			}
 		}
 
 		Effects: {
@@ -2697,7 +2702,7 @@ Mods: {
 				Weapon: Living Sword Memories
 				Legion: Tartarus Legion
 				Mining: Brokk Excavation
-				Inventory: Select an inventory slot
+				Inventory: Inventory
 				Empty: Empty
 				Ready: Ready
 				Success: Operation completed
@@ -2747,7 +2752,7 @@ Mods: {
 				BladeMode0: Royal Execution
 				BladeMode1: Sword Rain
 				BladeMode2: Classic Formation
-				BladeHelp: Click to bind the selected stored sword. Right-click removes the binding.
+				BladeHelp: Place a cursor sword to bind it; click to pick it up.
 				BladeLocked: Five orbiting swords unlock at Gilgamesh Belt level 100.
 				Preview: Preview
 				PreviewStats: Donor preview:
@@ -2764,6 +2769,14 @@ Mods: {
 				LevelRequired: Level requirement not met.
 				DivineSkin: Skin: Divine
 				DemonicSkin: Skin: Demonic
+				Salvage: Salvage relics
+				SalvagePreview: You will receive:
+				DivineFragments: Divine Fragments
+				ChooseRelic: Select the relic to break down.
+				SalvageWarning: Salvage destroys this relic and its training.
+				ConfirmSalvage: CONFIRM: break down relic
+				NoSpace: Free a slot for the fragments.
+				CursorHelp: Click: pick/place · right: 1 · Shift: transfer
 			}
 
 			InscriptionLevel: Seshat inscription +{0}
@@ -2809,7 +2822,7 @@ Mods: {
 				Locations: Locations
 				Inherited: Inherited power: {0}
 				Source: Train: {0} · switch
-				TrainingNote: Points improve the Terraria effect adapters. A = automatic allocation; ++ = invest all available points. Values below use effect units (fractions for percentages).
+				TrainingNote: Whole values and whole percentages. The next gain shows the points required. A = automatic; ++ = invest all.
 				Node: "{0}/{1} points · requires level {2}"
 				Preview: ": {0} → {1} · difference {2}"
 				Efficiency: Practice XP: ×{0} → ×{1}
@@ -2822,7 +2835,7 @@ Mods: {
 				SynergyNote: Authorities inherit component powers and progression. Repeated effects use the strongest equipped source.
 				FusionCost: + {0} Luminite Bars + {1} {2}. Ancient Manipulator; stage 7 Spark (reusable).
 				NoRecipe: This relic has no registered recipe.
-				LocationsNote: Read from the game recipes. Consult the Guide for ingredient groups and full conditions.
+				LocationsNote: Recipes and conditions below are read from the game.
 				Research: Research
 				ResearchGoal: Understanding: {0}/5 practices · {1}/10 practice XP.
 				Researched: Understanding completed. Practices: {0} · XP: {1}
@@ -2850,6 +2863,22 @@ Mods: {
 				Unsafe: Blocked or unsafe destination.
 				OutOfCombatRequired: Requires being out of combat.
 				NoTargets: No target.
+				WholePreview: " → {0} · gain {1}"
+				MilestonePreview: " → {0} in {2} points · gain {1}"
+				Discovery: Found in: {0}. Eligible enemies: 1 in 60 chance; bosses: one random relic from any habitat. World progression is required.
+				ChestDiscovery: New-world chests may contain early relics. In existing worlds, hunt enemies in these habitats.
+				FragmentRecipe: Also craftable with {0} Divine Fragments. Salvaging this relic returns {1}. Use Salvage relics in the inventory.
+				HabitatSurface: Surface
+				HabitatCavern: Caverns
+				HabitatDesert: Desert
+				HabitatSnow: Snow
+				HabitatJungle: Jungle
+				HabitatOcean: Ocean
+				HabitatUnderworld: Underworld
+				HabitatDungeon: Dungeon
+				HabitatHallow: Hallow
+				HabitatEvil: Corruption or Crimson
+				HabitatSpace: Space
 			}
 		}
 

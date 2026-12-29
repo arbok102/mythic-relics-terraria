@@ -5,6 +5,7 @@ namespace MythicRelicsTerraria.UI;
 
 public static class RelicMenus
 {
+    public static bool AnyOpen=>!Main.dedServ&&(ModContent.GetInstance<RelicJournalSystem>().IsOpen||ModContent.GetInstance<EffectMenuSystem>().IsOpen||ModContent.GetInstance<RelicWorkbenchUI>().IsOpen||ModContent.GetInstance<RelicSelectionSystem>().IsOpen||ModContent.GetInstance<FusionInterfaceMenu>().IsOpen);
     public static void CloseAll()
     {
         if (Main.dedServ) return;

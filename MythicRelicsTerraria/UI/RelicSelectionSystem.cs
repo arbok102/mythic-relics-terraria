@@ -20,6 +20,7 @@ public sealed class RelicSelectionSystem : ModSystem
     private UserInterface interfaceState;
     private RelicSelection menu;
     private GameTime time = new();
+    public bool IsOpen=>menu?.Visible==true;
     public override void Load() { menu = new(); menu.Activate(); interfaceState = new(); interfaceState.SetState(menu); }
     public void Open(RelicId relic) { RelicMenus.CloseAll(); Main.playerInventory = true; menu.Open(relic); }
     public void Close() => menu?.Close();

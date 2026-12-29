@@ -18,7 +18,7 @@ public sealed record RelicPacket(RelicMessage Kind, byte Player, int Sequence = 
 public static class RelicWire
 {
     private static byte[] ReadExact(BinaryReader reader,int count){byte[] bytes=reader.ReadBytes(count);if(bytes.Length!=count)throw new EndOfStreamException();return bytes;}
-    public const byte Version = 6;
+    public const byte Version = 7;
     public static void Write(BinaryWriter writer, RelicPacket packet)
     {
         writer.Write(Version); writer.Write((byte)packet.Kind); writer.Write(packet.Player);

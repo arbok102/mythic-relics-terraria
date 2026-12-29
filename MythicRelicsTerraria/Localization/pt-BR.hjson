@@ -1149,6 +1149,11 @@ Mods: {
 				DisplayName: Centelha Divina
 				Tooltip: Evolui em oito estágios pelos chefes do mundo, sem perder estágios conquistados. Concede vida, mana, defesa e dano; do estágio 3 em diante lança pulsos de luz e do estágio 4 em diante cura aliados. No estágio 7 catalisa as fusões sem ser consumida.
 			}
+
+			DivineFragment: {
+				DisplayName: Fragmento Divino
+				Tooltip: Obtido ao quebrar relíquias. Fabrica relíquias e a Centelha Divina.
+			}
 		}
 
 		Effects: {
@@ -2696,7 +2701,7 @@ Mods: {
 				Weapon: Memórias da Espada Viva
 				Legion: Legião do Tártaro
 				Mining: Escavação de Brokk
-				Inventory: Selecione um espaço do inventário
+				Inventory: Inventário
 				Empty: Vazio
 				Ready: Pronto
 				Success: Operação concluída
@@ -2746,7 +2751,7 @@ Mods: {
 				BladeMode0: Execução Real
 				BladeMode1: Chuva de Espadas
 				BladeMode2: Formação Clássica
-				BladeHelp: Clique para vincular a espada selecionada no armazenamento. Botão direito remove o vínculo.
+				BladeHelp: Coloque uma espada do cursor para vinculá-la; clique para pegar.
 				BladeLocked: As cinco espadas orbitais desbloqueiam no nível 100 do Cinto de Gilgamesh.
 				Preview: Prévia
 				PreviewStats: Doador previsto:
@@ -2763,6 +2768,14 @@ Mods: {
 				LevelRequired: Nível insuficiente.
 				DivineSkin: Visual: Divino
 				DemonicSkin: Visual: Demoníaco
+				Salvage: Reciclar relíquias
+				SalvagePreview: Você receberá:
+				DivineFragments: Fragmentos Divinos
+				ChooseRelic: Selecione a relíquia que deseja quebrar.
+				SalvageWarning: A quebra destrói esta relíquia e o treinamento dela.
+				ConfirmSalvage: CONFIRMAR: quebrar relíquia
+				NoSpace: Libere um espaço para receber os fragmentos.
+				CursorHelp: Clique: pegar/colocar · direito: 1 · Shift: transferir
 			}
 
 			InscriptionLevel: Inscrição de Seshat +{0}
@@ -2808,7 +2821,7 @@ Mods: {
 				Locations: Localizações
 				Inherited: Poder herdado: {0}
 				Source: Treinar: {0} · trocar
-				TrainingNote: Pontos melhoram os efeitos adaptados ao Terraria. A = distribuição automática; ++ = investir todos os pontos disponíveis. Valores abaixo usam as unidades do efeito (frações para percentuais).
+				TrainingNote: Valores inteiros e percentuais inteiros. O próximo ganho informa os pontos necessários. A = automático; ++ = investir todos.
 				Node: "{0}/{1} pontos · requer nível {2}"
 				Preview: ": {0} → {1} · diferença {2}"
 				Efficiency: XP de prática: ×{0} → ×{1}
@@ -2821,7 +2834,7 @@ Mods: {
 				SynergyNote: Autoridades herdam os poderes e a progressão dos componentes. Efeitos repetidos usam a melhor fonte equipada.
 				FusionCost: + {0} Barras de Luminita + {1} {2}. Manipulador Antigo; Centelha no estágio 7 (reutilizável).
 				NoRecipe: Esta relíquia não possui receita registrada.
-				LocationsNote: Lista calculada das receitas do jogo. Consulte o Guia para grupos de ingredientes e as condições completas.
+				LocationsNote: Receitas e condições abaixo são lidas do jogo.
 				Research: Pesquisa
 				ResearchGoal: Compreensão: {0}/5 práticas · {1}/10 XP de prática.
 				Researched: Compreensão concluída. Práticas: {0} · XP: {1}
@@ -2849,6 +2862,22 @@ Mods: {
 				Unsafe: Destino bloqueado ou inseguro.
 				OutOfCombatRequired: Requer estar fora de combate.
 				NoTargets: Nenhum alvo.
+				WholePreview: " → {0} · ganho {1}"
+				MilestonePreview: " → {0} em {2} pontos · ganho {1}"
+				Discovery: Encontrada em: {0}. Inimigos elegíveis: chance de 1 em 60; chefes: uma relíquia aleatória de qualquer ambiente. A progressão do mundo é respeitada.
+				ChestDiscovery: Baús de mundos novos podem conter relíquias iniciais. Em mundos existentes, procure os inimigos desses ambientes.
+				FragmentRecipe: Também fabricável com {0} Fragmentos Divinos. Quebrar esta relíquia devolve {1}. Use o botão Reciclar relíquias no inventário.
+				HabitatSurface: Superfície
+				HabitatCavern: Cavernas
+				HabitatDesert: Deserto
+				HabitatSnow: Neve
+				HabitatJungle: Selva
+				HabitatOcean: Oceano
+				HabitatUnderworld: Submundo
+				HabitatDungeon: Masmorra
+				HabitatHallow: Sagrado
+				HabitatEvil: Corrupção ou Carmim
+				HabitatSpace: Espaço
 			}
 		}
 

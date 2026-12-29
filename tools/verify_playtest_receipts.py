@@ -32,14 +32,23 @@ def main():
     summary=read(AREA/'training-summary.json');checks=read(AREA/'training-checks.json')
     assert summary['complete'] and summary['failed']==0 and summary['checks']==26 and len(checks)==26 and all(row['ok'] for row in checks)
     scenarios['training_and_ui']={'assertions':26,'failed':0}
-    assert 'MYTHIC_CHECK_OK 1851' in (ROOT/'.artifacts/headless/headless-check.log').read_text(encoding='utf-8')
+    summary=read(AREA/'cursor-summary.json');checks=read(AREA/'cursor-checks.json')
+    # One optional setup click stores the item left on the cursor by native crafting.
+    assert summary['complete'] and summary['failed']==0 and summary['checks']==len(checks) and len(checks) in (51,52) and all(row['ok'] for row in checks)
+    names={row['name'] for row in checks}
+    assert {'cursor_replay_does_not_duplicate','round_trip_conserves_all_items','compact_hud_is_removed','server:native_exploration_loot_hook'}<=names
+    for relic in ['GiantHeart','MerlinRobe','BaldurShield','ReinforcedIcarusWings','DivineSpark']:
+        assert 'client-a:fragment_cost_consumed_'+relic in names
+    scenarios['cursor_acquisition_and_whole_values']={'assertions':len(checks),'failed':0}
+    assert 'MYTHIC_CHECK_OK 2081' in (ROOT/'.artifacts/headless/headless-check.log').read_text(encoding='utf-8')
     report={'version':VERSION,'artifact_sha256':digest,'relics_per_client':128,'fusions_per_mode':18,
         'network':'two graphical clients and dedicated server on loopback',
-        'scenarios':scenarios,'api_assertions':1851,
+        'scenarios':scenarios,'api_assertions':2081,
         'viewports':{'client_a':[1280,720],'client_b':[1600,900],'single_player':[960,720]},
         'coverage':['equipment and inherited effects','attributes and textures','native combat hits','interface rendering and button handlers',
             'native fusion crafting and reusable catalyst','shared storage and contention','reforge, inscription and assimilation sync',
-            'consensual bonds and preferences','owner reconnect, identity, upgraded item and cooldown','training, research, XP bank and replay protection','live donor preview and confirmed absorption','orbiting swords and 120/140 percent UI scale'],
+            'consensual bonds and preferences','owner reconnect, identity, upgraded item and cooldown','training, research, XP bank and replay protection','live donor preview and confirmed absorption','orbiting swords and 120/140 percent UI scale',
+            'native cursor pickup and placement','single-item right click, merging and shared transfers','cursor request replay','external Arsenal and salvage buttons','confirmed relic salvage','whole-number training previews','native fragment crafting'],
         'limits':['automated scenarios, not all power combinations','no external-network latency or packet-loss coverage','no content modpacks or long-duration campaign'],
         'raw_evidence':'kept locally; profiles, saves, screenshots and logs are excluded from publication'}
     path=ROOT/'Documentation'/f'playtest-{VERSION}.json'

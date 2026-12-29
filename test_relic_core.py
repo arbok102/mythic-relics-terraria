@@ -33,5 +33,5 @@ def make_test(name):
 
 
 source = (ROOT / "Tests/CoreTests/Program.cs").read_text(encoding="utf-8")
-for case in re.findall(r'\["([a-z0-9_]+)"\] =', source):
+for case in sorted(set(re.findall(r'\["([a-z0-9_]+)"\]\s*=', source))):
     setattr(RelicCoreTests, "test_" + case, make_test(case))

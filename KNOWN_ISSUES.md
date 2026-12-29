@@ -1,4 +1,4 @@
-# Limitações da versão 0.5.0
+# Limitações da versão 0.6.0
 
 Os 128 itens possuem receitas e efeitos. As 18 Autoridades herdam os componentes e suas interfaces,
 com sinergias próprias; a Centelha possui oito estágios persistentes. Isto ainda é uma versão de desenvolvimento, com diferenças em relação
@@ -37,3 +37,6 @@ ao planejamento completo:
 - As artes atuais de 48×48 foram preservadas por escolha do usuário nesta atualização.
   Não são anunciadas como originais nativos 32×32.
 - Visual Divino/Demoníaco na tela Tsukumogami é uma escolha cosmética; não cria novos itens.
+
+- Relíquias em baús são adicionadas apenas durante a criação de mundos novos; os drops de inimigos funcionam em mundos existentes.
+- Ganhos numéricos são agrupados em unidades inteiras ou pontos percentuais inteiros. Nem todo ponto investido produz aumento imediato; a prévia indica o próximo marco.

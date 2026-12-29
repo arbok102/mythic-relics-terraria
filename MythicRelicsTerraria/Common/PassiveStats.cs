@@ -7,7 +7,7 @@ namespace MythicRelicsTerraria.Common;
 
 internal static class PassiveStats
 {
-    private static float Scale(Player player,EffectId effect,float value)=>value*(1+.5f*(float)player.GetModPlayer<RelicTrainingPlayer>().GrowthFor(effect));
+    private static float Scale(Player player,EffectId effect,float value)=>TrainingScaling.LegacyScale(effect,value,player.GetModPlayer<RelicTrainingPlayer>().GrowthFor(effect));
     public static void Apply(Player player, RelicPlayer relics)
     {
         if (relics.Enabled(EffectId.GiantLife)) player.statLifeMax2 += (int)Scale(player,EffectId.GiantLife,40);

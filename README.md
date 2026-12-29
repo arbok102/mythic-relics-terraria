@@ -1,15 +1,18 @@
 # Mythic Relics — Terraria Edition
 
 Mod de relíquias para tModLoader 2026.10 / .NET 8, em desenvolvimento.
-**Versão 0.5.0: 128 relíquias, diário de progressão e interfaces com os componentes visuais originais.**
+**Versão 0.6.0: 128 relíquias, exploração, Fragmentos Divinos e armazenamento com itens no cursor.**
+
+As relíquias comuns são encontradas na exploração e também fabricadas com Fragmentos Divinos.
+O botão Reciclar relíquias quebra exemplares com confirmação. Veja [obtenção e receitas](RECIPES.md).
 
 O diário mostra XP, níveis, pontos, melhorias individuais, pesquisa, poderes ativos e sinergias.
+As melhorias usam valores inteiros e percentuais inteiros, indicando o próximo ganho. O HUD compacto foi removido.
 P abre o diário; V usa o poder selecionado. Hermes e Gilgamesh têm grades de dez colunas,
 busca, filtros, organização e transferências com empilhamento. Tsukumogami separa prévia e
 confirmação da absorção. Os modos e dados anteriores foram preservados.
 
-Os 128 itens usam as artes fornecidas na folha numerada 001–128. Os números aparecem no menu
-e nos tooltips. As 18 Autoridades Divinas herdam os poderes e interfaces de seus componentes,
+Os 128 itens usam as artes fornecidas na folha numerada 001–128. A numeração fica nos dados internos. As 18 Autoridades Divinas herdam os poderes e interfaces de seus componentes,
 com uma sinergia adicional por Autoridade e sem duplicar efeitos ao equipar o componente junto.
 Veja a [prévia e o mapeamento das artes](Art/README.md).
 
@@ -21,6 +24,9 @@ lunares no Ancient Manipulator, em um mundo pós-Moon Lord.
 As relíquias funcionam em slots nativos de acessórios. Abra o inventário e clique em **Relíquias**
 para abrir o diário. A aba Detalhes permite configurar efeitos e escolher o poder manual.
 Configurações do servidor têm prioridade. As teclas P e V podem ser alteradas nos controles.
+
+Use o botão **Arsenal de Gilgamesh** do inventário para abrir o cinto, sem tecla dedicada.
+Clique para pegar e colocar itens, empilhar e trocar; botão direito move uma unidade e Shift transfere pilhas.
 
 Use o **botão direito** nos itens Hermes, Brokk, Olhos Dourados, Seshat, Tártaro, Gilgamesh,
 Loki, Dióscuros e nas duas relíquias Tsukumogami para configurar seus sistemas.

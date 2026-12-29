@@ -8,5 +8,5 @@ public sealed class PhoenixFeather : RelicAccessory {
 
  public override void SetDefaults() { Item.width=24; Item.height=24; Item.accessory=true; Item.rare=ItemRarityID.LightRed; Item.value=Item.buyPrice(gold:5); }
  public override void UpdateAccessory(Player player, bool hideVisual) => player.GetModPlayer<RelicPlayer>().Equip(RelicId.PhoenixFeather);
- public override void AddRecipes() { CreateRecipe().AddIngredient(ItemID.Feather).AddIngredient(ItemID.HellstoneBar, 10).AddTile(TileID.Anvils).Register(); }
+ public override void AddRecipes() => global::MythicRelicsTerraria.Systems.RelicDiscoverySystem.AddRecipe(this,RelicId.PhoenixFeather);
 }

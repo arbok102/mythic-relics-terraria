@@ -115,7 +115,7 @@ var tests = new Dictionary<string, Action>
     ["catalog_unique_stable_ids"] = () => {
         Check(EffectCatalog.All.Select(e => e.Key).Distinct().Count() == EffectCatalog.All.Count, "Unique IDs");
         for (int i = 0; i < EffectCatalog.All.Count; i++) Check((int)EffectCatalog.All[i].Id == i, "Stable wire index");
-        Check(EffectCatalog.All.Count > 128 && RelicWire.Version == 6, "Transactional inventory sync uses protocol v6");
+        Check(EffectCatalog.All.Count > 128 && RelicWire.Version == 7, "Cursor transactions use protocol v7");
     },
     ["wire_roundtrip"] = () => {
         var packets = new[] {
@@ -195,7 +195,7 @@ string? selected = args.FirstOrDefault();
 tests["workbench_command_wire"] = () => {
     var c = new WorkbenchCommand(RelicWorkbench.Forge, WorkbenchOperation.Reforge, 75, 10, 0, 81, 3507, 81, 1, 123456789UL);
     Check(Roundtrip(new(RelicMessage.Workbench, 2, Command: c)).Command == c, "Workbench fields roundtrip");
-    foreach (var invalid in new[] { c with { Revision = -1 }, c with { InventorySlot = 58 }, c with { Slot = 128 }, c with { Workbench = (RelicWorkbench)255 }, c with { ExpectedStack = -1 } })
+    foreach (var invalid in new[] { c with { Revision = -1 }, c with { InventorySlot = 59 }, c with { Slot = 128 }, c with { Workbench = (RelicWorkbench)255 }, c with { ExpectedStack = -1 } })
     { using var bytes = new MemoryStream(); using var writer = new BinaryWriter(bytes); RelicWire.Write(writer, new(RelicMessage.Workbench, 2, Command: invalid)); ExpectInvalid(bytes.ToArray()); }
 };
 tests["vault_chunk_wire_bounds"] = () => {
@@ -306,6 +306,8 @@ tests["training_real_previews"] = () => {
     foreach(var profile in TrainingCatalog.All.Values){
         var state=new RelicTrainingState();state.Award(4970,profile);
         foreach(var rule in RelicRuntimeCatalog.ById[profile.Id].Rules){
+            if(rule.Kind is PassiveKind.Reflect or PassiveKind.SlowProjectiles)
+                Check(TrainingScaling.Evaluate(rule,state,100).Value==rule.Value,"Binary projectile controls never advertise numeric growth");
             var node=TrainingScaling.Node(profile,rule.Id);if(node==null)continue;
             float before=TrainingScaling.Evaluate(rule,state,1,node.Id).Value;
             state.Invest(profile,node.Id);float actual=TrainingScaling.Evaluate(rule,state).Value;
@@ -320,6 +322,32 @@ tests["training_wire_bounds"] = () => {
     var sync=Roundtrip(new(RelicMessage.TrainingSync,1,Body:new byte[48000]));Check(sync.Body!.Length==48000,"Bounded snapshot");
 };
 
+tests["whole_training_values"] = () => {
+    foreach(var profile in TrainingCatalog.All.Values){
+        var state=new RelicTrainingState();state.Award(4970,profile);
+        foreach(var rule in RelicRuntimeCatalog.ById[profile.Id].Rules.Where(r=>TrainingScaling.Numeric(r.Kind))){
+            float value=TrainingScaling.Evaluate(rule,state).Value;
+            Check(value+.0001>=rule.Value,"Base effect must not be lost: "+rule.Id);
+            float units=value*(TrainingScaling.Percent(rule)?100:1);
+            Check(Math.Abs(units-Math.Round(units))<.001,"Whole displayed units: "+rule.Id);
+        }
+    }
+};
+tests["acquisition_economy"] = () => {
+    Check(RelicAcquisition.All.Count==109,"109 common relics found and crafted");
+    foreach(var entry in RelicAcquisition.All.Values){
+        Check(RelicAcquisition.Pool(entry.Habitat,entry.Tier).Contains(entry.Id),"Discoverable in own habitat");
+        Check(!FusionCatalog.IsFusion(entry.Id)&&entry.CraftCost>entry.SalvageYield&&entry.SalvageYield>=1,"No fragment profit loop");
+        Check(!RelicAcquisition.Pool(entry.Habitat,entry.Tier-1).Contains(entry.Id),"Tier-gated discovery");
+    }
+};
+tests["cursor_slot_is_reserved"] = () => {
+    foreach(var operation in Enum.GetValues<WorkbenchOperation>()){
+        var command=new WorkbenchCommand(RelicWorkbench.Hermes,operation,0,58,0,0,0,0,0);
+        bool cursor=operation is WorkbenchOperation.CursorLeft or WorkbenchOperation.CursorRight or WorkbenchOperation.CursorBladeLeft or WorkbenchOperation.CursorBladeRight;
+        Check(WorkbenchRules.Valid(command)==cursor,"Only cursor moves may consume the native mouse slot: "+operation);
+    }
+};
 foreach (var test in tests.Where(t => selected == null || t.Key == selected))
 {
     try { test.Value(); Console.WriteLine($"PASS {test.Key}"); }

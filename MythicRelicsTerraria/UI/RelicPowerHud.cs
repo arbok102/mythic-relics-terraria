@@ -13,7 +13,7 @@ using Terraria.UI;
 
 namespace MythicRelicsTerraria.UI;
 
-[Autoload(Side=ModSide.Client)]
+[Autoload(false)]
 public sealed class RelicPowerHud : ModSystem
 {
     public override void ModifyInterfaceLayers(List<GameInterfaceLayer> layers)

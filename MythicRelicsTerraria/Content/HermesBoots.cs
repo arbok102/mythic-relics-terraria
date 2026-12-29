@@ -11,5 +11,5 @@ public sealed class HermesBoots : RelicAccessory {
  public override bool CanRightClick() => true;
  public override bool ConsumeItem(Player player) => false;
  public override void RightClick(Player player) => global::MythicRelicsTerraria.Systems.RelicInteractionSystem.Open(player, RelicId.HermesBoots);
- public override void AddRecipes() { CreateRecipe().AddIngredient(ItemID.HermesBoots).AddIngredient(ItemID.GoldBar, 5).AddTile(TileID.Anvils).Register(); }
+ public override void AddRecipes() => global::MythicRelicsTerraria.Systems.RelicDiscoverySystem.AddRecipe(this,RelicId.HermesBoots);
 }

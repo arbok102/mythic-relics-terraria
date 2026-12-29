@@ -8,5 +8,5 @@ public sealed class NjordRing : RelicAccessory {
 
  public override void SetDefaults() { Item.width=24; Item.height=24; Item.accessory=true; Item.rare=ItemRarityID.Orange; Item.value=Item.buyPrice(gold:3); }
  public override void UpdateAccessory(Player player, bool hideVisual) => player.GetModPlayer<RelicPlayer>().Equip(RelicId.NjordRing);
- public override void AddRecipes() { CreateRecipe().AddIngredient(ItemID.Flipper).AddIngredient(ItemID.SilverBar, 5).AddTile(TileID.Anvils).Register(); }
+ public override void AddRecipes() => global::MythicRelicsTerraria.Systems.RelicDiscoverySystem.AddRecipe(this,RelicId.NjordRing);
 }

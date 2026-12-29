@@ -35,22 +35,7 @@ public sealed class CatalogRelic : RelicAccessory
     {
         if (FusionCatalog.ById.TryGetValue(relic, out var fusion)) { FusionRecipes.AddAuthorityRecipe(this, fusion); return; }
         if (relic == RelicId.DivineSpark) { FusionRecipes.AddSparkRecipe(this); return; }
-        Recipe recipe = CreateRecipe();
-        int tier = Definition.Tier;
-        switch (tier)
-        {
-            case 0: recipe.AddRecipeGroup(RecipeGroupID.IronBar, 6).AddIngredient(ItemID.FallenStar, 3); break;
-            case 1: recipe.AddRecipeGroup(RecipeGroupID.IronBar, 12).AddIngredient(ItemID.FallenStar, 5).AddIngredient(ItemID.Lens, 2); break;
-            case 2: recipe.AddRecipeGroup("MythicRelicsTerraria:EvilBars", 10).AddIngredient(ItemID.Bone, 25); break;
-            case 3: recipe.AddRecipeGroup("MythicRelicsTerraria:MythrilBars", 8).AddIngredient(ItemID.SoulofLight, 5).AddIngredient(ItemID.SoulofNight, 5); break;
-            case 4: recipe.AddIngredient(ItemID.HallowedBar, 12).AddIngredient(ItemID.SoulofMight, 5); break;
-            case 5: recipe.AddIngredient(ItemID.ChlorophyteBar, 15).AddIngredient(ItemID.Ectoplasm, 5); break;
-            default: recipe.AddIngredient(ItemID.LunarBar, 10).AddIngredient(ItemID.FragmentSolar, 5)
-                .AddIngredient(ItemID.FragmentVortex, 5).AddIngredient(ItemID.FragmentNebula, 5).AddIngredient(ItemID.FragmentStardust, 5); break;
-        }
-        recipe.AddTile(tier >= 6 ? TileID.LunarCraftingStation : tier >= 3 ? TileID.MythrilAnvil : TileID.Anvils);
-        if (tier > 0) recipe.AddCondition(new Condition(Language.GetText($"Mods.MythicRelicsTerraria.UI.Tier{tier}"), () => TierUnlocked(tier)));
-        recipe.Register();
+        RelicDiscoverySystem.AddRecipe(this,relic);
     }
     public static bool TierUnlocked(int tier) => tier switch
     {

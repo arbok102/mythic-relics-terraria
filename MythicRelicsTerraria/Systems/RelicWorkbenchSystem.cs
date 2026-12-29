@@ -134,13 +134,13 @@ public sealed class RelicWorkbenchSystem : ModSystem
     }
     public string Execute(Player player, WorkbenchCommand command)
     {
-        if (!WorkbenchRules.Valid(command) || !RelicInteractionSystem.Owns(player, Required(command.Workbench))) return "Denied";
+        if (!WorkbenchRules.Valid(command) || command.Workbench!=RelicWorkbench.Salvage&&!RelicInteractionSystem.Owns(player, Required(command.Workbench))) return "Denied";
         EffectId permission = command.Workbench switch {
             RelicWorkbench.Hermes => EffectId.HermesBoots_SharedStorage, RelicWorkbench.Arsenal => EffectId.GilgameshBelt_ArsenalEcho,
             RelicWorkbench.Forge => EffectId.FlamingGoldenEyes_ControlledReforge, RelicWorkbench.Seshat => EffectId.SeshatSeal_Inscription,
             RelicWorkbench.Armor => EffectId.TsukumogamiArmor_ArmorAssimilation, RelicWorkbench.Weapon => EffectId.TsukumogamiSword_WeaponAssimilation,
             RelicWorkbench.Legion => EffectId.TartarusSeed_CapturedLegion, _ => EffectId.BrokkBracelet_AreaMining };
-        if (!player.GetModPlayer<RelicPlayer>().Preferences.IsEnabled(permission) || !ModContent.GetInstance<RelicConfig>().Allows(EffectCatalog.Get(permission))) return "Denied";
+        if (command.Workbench!=RelicWorkbench.Salvage&&(!player.GetModPlayer<RelicPlayer>().Preferences.IsEnabled(permission) || !ModContent.GetInstance<RelicConfig>().Allows(EffectCatalog.Get(permission)))) return "Denied";
         lock (gate)
         {
             var record = For(player); var vault = command.Workbench == RelicWorkbench.Hermes ? Shared : record;
@@ -164,6 +164,40 @@ public sealed class RelicWorkbenchSystem : ModSystem
         Item source = c.InventorySlot >= 0 ? player.inventory[c.InventorySlot] : null;
         switch (c.Operation)
         {
+            case WorkbenchOperation.CursorLeft:case WorkbenchOperation.CursorRight:
+            case WorkbenchOperation.CursorBladeLeft:case WorkbenchOperation.CursorBladeRight:
+                if(c.Workbench is not (RelicWorkbench.Hermes or RelicWorkbench.Arsenal)||c.InventorySlot!=58||source==null||!Matches(source,c))return "InvalidItem";
+                bool bladeMove=c.Operation is WorkbenchOperation.CursorBladeLeft or WorkbenchOperation.CursorBladeRight;
+                bool one=c.Operation is WorkbenchOperation.CursorRight or WorkbenchOperation.CursorBladeRight;
+                int storageSlot=c.Slot;
+                if(bladeMove)
+                {
+                    if(c.Workbench!=RelicWorkbench.Arsenal||c.Slot>=5||!BladesUnlocked(player))return "LevelRequired";
+                    storageSlot=record.Blades[c.Slot];
+                    if(storageSlot<0){if(source.IsAir)return "InvalidItem";storageSlot=Array.FindIndex(vault.Items,0,StorageCapacity(player,c.Workbench),i=>i.IsAir);}
+                }
+                if(storageSlot<0||storageSlot>=vault.Items.Length)return "NoSpace";
+                bool Accepts(Item item)=>storageSlot<StorageCapacity(player,c.Workbench)&&(c.Workbench==RelicWorkbench.Hermes||item.damage>0&&!item.consumable)&&(!bladeMove||item.DamageType.CountsAsClass(DamageClass.Melee));
+                Item cursorCandidate=source.Clone(),slotCandidate=vault.Items[storageSlot].Clone();
+                if(!RelicStorageMoves.Move(ref cursorCandidate,ref slotCandidate,one,Accepts))return "InvalidItem";
+                if(!FitsItem(cursorCandidate)||!FitsItem(slotCandidate))return "TooLarge";
+                Item oldSlot=vault.Items[storageSlot];vault.Items[storageSlot]=slotCandidate;
+                if(!Fits(vault)||!RelicCursorNetwork.FitsReceipt(player,vault,cursorCandidate)){vault.Items[storageSlot]=oldSlot;return "TooLarge";}
+                player.inventory[58]=cursorCandidate;
+                if(slotCandidate.IsAir||slotCandidate.type!=oldSlot.type||slotCandidate.prefix!=oldSlot.prefix)
+                    for(int i=0;i<5;i++)if(record.Blades[i]==storageSlot)record.Blades[i]=-1;
+                if(bladeMove&&!slotCandidate.IsAir)record.Blades[c.Slot]=storageSlot;
+                SyncInventory(player,58);return "Success";
+            case WorkbenchOperation.SalvageRelic:
+                if(c.Workbench!=RelicWorkbench.Salvage||source==null||!Matches(source,c)||!Content.RelicTrainingItem.TryId(source,out var relic))return "InvalidItem";
+                int amount=RelicAcquisition.SalvageYield(relic);if(amount<=0)return "InvalidItem";
+                int fragmentType=ModContent.ItemType<Content.DivineFragment>();
+                int target=Enumerable.Range(0,50).FirstOrDefault(i=>i!=c.InventorySlot&&player.inventory[i].type==fragmentType&&player.inventory[i].stack+amount<=player.inventory[i].maxStack,-1);
+                if(target<0)target=Enumerable.Range(0,50).FirstOrDefault(i=>i==c.InventorySlot&&source.stack==1||player.inventory[i].IsAir,-1);
+                if(target<0)return "NoSpace";
+                source.stack--;if(source.stack<=0)source.TurnToAir();
+                if(player.inventory[target].type==fragmentType)player.inventory[target].stack+=amount;else player.inventory[target]=new(fragmentType,amount);
+                SyncInventory(player,c.InventorySlot);if(target!=c.InventorySlot)SyncInventory(player,target);return "Success";
             case WorkbenchOperation.Deposit:case WorkbenchOperation.DepositOne:
                 if (c.Workbench is not (RelicWorkbench.Hermes or RelicWorkbench.Arsenal) || c.Slot >= vault.Items.Length || source == null || source.IsAir ||
                     !Matches(source, c) || c.Slot >= StorageCapacity(player, c.Workbench) || (c.Workbench == RelicWorkbench.Arsenal && (source.damage <= 0 || source.consumable))) return "InvalidItem";

@@ -24,6 +24,7 @@ public sealed class RelicJournalSystem : ModSystem
     private UserInterface controller;
     private RelicJournal menu;
     private GameTime time=new();
+    public bool IsOpen=>menu?.Visible==true;
     public override void Load(){menu=new();menu.Activate();controller=new();controller.SetState(menu);}
     public void Open(){RelicMenus.CloseAll();Main.playerInventory=true;menu.Open();}
     public void Close()=>menu?.Close();
@@ -125,13 +126,13 @@ internal sealed class RelicJournal : UIState
         Label(milestone?(root==RelicId.DivineSpark?Language.GetTextValue("Mods.MythicRelicsTerraria.UI.SparkStage",stage,Language.GetTextValue("Mods.MythicRelicsTerraria.UI.SparkStage"+stage)):T("AnantaProgress",stage)):T("Level",state.Level,state.Available),width*.48f,2,.72f,RelicTheme.Gold);
         var xp=milestone?new RelicExperienceBar(()=>(float)stage/(root==RelicId.DivineSpark?7:5)):new RelicExperienceBar(()=>data.StateFor(source));
         xp.Left.Set(width*.48f,0);xp.Top.Set(29,0);xp.Width.Set(width*.48f-22,0);panel.Append(xp);
-        Label(milestone?T("BossProgress"):T("Experience",state.Experience.ToString("0.0"),RelicTrainingState.Threshold(Math.Min(100,state.Level+1)).ToString("0.0")),width*.48f,56,.62f,RelicTheme.Muted);
+        Label(milestone?T("BossProgress"):T("Experience",Math.Floor(state.Experience).ToString("0"),Math.Ceiling(RelicTrainingState.Threshold(Math.Min(100,state.Level+1))).ToString("0")),width*.48f,56,.62f,RelicTheme.Muted);
         Label(T("SparkSlots",Main.LocalPlayer.inventory.Concat(Main.LocalPlayer.armor).Where(DivineSparkProgress.IsSpark).Select(i=>i.GetGlobalItem<DivineSparkProgress>().Stage).DefaultIfEmpty(0).Max(),AnantaAccessorySlot.EnabledCount(Main.LocalPlayer)),8,83,.64f,RelicTheme.Muted);
         var sidebar=List(0,112,left-8,height-188,out _);
         foreach(Item item in items)
         {
             var current=item;RelicTrainingItem.TryId(item,out var id);
-            var row=new RelicButton((Owner.Equipped.Contains(item)?"◆ ":"")+RelicArtCatalog.Get(id).Number.ToString("000")+" "+Name(id),.66f){Selected=current==selectedItem};
+            var row=new RelicButton((Owner.Equipped.Contains(item)?"◆ ":"")+Name(id),.66f){Selected=current==selectedItem};
             row.Width.Set(0,1);row.Height.Set(42,0);row.OnLeftClick+=(_,_)=>{selected=current.GetGlobalItem<RelicTrainingItem>().Identity;source=id;contentBar=null;Refresh();};sidebar.Add(row);
         }
         string[] tabs={"Upgrades","Details","Synergies","Locations"};
@@ -156,15 +157,21 @@ internal sealed class RelicJournal : UIState
                 int index=i;var node=profile.Nodes[i];bool unlocked=state.Level>=node.Unlock;
                 var card=new RelicPanel("card");card.Width.Set(0,1);card.SetPadding(9);
                 var effects=RelicRuntimeCatalog.ById[source].Rules.Where(rule=>TrainingScaling.Node(profile,rule.Id)?.Id==node.Id&&TrainingScaling.Numeric(rule.Kind)).ToArray();
-                string values=string.Join("\n",effects.Select(rule=>
-                {float current=TrainingScaling.Evaluate(rule,state).Value,next=TrainingScaling.Evaluate(rule,state,1,node.Id).Value;
-                    return Language.GetTextValue($"Mods.MythicRelicsTerraria.Effects.{EffectCatalog.Get(rule.Id).Key}.Name")+T("Preview",current.ToString("0.######"),next.ToString("0.######"),(next-current).ToString("+0.######;-0.######;0"));}));
-                foreach(var effect in EffectCatalog.ByRelic[source].Where(effect=>TrainingScaling.LegacyBase(effect)!=null&&TrainingScaling.Node(profile,effect)?.Id==node.Id))
+                string Preview(EffectId effect,Func<int,float> evaluate,bool percent)
                 {
-                    float current=TrainingScaling.LegacyValue(effect,state),next=TrainingScaling.LegacyValue(effect,state,1,node.Id);
-                    values+=(values.Length>0?"\n":"")+Language.GetTextValue($"Mods.MythicRelicsTerraria.Effects.{EffectCatalog.Get(effect).Key}.Name")+T("Preview",current.ToString("0.######"),next.ToString("0.######"),(next-current).ToString("+0.######;-0.######;0"));
+                    float current=evaluate(0),next=evaluate(1);int needed=1;
+                    int remaining=Math.Max(0,node.Cap-state.Points.GetValueOrDefault(node.Id));
+                    while(next<=current+.00001f&&needed<remaining)next=evaluate(++needed);
+                    string Format(float value,bool signed=false)=>((double)value*(percent?100:1)).ToString(signed?"+0;-0;0":"0")+(percent?"%":"");
+                    string line=Language.GetTextValue($"Mods.MythicRelicsTerraria.Effects.{EffectCatalog.Get(effect).Key}.Name")+": "+Format(current);
+                    if(next>current+.00001f&&remaining>0)line+=T(needed==1?"WholePreview":"MilestonePreview",Format(next),Format(next-current,true),needed);
+                    return line;
                 }
-                string caption=(node.Id.StartsWith("effect_")?Language.GetTextValue($"Mods.MythicRelicsTerraria.Effects.{EffectCatalog.Get(EffectCatalog.ByRelic[source][Math.Min(index,EffectCatalog.ByRelic[source].Length-1)]).Key}.Name"):Pt?node.NamePt:node.NameEn)+"\n"+T("Node",state.Points.GetValueOrDefault(node.Id),node.Cap,node.Unlock)+"\n"+(values.Length==0?T("UtilityNode"):values)+"\n"+T("Efficiency",RelicTrainingItem.Efficiency(profile,state).ToString("0.######"),RelicTrainingItem.Efficiency(profile,state,1,node.Id).ToString("0.######"));
+                var lines=effects.Select(rule=>Preview(rule.Id,extra=>TrainingScaling.Evaluate(rule,state,extra,node.Id).Value,TrainingScaling.Percent(rule))).ToList();
+                foreach(var effect in EffectCatalog.ByRelic[source].Where(effect=>TrainingScaling.LegacyBase(effect)!=null&&TrainingScaling.Node(profile,effect)?.Id==node.Id))
+                    lines.Add(Preview(effect,extra=>TrainingScaling.LegacyValue(effect,state,extra,node.Id),TrainingScaling.LegacyPercent(effect)));
+                string values=string.Join("\n",lines);
+                string caption=(node.Id.StartsWith("effect_")?Language.GetTextValue($"Mods.MythicRelicsTerraria.Effects.{EffectCatalog.Get(EffectCatalog.ByRelic[source][Math.Min(index,EffectCatalog.ByRelic[source].Length-1)]).Key}.Name"):Pt?node.NamePt:node.NameEn)+"\n"+T("Node",state.Points.GetValueOrDefault(node.Id),node.Cap,node.Unlock)+"\n"+(values.Length==0?T("UtilityNode"):values);
                 var description=new RelicParagraph(caption,right-110,.69f,unlocked?RelicTheme.Text:RelicTheme.Muted);card.Append(description);card.Height.Set(Math.Max(104,description.Height.Pixels+22),0);
                 void Small(string caption,float y,Action click,bool enabled){var b=new RelicButton(caption,.65f){Enabled=enabled};b.Width.Set(43,0);b.Height.Set(26,0);b.HAlign=1;b.Top.Set(y,0);b.OnLeftClick+=(_,_)=>click();card.Append(b);}
                 bool can=unlocked&&state.Available>0&&state.Points.GetValueOrDefault(node.Id)<node.Cap;
@@ -198,6 +205,12 @@ internal sealed class RelicJournal : UIState
         }
         else if(tab==3)
         {
+            if(RelicAcquisition.All.TryGetValue(root,out var discovery))
+            {
+                Text(T("Discovery",T("Habitat"+discovery.Habitat)),RelicTheme.Gold);
+                Text(T("ChestDiscovery"));
+                Text(T("FragmentRecipe",discovery.CraftCost,discovery.SalvageYield));
+            }
             int type=FusionRecipes.ItemType(root);bool found=false;
             foreach(var recipe in Main.recipe.Take(Recipe.numRecipes).Where(r=>r.createItem.type==type))
             {found=true;Text(string.Join(" + ",recipe.requiredItem.Where(i=>!i.IsAir).Select(i=>i.Name+" ×"+i.stack)),RelicTheme.Gold);Text(string.Join(", ",recipe.requiredTile.Where(t=>t>=0).Select(t=>Lang.GetMapObjectName(MapHelper.TileToLookup(t,0)))));foreach(var condition in recipe.Conditions)Text(condition.Description.Value);}
@@ -207,7 +220,7 @@ internal sealed class RelicJournal : UIState
         else if(tab==4)
         {
             Owner.Practice.TryGetValue(source,out var practice);bool known=Owner.Knowledge.Contains(source);
-            Text(T(known?"Researched":"ResearchGoal",practice.Uses,practice.Xp.ToString("0.0")),known?RelicTheme.Green:RelicTheme.Text);
+            Text(T(known?"Researched":"ResearchGoal",practice.Uses,Math.Floor(practice.Xp).ToString("0")),known?RelicTheme.Green:RelicTheme.Text);
             Row(T("Research"),()=>Request(TrainingOperation.Research),!known&&practice.Uses>=5&&practice.Xp>=10);
             if(known)Text((Pt?profile.LorePt:profile.LoreEn)+"\n"+T("ResearchResult"));
         }
@@ -219,7 +232,7 @@ internal sealed class RelicJournal : UIState
         Button(T("Research"),left+right*.46f,height-65,right*.29f,()=>{tab=4;Refresh();});
         Button("?",left+right*.77f,height-65,32,()=>{tab=5;Refresh();});
         Button("...",left+right*.77f+36,height-65,32,()=>ModContent.GetInstance<EffectMenuSystem>().Open());
-        Label(T("Pool",Owner.ExperiencePool.ToString("0.0"))+" · "+T(RelicTrainingSystem.Status.Length==0?"Ready":RelicTrainingSystem.Status.StartsWith("open:")?"Success":RelicTrainingSystem.Status),left,height-28,.6f,RelicTheme.Muted);
+        Label(T("Pool",Math.Floor(Owner.ExperiencePool).ToString("0"))+" · "+T(RelicTrainingSystem.Status.Length==0?"Ready":RelicTrainingSystem.Status.StartsWith("open:")?"Success":RelicTrainingSystem.Status),left,height-28,.6f,RelicTheme.Muted);
         Recalculate();
     }
     private void Label(string text,float x,float y,float scale,Color? color=null){var label=new UIText(text,scale){TextColor=color??RelicTheme.Text};label.Left.Set(x,0);label.Top.Set(y,0);panel.Append(label);}

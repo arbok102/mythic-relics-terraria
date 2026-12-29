@@ -14,7 +14,7 @@ Poderes originalmente automáticos, incluindo os ataques de Zeus, Fenrir, Poseid
 
 As fusões preservam os estados de treino dos componentes e a maior inscrição existente. Efeitos repetidos continuam deduplicados. A Centelha mantém os oito estágios por chefes, e Ananta mantém a progressão existente de até cinco espaços extras; estes espaços são acessórios nativos, não uma segunda grade de equipamento criada pelo diário.
 
-Hermes mantém os 20 espaços compartilhados por mundo. O Arsenal mantém 20 espaços, ou 40 com sua Autoridade, e os modos anteriores de combate. A grade tem dez colunas e usa o inventário real; Shift transfere a pilha, botão direito transfere uma unidade, e os controles explícitos permitem selecionar e transferir. O empilhamento usa os hooks do tModLoader. Busca e filtros não alteram os itens armazenados. A ordenação mantém os vínculos das armas.
+Hermes mantém os 20 espaços compartilhados por mundo. O Arsenal mantém 20 espaços, ou 40 com sua Autoridade, e os modos anteriores de combate. A grade tem dez colunas e usa o inventário real; Shift transfere a pilha, botão direito transfere uma unidade, e o clique mantém o item no cursor para colocá-lo em outro espaço. O empilhamento usa os hooks do tModLoader. Busca e filtros não alteram os itens armazenados. A ordenação mantém os vínculos das armas.
 
 Os cinco espaços laterais do Arsenal recuperam o conceito original das espadas orbitais, desbloqueadas no nível 100 do Cinto de Gilgamesh. Vinculam espadas existentes no armazenamento, sem criar cópias transferíveis. Os modos Execução Real, Chuva e Formação Clássica controlam suas trajetórias e alvos. Terraria não possui a durabilidade de armas do Minecraft.
 
@@ -26,6 +26,6 @@ As artes aprovadas e as correções dos arcos foram preservadas. Os sprites atua
 
 A absorção respeita os efeitos nativos que o Terraria permite recuperar de equipamentos. Não executa IA arbitrária de NPCs ou scripts de equipamentos Minecraft. Os adaptadores e limites existentes continuam aplicados a projéteis, efeitos binários e custos de mana/munição.
 
-O servidor valida as operações novas, guarda os estados aceitos e rejeita origens que não pertencem à fusão e requisições repetidas de treinamento. O protocolo é 6; todos os jogadores precisam da mesma versão. As garantias se referem às operações do mod, não à prevenção de inventários editados fora do jogo em um protocolo Terraria que aceita personagens locais.
+O servidor valida as operações novas, guarda os estados aceitos e rejeita origens que não pertencem à fusão e requisições repetidas de treinamento. O protocolo é 7; todos os jogadores precisam da mesma versão. As garantias se referem às operações do mod, não à prevenção de inventários editados fora do jogo em um protocolo Terraria que aceita personagens locais.
 
 As verificações de execução e a inspeção das capturas devem ser concluídas antes da publicação da versão.

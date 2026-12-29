@@ -16,6 +16,7 @@ public static class RelicActivePowers
 {
     public static TrainingAction[] For(RelicId source)
     {
+        if(source is RelicId.GilgameshBelt or RelicId.ArsenalAuthority)return Array.Empty<TrainingAction>();
         var actions=TrainingCatalog.All[source].Actions;
         if(source is RelicId.ReinforcedIcarusWings or RelicId.IcarusWings)
             return new[]{new TrainingAction("icarus_burst",20,"Ímpeto de Ícaro","Icarus burst")};

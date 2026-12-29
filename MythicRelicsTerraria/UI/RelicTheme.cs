@@ -103,10 +103,20 @@ internal sealed class RelicItemSlot : UIElement
     private readonly Action<bool> click;
     public bool Selected {get;set;}
     public bool Locked {get;set;}
+    public bool RepeatRight {get;set;}
+    public string SlotArea {get;set;}
+    public int SlotIndex {get;set;}
+    private ulong nextRight;
     public RelicItemSlot(Func<Item> item,Action<bool> click=null,int size=42)
     { this.item=item;this.click=click;Width.Set(size,0);Height.Set(size,0); }
     public override void LeftClick(UIMouseEvent evt) { base.LeftClick(evt);if(!Locked)click?.Invoke(false); }
-    public override void RightClick(UIMouseEvent evt) { base.RightClick(evt);if(!Locked)click?.Invoke(true); }
+    public override void RightClick(UIMouseEvent evt) { base.RightClick(evt);if(!Locked){nextRight=Main.GameUpdateCount+18;click?.Invoke(true);} }
+    public override void Update(GameTime gameTime)
+    {
+        base.Update(gameTime);
+        if(RepeatRight&&!Locked&&IsMouseHovering&&Main.mouseRight&&!Main.mouseRightRelease&&Main.GameUpdateCount>=nextRight)
+        {nextRight=Main.GameUpdateCount+8;click?.Invoke(true);}
+    }
     protected override void DrawSelf(SpriteBatch batch)
     {
         var bounds=GetDimensions().ToRectangle();RelicTheme.Slot(batch,bounds,Selected,Locked);

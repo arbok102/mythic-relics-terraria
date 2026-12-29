@@ -87,6 +87,7 @@ internal static class RelicNetwork
             }
             SendSnapshot(player);
             RelicWorkbenchNetwork.Sync(player);
+            RelicCursorNetwork.Resume(player);
             foreach(var item in player.GetModPlayer<RelicTrainingPlayer>().AccessibleItems().Take(1))RelicTrainingSystem.Sync(player,item);
             return;
         }

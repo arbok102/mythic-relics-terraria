@@ -6,7 +6,7 @@ e pelas preferências do personagem. Configurar não exige consumir a relíquia.
 
 | Relíquia | Interface e uso |
 |---|---|
-| Hermes | Correio compartilhado com 20 espaços por mundo. Selecione um espaço do inventário e um do cofre, depois **Depositar**. Para retirar, escolha um espaço vazio no inventário. |
+| Hermes | Correio compartilhado com 20 espaços por mundo. Clique para pegar um item no cursor e clique para colocar; botão direito move uma unidade. |
 | Brokk | Configure largura/altura de 1 a 9, área, veios e limite de até 160 blocos. A picareta e proteções nativas continuam valendo. |
 | Olhos Dourados | Selecione equipamento, um prefixo compatível e **Aplicar modificador**. O custo aparece em cobre. |
 | Seshat | Selecione equipamento e **Aprimorar**. Até +10; custos crescentes. Dados da inscrição acompanham o item salvo. |
@@ -36,7 +36,7 @@ A assimilação consome o equipamento selecionado e guarda seus dados como memó
 Memórias não são itens para retirada. Equipamentos do mesmo tipo não podem ser assimilados duas vezes.
 
 Depósitos, retiradas, compras e assimilação são validados pelo servidor. Uma seleção desatualizada
-é recusada e sincronizada novamente. Ao retirar itens, escolha primeiro o espaço vazio do inventário.
+é recusada e sincronizada novamente. Ao retirar, o item permanece no cursor até ser colocado em um espaço.
 Reforja e inscrições usam moedas vanilla no inventário, incluindo os espaços de moedas.
 No multiplayer, a confirmação atualiza os espaços alterados do inventário e seus dados de inscrição.
 Abrir outro menu fecha o anterior; espaços e efeitos mantêm ordem estável.
@@ -48,7 +48,7 @@ Os limites de compatibilidade estão em [KNOWN_ISSUES.md](KNOWN_ISSUES.md).
 P abre o diário de XP e melhorias; V ativa o poder manual escolhido. Os poderes automáticos
 continuam automáticos. [Consulte os controles e a adaptação](Documentation/original-ui-port.md).
 
-Hermes e Gilgamesh usam dez colunas e o inventário real: selecione os espaços e use os botões,
+Hermes e Gilgamesh usam dez colunas e o inventário real: clique para pegar e colocar no cursor,
 Shift para transferir uma pilha ou botão direito para uma unidade. A busca e os filtros mantêm
 os itens e seus dados. Ordenar reorganiza o armazenamento e preserva vínculos de espadas.
 Gilgamesh mantém seus modos anteriores, além de cinco espadas orbitais desbloqueadas no
@@ -60,3 +60,10 @@ inventário e use Prévia. Somente CONFIRMAR consome um doador compatível após
 O item vivo selecionado recebe XP. As memórias existentes continuam por personagem e mundo.
 O limite real é de três memórias simultâneas; armaduras respeitam cabeça, corpo e pernas.
 A escolha Divina/Demoníaca modifica apenas os detalhes cosméticos da mesma tela.
+
+## Obtenção e controles na 0.6.0
+
+O botão externo **Arsenal de Gilgamesh** abre o cinto. Gilgamesh e sua Autoridade não usam V para abrir o armazenamento.
+Clique esquerdo pega, coloca, empilha ou troca; direito move uma unidade. Shift transfere diretamente.
+As cinco posições de espadas aceitam uma espada do cursor quando desbloqueadas.
+**Reciclar relíquias** mostra o retorno antes de confirmar a quebra. Números de catálogo e o HUD compacto não aparecem no jogo.

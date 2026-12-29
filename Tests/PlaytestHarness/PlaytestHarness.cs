@@ -122,6 +122,7 @@ public sealed class PlaytestSystem : ModSystem
         if (Main.dedServ || role == "solo")
         {
             Main.hardMode = NPC.downedMoonlord = NPC.downedGolemBoss = NPC.downedPlantBoss = true;
+            NPC.downedBoss1=NPC.downedBoss2=NPC.downedBoss3=true;
             NPC.downedMechBoss1 = NPC.downedMechBoss2 = NPC.downedMechBoss3 = true;
         }
     }
@@ -163,6 +164,40 @@ public sealed class PlaytestSystem : ModSystem
     {
         string op = Arg("op");
         if (op == "snapshot") return;
+        if(op=="loot")
+        {
+            Player owner=Main.player.First(p=>p.active);
+            var before=Main.item.Select(i=>i.active&&RelicTrainingItem.TryId(i,out _)).ToArray();
+            int index=NPC.NewNPC(new EntitySource_Misc("MythicLootFixture"),(int)owner.position.X,(int)owner.position.Y,ModContent.NPCType<PlaytestTarget>());
+            NPC npc=Main.npc[index];npc.value=10000;npc.boss=true;npc.StrikeInstantKill();
+            var drops=Main.item.Where((item,i)=>item.active&&!before[i]&&RelicTrainingItem.TryId(item,out _)).ToArray();
+            Check(drops.Length==1&&drops.All(item=>RelicTrainingItem.TryId(item,out var id)&&RelicAcquisition.All.ContainsKey(id)),"native_exploration_loot_hook");return;
+        }
+        if(op=="cursor")
+        {RelicCursorNetwork.Request(Enum.Parse<RelicWorkbench>(Arg("kind")),Number("slot"),Number("one")!=0,Number("blade")!=0);return;}
+        if(op=="cursor_replay")
+        {
+            var old=(WorkbenchCommand)typeof(RelicCursorNetwork).GetField("pending",BindingFlags.Static|BindingFlags.NonPublic).GetValue(null);
+            var packet=ModLoader.GetMod("MythicRelicsTerraria").GetPacket();RelicWire.Write(packet,new(RelicMessage.Workbench,(byte)Main.myPlayer,Command:old));packet.Send();return;
+        }
+        if(op=="inventory_button")
+        {
+            RelicMenus.CloseAll();Main.playerInventory=true;
+            var root=(UIElement)Get(ModContent.GetInstance<RelicAccessButtons>(),"state");
+            root.Update(new GameTime());
+            var button=Descendants(root).OfType<UITextPanel<string>>().First(e=>e.Text.Contains(Arg("text"),StringComparison.Ordinal));
+            button.LeftClick(new UIMouseEvent(button,button.GetDimensions().Center()));return;
+        }
+        if(op=="cell")
+        {
+            var menu=Get(ModContent.GetInstance<RelicWorkbenchUI>(),"menu");
+            var kind=(RelicWorkbench)Get(menu,"kind");int count=RelicWorkbenchSystem.VisibleStorageSlots(Main.LocalPlayer,kind);
+            int offset=Arg("area")=="inventory"?count:Arg("area")=="blade"?count+50:0;
+            var cell=Descendants((UIElement)menu).First(e=>e.GetType().Name=="RelicItemSlot"&&(string)e.GetType().GetProperty("SlotArea").GetValue(e)==Arg("area")&&(int)e.GetType().GetProperty("SlotIndex").GetValue(e)==Number("slot"));
+            var ev=new UIMouseEvent(cell,cell.GetDimensions().Center());if(Number("one")!=0)cell.RightClick(ev);else cell.LeftClick(ev);
+            Check(true,"cell_event",new{area=Arg("area"),slot=Number("slot"),cursor=Main.mouseItem.type,inventory=Main.LocalPlayer.inventory[Number("slot")].type,shift=Main.keyState.IsKeyDown(Microsoft.Xna.Framework.Input.Keys.LeftShift)});
+            screenshot=Arg("capture","cursor");return;
+        }
         if (op == "scale") { typeof(Main).GetField("_uiScaleWanted",BindingFlags.Static|BindingFlags.NonPublic).SetValue(null,Number("percent",100)/100f);Main.FixUIScale(); return; }
         if (op == "combat")
         {
@@ -189,7 +224,7 @@ public sealed class PlaytestSystem : ModSystem
         if(op=="fixture_item")
         {
             Player player=Main.dedServ?Main.player.First(p=>p.active&&p.name==Arg("player")):Main.LocalPlayer;
-            int slot=Number("slot",2);player.inventory[slot]=new(ItemID.Search.GetId(Arg("item","Wood")),Number("stack",77));
+            int slot=Number("slot",2);int type=Enum.TryParse<RelicId>(Arg("item"),out var relic)?FusionRecipes.ItemType(relic):ItemID.Search.GetId(Arg("item","Wood"));player.inventory[slot]=new(type,Number("stack",77));
             RelicWorkbenchSystem.SyncInventory(player,slot);RelicWorkbenchNetwork.Sync(player);return;
         }
         if(op=="fixture_training")
@@ -257,6 +292,7 @@ public sealed class PlaytestSystem : ModSystem
     }
     private void Craft()
     {
+        if(!FusionCatalog.ById.ContainsKey(Enum.Parse<RelicId>(Arg("relic")))){CraftCommon();return;}
         var id = Enum.Parse<RelicId>(Arg("relic")); var fusion = FusionCatalog.ById[id]; var player = Main.LocalPlayer;
         for (int i = 20; i < 50; i++) player.inventory[i] = new();
         int slot = 20; foreach (var component in fusion.Components) player.inventory[slot++] = new(FusionRecipes.ItemType(component));
@@ -270,6 +306,19 @@ public sealed class PlaytestSystem : ModSystem
         Check(Main.mouseItem.type == FusionRecipes.ItemType(id), "native_craft_result_" + id);
         Check(fusion.Components.All(c => !player.inventory.Any(i => i.type == FusionRecipes.ItemType(c))), "components_consumed_" + id);
         Check(spark.stack == 1 && spark.GetGlobalItem<DivineSparkProgress>().Stage == 7, "catalyst_preserved_" + id);
+    }
+    private void CraftCommon()
+    {
+        var id=Enum.Parse<RelicId>(Arg("relic"));var player=Main.LocalPlayer;
+        for(int i=20;i<50;i++)player.inventory[i]=new();
+        int cost=RelicAcquisition.CraftCost(id),fragmentType=ModContent.ItemType<DivineFragment>();player.inventory[20]=new(fragmentType,cost);
+        int before=player.inventory.Where(item=>item.type==fragmentType).Sum(item=>item.stack);
+        foreach(int station in new[]{TileID.Anvils,TileID.MythrilAnvil,TileID.LunarCraftingStation})player.adjTile[station]=true;
+        Recipe.FindRecipes();var recipe=Main.recipe.Take(Recipe.numRecipes).Single(r=>r.createItem.type==FusionRecipes.ItemType(id));
+        bool available=RecipeLoader.RecipeAvailable(recipe);Check(available,"fragment_recipe_available_"+id);if(!available)return;
+        Main.mouseItem=new();Main.CraftItem(recipe);
+        Check(Main.mouseItem.type==FusionRecipes.ItemType(id),"native_fragment_craft_"+id);
+        Check(player.inventory.Where(item=>item.type==fragmentType).Sum(item=>item.stack)==before-cost,"fragment_cost_consumed_"+id);
     }
     private IEnumerable<(string name, object menu)> Menus()
     {
@@ -296,7 +345,7 @@ public sealed class PlaytestSystem : ModSystem
             bond = p.GetModPlayer<ExpandedRelicPlayer>().BondPartner, offer = p.GetModPlayer<ExpandedRelicPlayer>().PendingOffer,
             morph = p.GetModPlayer<ExpandedRelicPlayer>().MorphType, timers = p.GetModPlayer<ExpandedRelicPlayer>().Timers.Saved().ToArray(),
             phoenix = p.GetModPlayer<RelicSurvivalPlayer>().State.PhoenixTicks,
-            inventory = p.inventory.Take(58).Select((item, slot) => new { slot, item.type, item.stack, item.prefix, name = item.ModItem?.Name,
+            inventory = p.inventory.Take(59).Select((item, slot) => new { slot, item.type, item.stack, item.prefix, name = item.ModItem?.Name,
                 inscription = item.TryGetGlobalItem<MythicInscription>(out var upgrade) ? upgrade.Level : 0 }).Where(x => x.type != 0).ToArray(),
             training=p.GetModPlayer<RelicTrainingPlayer>().AccessibleItems().Select(item=>{RelicTrainingItem.TryId(item,out var id);var data=item.GetGlobalItem<RelicTrainingItem>();return new {id=id.ToString(),identity=data.Identity,level=data.Training.Level,xp=data.Training.Experience,spent=data.Training.Spent,cooldowns=data.Cooldowns,components=data.Components.ToDictionary(pair=>pair.Key.ToString(),pair=>pair.Value.Experience)};}).ToArray(),
             blades=Main.projectile.Count(projectile=>projectile.active&&projectile.owner==p.whoAmI&&projectile.ModProjectile is MythicRelicsTerraria.Content.Projectiles.ArsenalBlade),
@@ -304,10 +353,13 @@ public sealed class PlaytestSystem : ModSystem
             vaultRevision = RelicWorkbenchSystem.Instance.For(p).Revision,
             vault = RelicWorkbenchSystem.Instance.For(p).Items.Select((item, slot) => new { slot, item.type, item.stack }).Where(x => x.type != 0).ToArray()
         }).ToArray(),
+        cursor=Main.dedServ?null:new{Main.mouseItem.type,Main.mouseItem.stack,pending=RelicCursorNetwork.Pending},
+        hudLoaded=ModLoader.GetMod("MythicRelicsTerraria").GetContent<ModSystem>().Any(system=>system is RelicPowerHud),
         sharedRevision = RelicWorkbenchSystem.Instance.Shared.Revision,
         shared = RelicWorkbenchSystem.Instance.Shared.Items.Select((item, slot) => new { slot, item.type, item.stack }).Where(x => x.type != 0).ToArray(),
         menus = Main.dedServ ? null : Menus().Select(m => new { m.name, visible = (bool?)(m.menu.GetType().GetProperty("Visible", Members)?.GetValue(m.menu) ?? Get(m.menu, "open")),
             slots = Descendants((UIElement)m.menu).Count(e=>e.GetType().Name=="RelicItemSlot"),
+            paragraphs=Descendants((UIElement)m.menu).Where(e=>e.GetType().Name=="RelicParagraph").Select(e=>Get(e,"text")).ToArray(),
             panel = (Get(m.menu, "panel") as UIElement)?.GetDimensions().ToRectangle().ToString(),
             rows = Descendants((UIElement)m.menu).OfType<UIList>().Select(list => (Get(list,"_items") as IEnumerable<UIElement>)?.Select(e => e is UITextPanel<string> text ? text.Text : e.GetType().Name).ToArray()).ToArray() }).ToArray()
     };

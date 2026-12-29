@@ -3,15 +3,16 @@ using System.Collections.Generic;
 
 namespace MythicRelicsTerraria.Core;
 
-public enum RelicWorkbench : byte { Hermes, Arsenal, Forge, Seshat, Armor, Weapon, Legion, Mining }
-public enum WorkbenchOperation : byte { Open, Deposit, Withdraw, Reforge, Upgrade, Assimilate, ToggleTrait, SelectCreature, ConfigureMining, ConfigureArsenal, ToggleWeapon, DepositOne, WithdrawOne, SortStorage, AssignBlade, ConfigureBlades }
+public enum RelicWorkbench : byte { Hermes, Arsenal, Forge, Seshat, Armor, Weapon, Legion, Mining, Salvage }
+public enum WorkbenchOperation : byte { Open, Deposit, Withdraw, Reforge, Upgrade, Assimilate, ToggleTrait, SelectCreature, ConfigureMining, ConfigureArsenal, ToggleWeapon, DepositOne, WithdrawOne, SortStorage, AssignBlade, ConfigureBlades, SalvageRelic, CursorLeft, CursorRight, CursorBladeLeft, CursorBladeRight, CursorAck }
 public readonly record struct WorkbenchCommand(RelicWorkbench Workbench, WorkbenchOperation Operation,
     int Revision, int InventorySlot, int Slot, int Option, int ExpectedType, int ExpectedPrefix, int ExpectedStack, ulong Stamp = 0, Guid LivingIdentity=default);
 
 public static class WorkbenchRules
 {
     public static bool Valid(WorkbenchCommand command) => Enum.IsDefined(command.Workbench) && Enum.IsDefined(command.Operation) &&
-        command.Revision >= 0 && command.InventorySlot >= -1 && command.InventorySlot < 58 && command.Slot >= 0 && command.Slot < 128 &&
+        command.Revision >= 0 && command.InventorySlot >= -1 && command.InventorySlot < 59 &&
+        (command.InventorySlot!=58||command.Operation is WorkbenchOperation.CursorLeft or WorkbenchOperation.CursorRight or WorkbenchOperation.CursorBladeLeft or WorkbenchOperation.CursorBladeRight) && command.Slot >= 0 && command.Slot < 128 &&
         command.Option >= 0 && command.Option <= 65535 && command.ExpectedType >= 0 && command.ExpectedPrefix >= 0 &&
         command.ExpectedStack >= 0 && command.ExpectedStack <= 999999;
     public static bool CanCommit(int current, int expected) => current == expected && current < int.MaxValue;

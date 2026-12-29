@@ -36,3 +36,5 @@ Pontos melhoram os adaptadores dos efeitos no Terraria; o avaliador usado na pr�
 seu treinamento melhora o ganho de XP e a recarga dos poderes manuais. Ananta e a Centelha
 mantêm sua progressão por marcos, sem compra de níveis. As fusões conservam os estados de
 seus componentes. Veja [a adaptação completa](Documentation/original-ui-port.md).
+
+Na 0.6.0, aumentos numéricos usam unidades inteiras e pontos percentuais inteiros. A prévia informa quantos pontos faltam para o próximo ganho. Reflexão e desaceleração de projéteis conservam sua função binária. A Centelha pode ser fabricada com oito Fragmentos Divinos.
