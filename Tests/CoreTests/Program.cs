@@ -115,7 +115,7 @@ var tests = new Dictionary<string, Action>
     ["catalog_unique_stable_ids"] = () => {
         Check(EffectCatalog.All.Select(e => e.Key).Distinct().Count() == EffectCatalog.All.Count, "Unique IDs");
         for (int i = 0; i < EffectCatalog.All.Count; i++) Check((int)EffectCatalog.All[i].Id == i, "Stable wire index");
-        Check(EffectCatalog.All.Count > 128 && RelicWire.Version == 4, "Authority catalog uses protocol v4");
+        Check(EffectCatalog.All.Count > 128 && RelicWire.Version == 5, "Transactional inventory sync uses protocol v5");
     },
     ["wire_roundtrip"] = () => {
         var packets = new[] {

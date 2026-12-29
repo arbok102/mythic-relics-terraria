@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.4.1 — correções verificadas em clientes gráficos
+
+- Corrigido o inventário do próprio jogador após depósito, retirada, reforja, inscrição e assimilação no multiplayer. A resposta aplica os espaços alterados e seus dados antes de liberar a interface.
+- Listas preservam a ordem de inclusão de espaços, criaturas e grupos de efeitos.
+- Abrir uma interface fecha as anteriores, incluindo seletor das fusões e menu de efeitos.
+- Ajustada a altura do menu de efeitos e de sua barra de rolagem; seleções vazias são descartadas nas interfaces de aprimoramento.
+- Protocolo v5: clientes e servidor devem atualizar juntos.
+- Mod de diagnóstico separado e roteiros para testes gráficos, fabricação nativa e reconexão em perfis temporários.
+- Aprovadas 888 verificações multiplayer e 486 solo, além de 44 testes locais e 1.311 checks de API.
+
 ## 0.4.0 — Autoridades Divinas e Centelha Divina
 
 - Adicionados os itens 110–128 com suas artes: 18 Autoridades e a Centelha, totalizando 128 relíquias e 298 efeitos configuráveis.

@@ -1,4 +1,4 @@
-# Limitações da versão 0.4.0
+# Limitações da versão 0.4.1
 
 Os 128 itens possuem receitas e efeitos. As 18 Autoridades herdam os componentes e suas interfaces,
 com sinergias próprias; a Centelha possui oito estágios persistentes. Isto ainda é uma versão de desenvolvimento, com diferenças em relação
@@ -21,9 +21,9 @@ ao planejamento completo:
 - A Centelha acompanha marcos do mundo, não experiência individual. Itens levados a mundos mais
   avançados reconhecem esse progresso; o estágio já salvo nunca diminui. As Autoridades exigem
   Moon Lord derrotado também no mundo onde a fusão é feita.
-- Interfaces e Ananta ainda precisam de testes gráficos em resoluções diferentes, troca de loadout,
-  controle e multiplayer com dois clientes. As verificações headless exercitam APIs e transações,
-  sem provar ausência de problemas em partidas reais.
+- Foram executados clientes gráficos solo e dois clientes em servidor local, com as 128 relíquias,
+  interfaces e fabricação das 18 fusões. Essa cobertura não esgota combinações de efeitos,
+  troca de loadout, controle, partidas prolongadas, modpacks ou redes com latência/perda.
 - Cofres e memórias pertencem ao mundo e à identidade salva do personagem. Não são transferidos
   automaticamente para outro mundo. UUIDs não autenticam clientes modificados.
 - Os limites de tamanho dos cofres podem recusar itens com dados excepcionalmente grandes.

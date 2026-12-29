@@ -38,5 +38,7 @@ Memórias não são itens para retirada. Equipamentos do mesmo tipo não podem s
 Depósitos, retiradas, compras e assimilação são validados pelo servidor. Uma seleção desatualizada
 é recusada e sincronizada novamente. Ao retirar itens, escolha primeiro o espaço vazio do inventário.
 Reforja e inscrições usam moedas vanilla no inventário, incluindo os espaços de moedas.
+No multiplayer, a confirmação atualiza os espaços alterados do inventário e seus dados de inscrição.
+Abrir outro menu fecha o anterior; espaços e efeitos mantêm ordem estável.
 
 Os limites de compatibilidade estão em [KNOWN_ISSUES.md](KNOWN_ISSUES.md).

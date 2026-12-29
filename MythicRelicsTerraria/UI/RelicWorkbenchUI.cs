@@ -21,7 +21,8 @@ public sealed class RelicWorkbenchUI : ModSystem
     private WorkbenchMenu menu;
     private GameTime time = new();
     public override void Load() { menu = new(); menu.Activate(); controller = new(); controller.SetState(menu); }
-    public void Open(RelicWorkbench kind) => menu.Open(kind);
+    public void Open(RelicWorkbench kind) { RelicMenus.CloseAll(); menu.Open(kind); }
+    public void Close() => menu?.Close();
     public void Result(string status) => menu.Result(status);
     public override void UpdateUI(GameTime gameTime)
     {
@@ -74,6 +75,7 @@ internal sealed class WorkbenchMenu : UIState
     }
     private void Refresh()
     {
+        if (selectedInventory >= 0 && Main.LocalPlayer.inventory[selectedInventory].IsAir && kind is not (RelicWorkbench.Hermes or RelicWorkbench.Arsenal)) selectedInventory = -1;
         revision = Vault.Revision; panel.RemoveAllChildren();
         float width = Math.Max(480, Math.Min(860, Main.screenWidth / Main.UIScale - 30));
         float height = Math.Max(380, Math.Min(610, Main.screenHeight / Main.UIScale - 30));
@@ -176,7 +178,7 @@ internal sealed class WorkbenchMenu : UIState
     }
     private UIList List(float x, float y, float width, float height)
     {
-        var list = new UIList { ListPadding = 3 }; list.Left.Set(x, 0); list.Top.Set(y, 0); list.Width.Set(width - 18, 0); list.Height.Set(height, 0); panel.Append(list);
+        var list = new UIList { ListPadding = 3, ManualSortMethod = _ => { } }; list.Left.Set(x, 0); list.Top.Set(y, 0); list.Width.Set(width - 18, 0); list.Height.Set(height, 0); panel.Append(list);
         var bar = new UIScrollbar(); bar.Left.Set(x + width - 16, 0); bar.Top.Set(y, 0); bar.Height.Set(height, 0); bar.SetView(100, 1000); panel.Append(bar); list.SetScrollbar(bar); return list;
     }
     private void Row(UIList list, string text, Action action)

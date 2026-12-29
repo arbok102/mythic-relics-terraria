@@ -21,7 +21,8 @@ public sealed class RelicSelectionSystem : ModSystem
     private RelicSelection menu;
     private GameTime time = new();
     public override void Load() { menu = new(); menu.Activate(); interfaceState = new(); interfaceState.SetState(menu); }
-    public void Open(RelicId relic) { Main.playerInventory = true; menu.Open(relic); }
+    public void Open(RelicId relic) { RelicMenus.CloseAll(); Main.playerInventory = true; menu.Open(relic); }
+    public void Close() => menu?.Close();
     public override void UpdateUI(GameTime gameTime)
     {
         time = gameTime;
@@ -64,7 +65,7 @@ internal sealed class RelicSelection : UIState
         var state = Main.LocalPlayer.GetModPlayer<ExpandedRelicPlayer>();
         if (relic == RelicId.LokiCrown)
         {
-            var list = new UIList { ListPadding = 3 }; list.Top.Set(55, 0); list.Width.Set(475, 0); list.Height.Set(210, 0); panel.Append(list);
+            var list = new UIList { ListPadding = 3, ManualSortMethod = _ => { } }; list.Top.Set(55, 0); list.Width.Set(475, 0); list.Height.Set(210, 0); panel.Append(list);
             var bar = new UIScrollbar(); scrollbar = bar; bar.Left.Set(480, 0); bar.Top.Set(55, 0); bar.Height.Set(210, 0); panel.Append(bar); list.SetScrollbar(bar); bar.ViewPosition = scroll;
             var types = state.Captured.Append(NPCID.Bunny).Where(RelicInteractionSystem.ValidMorph).Distinct().OrderBy(Lang.GetNPCNameValue);
             foreach (int type in types)
@@ -84,7 +85,7 @@ internal sealed class RelicSelection : UIState
                 int from = state.PendingOffer;
                 Add(Text("AcceptBond") + " " + Main.player[from].name, 0, 75, 500, () => RelicInteractionSystem.Request(RelicInteraction.Accept, from));
             }
-            var list = new UIList { ListPadding = 3 }; list.Top.Set(120, 0); list.Width.Set(475, 0); list.Height.Set(150, 0); panel.Append(list);
+            var list = new UIList { ListPadding = 3, ManualSortMethod = _ => { } }; list.Top.Set(120, 0); list.Width.Set(475, 0); list.Height.Set(150, 0); panel.Append(list);
             var bar = new UIScrollbar(); scrollbar = bar; bar.Left.Set(480, 0); bar.Top.Set(120, 0); bar.Height.Set(150, 0); panel.Append(bar); list.SetScrollbar(bar); bar.ViewPosition = scroll;
             foreach (Player player in Main.ActivePlayers)
             {

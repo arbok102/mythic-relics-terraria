@@ -1,4 +1,4 @@
-# Estado do projeto — 0.4.0
+# Estado do projeto — 0.4.1
 
 128 relíquias registradas, 298 efeitos configuráveis e dez interfaces por botão direito,
 também disponíveis pelas Autoridades correspondentes. Todas usam as artes fornecidas pelo
@@ -20,14 +20,21 @@ Validação:
 - Empacotamento: zero erros e avisos C#.
 - Servidor isolado: 1311 verificações de API aprovadas e servidor iniciado.
 - Catálogo: 128 itens, 298 efeitos; 109 IDs de relíquias e 279 IDs de efeitos anteriores preservados.
-- UI gráfica, combate completo e multiplayer com dois clientes continuam pendentes.
+- Dois clientes gráficos em servidor local: 888 verificações aprovadas.
+- Cliente gráfico solo: 486 verificações aprovadas.
+- Reconexão real: cinco verificações aprovadas, preservando personagem, inscrição e recarga da Fênix.
+- Cobertos equipamento das 128 relíquias, artes, ataques, menus, transações e fabricação das 18 fusões.
+- Combinações completas, longa duração, controle, modpacks e redes com latência/perda seguem pendentes.
 
-Recibos Arbok: pacote 7d8aef818515469d9becc978 e servidor a103cd462cb64ed099e4e91c.
+Corrigidos inventário do dono desatualizado nas transações multiplayer, sobreposição de menus e
+ordenação instável das listas. Protocolo v5; clientes e servidor devem atualizar juntos.
+
+Recibos Arbok: pacote ec29186eaa0b4467819c44eb e servidor f663f16f55ec4805b02ac0f6.
 Os testes são evidência limitada, não prova de paridade
 com todos os poderes planejados.
 
-Pacote: .artifacts/MythicRelicsTerraria-0.4.0.tmod.
-SHA-256: de537701ca2f31da7de8ede0980b7db005b10762ed2cace1ff072970a0adb2a7.
+Pacote: .artifacts/MythicRelicsTerraria-0.4.1.tmod.
+SHA-256: 79c6058e3b49accc95896c0c28302483e45d58564e56c1e04ddbbb10960359a5.
 
 Repositório público: https://github.com/arbok102/mythic-relics-terraria.
 A publicação usa uma cópia de fontes revisada, sem histórico local, logs, saves ou credenciais.

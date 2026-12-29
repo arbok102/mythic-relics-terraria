@@ -248,7 +248,11 @@ public sealed class RelicWorkbenchSystem : ModSystem
     }
     public static void SyncInventory(Player player, int slot)
     {
-        if (Main.netMode == NetmodeID.Server) NetMessage.SendData(MessageID.SyncEquipment, number: player.whoAmI, number2: slot);
+        if (Main.netMode == NetmodeID.Server)
+        {
+            RelicWorkbenchNetwork.InventoryChanged(player, slot);
+            NetMessage.SendData(MessageID.SyncEquipment, number: player.whoAmI, number2: slot);
+        }
     }
 }
 

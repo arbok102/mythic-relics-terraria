@@ -1,0 +1,53 @@
+{
+  "version": "0.4.1",
+  "artifact_sha256": "79c6058e3b49accc95896c0c28302483e45d58564e56c1e04ddbbb10960359a5",
+  "relics_per_client": 128,
+  "fusions_per_mode": 18,
+  "network": "two graphical clients and dedicated server on loopback",
+  "scenarios": {
+    "multiplayer": {
+      "assertions": 888,
+      "failed": 0
+    },
+    "single_player": {
+      "assertions": 486,
+      "failed": 0
+    },
+    "reconnect": {
+      "assertions": 5,
+      "failed": 0
+    }
+  },
+  "api_assertions": 1311,
+  "viewports": {
+    "client_a": [
+      1280,
+      720
+    ],
+    "client_b": [
+      1600,
+      900
+    ],
+    "single_player": [
+      960,
+      720
+    ]
+  },
+  "coverage": [
+    "equipment and inherited effects",
+    "attributes and textures",
+    "native combat hits",
+    "interface rendering and button handlers",
+    "native fusion crafting and reusable catalyst",
+    "shared storage and contention",
+    "reforge, inscription and assimilation sync",
+    "consensual bonds and preferences",
+    "owner reconnect, identity, upgraded item and cooldown"
+  ],
+  "limits": [
+    "automated scenarios, not all power combinations",
+    "no external-network latency or packet-loss coverage",
+    "no content modpacks or long-duration campaign"
+  ],
+  "raw_evidence": "kept locally; profiles, saves, screenshots and logs are excluded from publication"
+}

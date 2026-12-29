@@ -17,11 +17,13 @@ internal sealed class EffectMenu : UIState
 {
     private UIPanel panel;
     private UIList list;
+    private UIScrollbar scrollbar;
     private SearchInput search;
     private UIText status;
     private UITextPanel<string> openButton, equippedButton, categoryButton, visualButton, particleButton, soundButton;
     private bool open, equippedOnly = true, dirty = true;
     private int category;
+    private float lastHeight;
     private BigInteger previousMask, previousPreferences;
     private string previousCulture = "";
     private readonly string[] categories = { "All", "Defense", "Movement", "Utility", "Magic", "Combat", "Summoning", "Special", "Authority", "Progression" };
@@ -47,9 +49,9 @@ internal sealed class EffectMenu : UIState
         panel.Append(Button(() => Text("EnableVisible"), 0, 120, 184, () => SetVisible(true)));
         panel.Append(Button(() => Text("DisableVisible"), 192, 120, 184, () => SetVisible(false)));
         panel.Append(Button(() => Text("Defaults"), 384, 120, 184, () => { Relics.Preferences.RestoreDefaults(); dirty = true; }));
-        list = new UIList { ListPadding = 4 };
+        list = new UIList { ListPadding = 4, ManualSortMethod = _ => { } };
         list.Left.Set(0, 0); list.Top.Set(164, 0); list.Width.Set(544, 0); list.Height.Set(254, 0); panel.Append(list);
-        var scrollbar = new UIScrollbar(); scrollbar.Left.Set(548, 0); scrollbar.Top.Set(164, 0); scrollbar.Height.Set(254, 0);
+        scrollbar = new UIScrollbar(); scrollbar.Left.Set(548, 0); scrollbar.Top.Set(164, 0); scrollbar.Height.Set(254, 0);
         scrollbar.SetView(100, 1000); panel.Append(scrollbar); list.SetScrollbar(scrollbar);
         visualButton = Button("", 0, 428, 184, () => { Relics.ShowVisuals = !Relics.ShowVisuals; dirty = true; });
         particleButton = Button("", 192, 428, 184, () => { Relics.ShowParticles = !Relics.ShowParticles; dirty = true; });
@@ -66,7 +68,7 @@ internal sealed class EffectMenu : UIState
         if (text is Func<string> dynamicText) button.OnUpdate += _ => button.SetText(dynamicText());
         return button;
     }
-    private void Open() { open = true; dirty = true; Append(panel); Recalculate(); }
+    private void Open() { RelicMenus.CloseAll(); open = true; dirty = true; Append(panel); Recalculate(); }
     public void Close()
     {
         if (!open) return;
@@ -79,6 +81,14 @@ internal sealed class EffectMenu : UIState
     }
     public override void Update(GameTime gameTime)
     {
+        float height = Math.Clamp(Main.screenHeight / Main.UIScale - 24, 310, 530);
+        if (lastHeight != height)
+        {
+            lastHeight = height; panel.Height.Set(height, 0); list.Height.Set(height - 276, 0);
+            scrollbar.Height.Set(height - 276, 0); openButton.Left.Set(Math.Min(520, Math.Max(12, Main.screenWidth / Main.UIScale - 185)), 0);
+            visualButton.Top.Set(height - 102, 0); particleButton.Top.Set(height - 102, 0); soundButton.Top.Set(height - 102, 0);
+            status.Top.Set(height - 56, 0); Recalculate();
+        }
         base.Update(gameTime);
         openButton.SetText(Text("Open"));
         if (openButton.IsMouseHovering || (open && panel.IsMouseHovering)) Main.LocalPlayer.mouseInterface = true;

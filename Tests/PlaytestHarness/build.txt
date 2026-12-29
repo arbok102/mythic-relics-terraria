@@ -1,0 +1,6 @@
+displayName = Mythic Relics Local Playtest Harness
+author = Arbok102
+version = 0.1.0
+modReferences = MythicRelicsTerraria
+hideCode = false
+hideResources = false
