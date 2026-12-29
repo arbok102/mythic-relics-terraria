@@ -15,7 +15,7 @@ namespace MythicRelicsTerraria.UI;
 
 internal sealed class EffectMenu : UIState
 {
-    private UIPanel panel;
+    private RelicPanel panel;
     private UIList list;
     private UIScrollbar scrollbar;
     private SearchInput search;
@@ -34,9 +34,9 @@ internal sealed class EffectMenu : UIState
 
     public override void OnInitialize()
     {
-        openButton = Button("", 520, 20, 170, () => { if (open) Close(); else Open(); });
+        openButton = Button("", 520, 20, 170, () => { if (open) Close(); else ModContent.GetInstance<RelicJournalSystem>().Open(); });
         Append(openButton);
-        panel = new UIPanel { HAlign = 0.5f, VAlign = 0.5f, BackgroundColor = new Color(24, 31, 58, 245) };
+        panel = new RelicPanel("frame") { HAlign = 0.5f, VAlign = 0.5f, BackgroundColor = new Color(24, 31, 58, 245) };
         panel.Width.Set(600, 0); panel.Height.Set(530, 0);
         var title = new UIText(Text("Title"), 1.05f); title.Left.Set(4, 0); title.Top.Set(4, 0);
         title.OnUpdate += _ => title.SetText(Text("Title")); panel.Append(title);
@@ -51,7 +51,7 @@ internal sealed class EffectMenu : UIState
         panel.Append(Button(() => Text("Defaults"), 384, 120, 184, () => { Relics.Preferences.RestoreDefaults(); dirty = true; }));
         list = new UIList { ListPadding = 4, ManualSortMethod = _ => { } };
         list.Left.Set(0, 0); list.Top.Set(164, 0); list.Width.Set(544, 0); list.Height.Set(254, 0); panel.Append(list);
-        scrollbar = new UIScrollbar(); scrollbar.Left.Set(548, 0); scrollbar.Top.Set(164, 0); scrollbar.Height.Set(254, 0);
+        scrollbar = new RelicScrollbar(); scrollbar.Left.Set(548, 0); scrollbar.Top.Set(164, 0); scrollbar.Height.Set(254, 0);
         scrollbar.SetView(100, 1000); panel.Append(scrollbar); list.SetScrollbar(scrollbar);
         visualButton = Button("", 0, 428, 184, () => { Relics.ShowVisuals = !Relics.ShowVisuals; dirty = true; });
         particleButton = Button("", 192, 428, 184, () => { Relics.ShowParticles = !Relics.ShowParticles; dirty = true; });
@@ -62,13 +62,14 @@ internal sealed class EffectMenu : UIState
     private static UITextPanel<string> Button(object text, float x, float y, float width, Action click)
     {
         string caption = text is Func<string> f ? f() : text.ToString();
-        var button = new UITextPanel<string>(caption, 0.75f);
+        var button = new RelicButton(caption, 0.75f);
         button.Left.Set(x, 0); button.Top.Set(y, 0); button.Width.Set(width, 0); button.Height.Set(32, 0);
         button.OnLeftClick += (_, _) => click();
         if (text is Func<string> dynamicText) button.OnUpdate += _ => button.SetText(dynamicText());
         return button;
     }
     private void Open() { RelicMenus.CloseAll(); open = true; dirty = true; Append(panel); Recalculate(); }
+    public void Show()=>Open();
     public void Close()
     {
         if (!open) return;

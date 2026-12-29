@@ -36,7 +36,7 @@ public sealed class FusionInterfaceMenu : ModSystem
 
 internal sealed class FusionInterfaceState : UIState
 {
-    private readonly UIPanel panel = new() { HAlign = .5f, VAlign = .5f };
+    private readonly RelicPanel panel = new("frame") { HAlign = .5f, VAlign = .5f };
     public bool Visible { get; private set; }
     public void Open(RelicId source)
     {
@@ -47,11 +47,11 @@ internal sealed class FusionInterfaceState : UIState
         for (int i = 0; i < interfaces.Length; i++)
         {
             RelicId capability = interfaces[i];
-            var button = new UITextPanel<string>(Language.GetTextValue($"Mods.MythicRelicsTerraria.Items.{capability}.DisplayName"), .75f);
+            var button = new RelicButton(Language.GetTextValue($"Mods.MythicRelicsTerraria.Items.{capability}.DisplayName"), .75f);
             button.Top.Set(60 + i * 45, 0); button.Width.Set(500, 0); button.Height.Set(34, 0);
             button.OnLeftClick += (_, _) => { Close(); RelicInteractionSystem.Open(Main.LocalPlayer, capability); }; panel.Append(button);
         }
-        var close = new UITextPanel<string>("×", .8f); close.Left.Set(460, 0); close.Width.Set(36, 0); close.Height.Set(28, 0);
+        var close = new RelicButton("×", .8f); close.Left.Set(460, 0); close.Width.Set(36, 0); close.Height.Set(28, 0);
         close.OnLeftClick += (_, _) => Close(); panel.Append(close);
         RemoveAllChildren(); Append(panel); Visible = true;
     }

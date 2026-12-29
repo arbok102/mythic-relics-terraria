@@ -1,0 +1,4903 @@
+{
+  "curve": {
+    "total": 4970,
+    "base": 6,
+    "linear": 0.65,
+    "quadratic": 0.005
+  },
+  "relics": [
+    {
+      "id": "HermesBoots",
+      "source_id": "hermes_boots",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "messengers_stride_training",
+          "power": "messengers_stride",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Passo do Mensageiro",
+          "name_en": "Messenger’s Stride"
+        }
+      ],
+      "stats": [
+        {
+          "id": "movement_speed",
+          "power": "messengers_stride",
+          "initial": 0.1,
+          "maximum": 1,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 1
+        }
+      ],
+      "actions": [
+        {
+          "id": "hermetic_storage",
+          "unlock": 1,
+          "name_pt": "Estoque Hermético",
+          "name_en": "Hermetic Storage"
+        }
+      ],
+      "lore": {
+        "pt_br": "Leves como uma mensagem dos deuses, estas botas levam seus passos além dos caminhos comuns.",
+        "en_us": "Light as a message from the gods, these boots carry your steps beyond ordinary paths."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "SleipnirFootsteps",
+      "source_id": "sleipnir_boots",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "eight_hoofed_stride_training",
+          "power": "eight_hoofed_stride",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Passo dos Oito Cascos",
+          "name_en": "Eight-Hoofed Stride"
+        }
+      ],
+      "stats": [
+        {
+          "id": "movement_speed",
+          "power": "eight_hoofed_stride",
+          "initial": 0.1,
+          "maximum": 0.2,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [
+        {
+          "id": "leap_between_paths",
+          "unlock": 50,
+          "name_pt": "Salto Entre Caminhos",
+          "name_en": "Leap Between Paths"
+        }
+      ],
+      "lore": {
+        "pt_br": "O eco dos oito cascos de Sleipnir acompanha quem se recusa a aceitar um caminho interrompido.",
+        "en_us": "The echo of Sleipnir’s eight hooves follows those who refuse to accept a broken path."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "SusanooSandals",
+      "source_id": "susanoo_sandals",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "storm_step_training",
+          "power": "storm_step",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Passo da Tempestade",
+          "name_en": "Storm Step"
+        }
+      ],
+      "stats": [
+        {
+          "id": "lateral_impulse",
+          "power": "storm_step",
+          "initial": 0.8,
+          "maximum": 1.6,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "NUMBER"
+        }
+      ],
+      "actions": [
+        {
+          "id": "storm_step",
+          "unlock": 1,
+          "name_pt": "Passo da Tempestade",
+          "name_en": "Storm Step"
+        }
+      ],
+      "lore": {
+        "pt_br": "O temperamento de Susanoo corre nestas sandálias, impetuoso como vento antes da chuva.",
+        "en_us": "Susanoo’s temper runs through these sandals, headstrong as wind before rain."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "NezhaWheels",
+      "source_id": "nezha_wheels",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "wheels_of_wind_and_fire_training",
+          "power": "wheels_of_wind_and_fire",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Rodas do Vento e Fogo",
+          "name_en": "Wheels of Wind and Fire"
+        }
+      ],
+      "stats": [
+        {
+          "id": "dash_cooldown",
+          "power": "wheels_of_wind_and_fire",
+          "initial": 24.0,
+          "maximum": 12.0,
+          "curve": "RECIPROCAL",
+          "growth": "RELIC_BALANCED",
+          "unit": "SECONDS"
+        }
+      ],
+      "actions": [
+        {
+          "id": "wheels_of_wind_and_fire",
+          "unlock": 1,
+          "name_pt": "Rodas do Vento e Fogo",
+          "name_en": "Wheels of Wind and Fire"
+        }
+      ],
+      "lore": {
+        "pt_br": "As rodas de Nezha deixam para trás a hesitação e levam adiante o calor de sua vontade.",
+        "en_us": "Nezha’s wheels leave hesitation behind and carry forward the heat of his resolve."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "IcarusWings",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "Wings",
+          "cap": 20,
+          "unlock": 1,
+          "name_pt": "Wings",
+          "name_en": "Wings"
+        },
+        {
+          "id": "effect_1",
+          "power": "AirSpeed",
+          "cap": 20,
+          "unlock": 21,
+          "name_pt": "AirSpeed",
+          "name_en": "AirSpeed"
+        },
+        {
+          "id": "effect_2",
+          "power": "FallImmunity",
+          "cap": 20,
+          "unlock": 41,
+          "name_pt": "FallImmunity",
+          "name_en": "FallImmunity"
+        },
+        {
+          "id": "effect_3",
+          "power": "FlyShot",
+          "cap": 20,
+          "unlock": 61,
+          "name_pt": "FlyShot",
+          "name_en": "FlyShot"
+        },
+        {
+          "id": "effect_4",
+          "power": "Glide",
+          "cap": 20,
+          "unlock": 81,
+          "name_pt": "Glide",
+          "name_en": "Glide"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "ReinforcedIcarusWings",
+      "source_id": "icarus_wings",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "branch_0",
+          "power": "branch_0",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Ascensão de Ícaro",
+          "name_en": "Icarian Ascent"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {
+        "pt_br": "As penas guardam o desejo de Ícaro de alcançar o céu, agora sustentado por reforços dignos dessa ambição.",
+        "en_us": "These feathers hold Icarus’s longing for the sky, now supported by reinforcements worthy of that ambition."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "AriadneThread",
+      "source_id": "ariadne_thread",
+      "xp_rate": 3.0,
+      "nodes": [
+        {
+          "id": "thread_of_return_training",
+          "power": "thread_of_return",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Fio do Retorno",
+          "name_en": "Thread of Return"
+        }
+      ],
+      "stats": [
+        {
+          "id": "return_cooldown",
+          "power": "thread_of_return",
+          "initial": 1200,
+          "maximum": 600,
+          "curve": "RECIPROCAL",
+          "growth": "RELIC_BALANCED",
+          "unit": "SECONDS"
+        }
+      ],
+      "actions": [
+        {
+          "id": "thread_of_return",
+          "unlock": 1,
+          "name_pt": "Fio do Retorno",
+          "name_en": "Thread of Return"
+        }
+      ],
+      "lore": {
+        "pt_br": "Mesmo no labirinto mais profundo, o fio de Ariadne preserva a lembrança do caminho de volta.",
+        "en_us": "Even in the deepest labyrinth, Ariadne’s thread preserves the memory of the way home."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "NjordRing",
+      "source_id": "njord_ring",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "favor_of_the_tides_training",
+          "power": "favor_of_the_tides",
+          "cap": 60,
+          "unlock": 1,
+          "name_pt": "Favor das Marés",
+          "name_en": "Favor of the Tides"
+        },
+        {
+          "id": "work_of_the_depths_training",
+          "power": "work_of_the_depths",
+          "cap": 25,
+          "unlock": 31,
+          "name_pt": "Trabalho das Profundezas",
+          "name_en": "Work of the Depths"
+        },
+        {
+          "id": "ocean_freedom_training",
+          "power": "ocean_freedom",
+          "cap": 15,
+          "unlock": 71,
+          "name_pt": "Liberdade Oceânica",
+          "name_en": "Ocean Freedom"
+        }
+      ],
+      "stats": [
+        {
+          "id": "swim_speed",
+          "power": "favor_of_the_tides",
+          "initial": 0.25,
+          "maximum": 1,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "underwater_mining",
+          "power": "work_of_the_depths",
+          "initial": 4,
+          "maximum": 6,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "NUMBER"
+        },
+        {
+          "id": "sprint_swimming",
+          "power": "ocean_freedom",
+          "initial": 0.15,
+          "maximum": 0.35,
+          "curve": "LINEAR",
+          "growth": "POINTS",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "water_efficiency",
+          "power": "ocean_freedom",
+          "initial": 1,
+          "maximum": 1,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "NUMBER"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "Njord concede ao portador a familiaridade de quem conhece os caminhos do mar.",
+        "en_us": "Njord grants the bearer the ease of one who knows the paths of the sea."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "WukongSash",
+      "source_id": "wukong_sash",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "monkey_kings_step_training",
+          "power": "monkey_kings_step",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Passo do Rei Macaco",
+          "name_en": "Monkey King’s Step"
+        }
+      ],
+      "stats": [
+        {
+          "id": "movement_speed",
+          "power": "monkey_kings_step",
+          "initial": 0.1,
+          "maximum": 0.2,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "attack_reach",
+          "power": "monkey_kings_step",
+          "initial": 1,
+          "maximum": 5,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "BLOCKS"
+        },
+        {
+          "id": "attack_speed",
+          "power": "monkey_kings_step",
+          "initial": 0.05,
+          "maximum": 0.25,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [
+        {
+          "id": "monkey_kings_step",
+          "unlock": 1,
+          "name_pt": "Passo do Rei Macaco",
+          "name_en": "Monkey King’s Step"
+        }
+      ],
+      "lore": {
+        "pt_br": "A faixa de Sun Wukong parece sempre pronta para uma rota que ninguém mais ousaria tentar.",
+        "en_us": "Sun Wukong’s sash always seems ready for a route no one else would dare attempt."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "GaneshaBelt",
+      "source_id": "ganesha_belt",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "unhindered_path_training",
+          "power": "unhindered_path",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Caminho Desimpedido",
+          "name_en": "Unhindered Path"
+        }
+      ],
+      "stats": [
+        {
+          "id": "buff_duration",
+          "power": "unhindered_path",
+          "initial": 0.15,
+          "maximum": 0.3,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "control_resistance",
+          "power": "unhindered_path",
+          "initial": 0.2,
+          "maximum": 1,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "knockback_bonus",
+          "power": "unhindered_path",
+          "initial": 0.2,
+          "maximum": 1,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "Ganesha favorece o viajante que precisa abrir caminho entre obstáculos e impedimentos.",
+        "en_us": "Ganesha favors the traveler who must find a way through obstacles and hindrances."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "BrokkBracelet",
+      "source_id": "brokk_bracer",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "rhythm_of_the_forge_training",
+          "power": "rhythm_of_the_forge",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Ritmo da Forja",
+          "name_en": "Rhythm of the Forge"
+        }
+      ],
+      "stats": [
+        {
+          "id": "mining_speed",
+          "power": "rhythm_of_the_forge",
+          "initial": 0.2,
+          "maximum": 2,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 2
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "Cada marca de martelo recorda a paciência de Brokk diante do metal ainda bruto.",
+        "en_us": "Every hammer mark recalls Brokk’s patience before unworked metal."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "SindriBracelet",
+      "source_id": "sindri_bracer",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "hidden_vein_training",
+          "power": "hidden_vein",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Veio Oculto",
+          "name_en": "Hidden Vein"
+        }
+      ],
+      "stats": [
+        {
+          "id": "repair_chance",
+          "power": "hidden_vein",
+          "initial": 0.2,
+          "maximum": 1,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 1
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "O cuidado de Sindri revela a riqueza que uma mão apressada deixaria para trás.",
+        "en_us": "Sindri’s care reveals the wealth a hurried hand would leave behind."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "HephaestusGloves",
+      "source_id": "hephaestus_gloves",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "living_forge_training",
+          "power": "living_forge",
+          "cap": 55,
+          "unlock": 1,
+          "name_pt": "Forja Viva",
+          "name_en": "Living Forge"
+        },
+        {
+          "id": "eternal_temper_training",
+          "power": "eternal_temper",
+          "cap": 25,
+          "unlock": 1,
+          "name_pt": "Têmpera Eterna",
+          "name_en": "Eternal Temper"
+        },
+        {
+          "id": "the_smiths_works_training",
+          "power": "the_smiths_works",
+          "cap": 20,
+          "unlock": 1,
+          "name_pt": "Obras do Ferreiro",
+          "name_en": "The Smith’s Works"
+        }
+      ],
+      "stats": [
+        {
+          "id": "repair_interval",
+          "power": "living_forge",
+          "initial": 4.0,
+          "maximum": 1.0,
+          "curve": "RECIPROCAL",
+          "growth": "RELIC_BALANCED",
+          "unit": "SECONDS"
+        },
+        {
+          "id": "repair_amount",
+          "power": "living_forge",
+          "initial": 1,
+          "maximum": 5,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "NUMBER"
+        },
+        {
+          "id": "conservation",
+          "power": "eternal_temper",
+          "initial": 0.1,
+          "maximum": 0.5,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.5
+        },
+        {
+          "id": "ally_range",
+          "power": "the_smiths_works",
+          "initial": 8,
+          "maximum": 12,
+          "curve": "LINEAR",
+          "growth": "POINTS",
+          "unit": "BLOCKS"
+        },
+        {
+          "id": "additional_targets",
+          "power": "the_smiths_works",
+          "initial": 0,
+          "maximum": 8,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "NUMBER"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "As luvas do ferreiro divino conhecem o valor de uma ferramenta que merece ser restaurada.",
+        "en_us": "The divine smith’s gloves know the worth of a tool that deserves restoration."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "MagnesHeart",
+      "source_id": "magnes_heart",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "magnetic_calling_training",
+          "power": "magnetic_calling",
+          "cap": 60,
+          "unlock": 1,
+          "name_pt": "Chamado Magnético",
+          "name_en": "Magnetic Calling"
+        },
+        {
+          "id": "quickened_attraction_training",
+          "power": "quickened_attraction",
+          "cap": 25,
+          "unlock": 31,
+          "name_pt": "Atração Acelerada",
+          "name_en": "Quickened Attraction"
+        },
+        {
+          "id": "immediate_convergence_training",
+          "power": "immediate_convergence",
+          "cap": 15,
+          "unlock": 71,
+          "name_pt": "Convergência Imediata",
+          "name_en": "Immediate Convergence"
+        }
+      ],
+      "stats": [
+        {
+          "id": "collection_range",
+          "power": "magnetic_calling",
+          "initial": 16,
+          "maximum": 64,
+          "curve": "LINEAR",
+          "growth": "LEVEL",
+          "unit": "BLOCKS"
+        },
+        {
+          "id": "item_attraction_speed",
+          "power": "magnetic_calling",
+          "initial": 0.35,
+          "maximum": 2.8,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "NUMBER"
+        },
+        {
+          "id": "orb_attraction_speed",
+          "power": "quickened_attraction",
+          "initial": 0.35,
+          "maximum": 2.8,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "NUMBER"
+        },
+        {
+          "id": "collection_budget",
+          "power": "immediate_convergence",
+          "initial": 24,
+          "maximum": 54,
+          "curve": "LINEAR",
+          "growth": "POINTS",
+          "unit": "NUMBER"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "Uma atração silenciosa reúne o que ficou espalhado, como fragmentos buscando seu centro.",
+        "en_us": "A silent attraction gathers what was scattered, like fragments seeking their center."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "MidasCrown",
+      "source_id": "midas_crown",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "golden_touch_training",
+          "power": "golden_touch",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Toque Dourado",
+          "name_en": "Golden Touch"
+        }
+      ],
+      "stats": [
+        {
+          "id": "treasure_chance",
+          "power": "golden_touch",
+          "initial": 0.05,
+          "maximum": 0.1,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "A coroa recorda o fascínio de Midas pelo ouro e o preço de desejar sempre mais.",
+        "en_us": "The crown recalls Midas’s fascination with gold and the price of always wanting more."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "DemeterRing",
+      "source_id": "demeter_ring",
+      "xp_rate": 3.0,
+      "nodes": [
+        {
+          "id": "harvests_blessing_training",
+          "power": "harvests_blessing",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Bênção da Colheita",
+          "name_en": "Harvest’s Blessing"
+        }
+      ],
+      "stats": [
+        {
+          "id": "crop_chance",
+          "power": "harvests_blessing",
+          "initial": 0.1,
+          "maximum": 0.2,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "O ciclo de Deméter recompensa a mão que cultiva e respeita a estação da colheita.",
+        "en_us": "Demeter’s cycle rewards the hand that cultivates and honors the harvest season."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "FreyaNecklace",
+      "source_id": "freya_collar",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "freyas_favor_training",
+          "power": "freyas_favor",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Favor de Freya",
+          "name_en": "Freya’s Favor"
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_loot_chance",
+          "power": "freyas_favor",
+          "initial": 0.05,
+          "maximum": 0.1,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "trade_discount",
+          "power": "freyas_favor",
+          "initial": 0.15,
+          "maximum": 0.75,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.75
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "Entre beleza e batalha, Freya reconhece a fortuna conquistada por mãos corajosas.",
+        "en_us": "Between beauty and battle, Freya recognizes fortune earned by courageous hands."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "LakshmiLotus",
+      "source_id": "lakshmi_lotus",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "petals_of_fortune_training",
+          "power": "petals_of_fortune",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Pétalas da Fortuna",
+          "name_en": "Petals of Fortune"
+        }
+      ],
+      "stats": [
+        {
+          "id": "fortune_chance",
+          "power": "petals_of_fortune",
+          "initial": 0.02,
+          "maximum": 0.04,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "O lótus de Lakshmi floresce junto ao trabalho que transforma oportunidade em prosperidade.",
+        "en_us": "Lakshmi’s lotus blossoms beside work that turns opportunity into prosperity."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "LonoSeed",
+      "source_id": "lono_seed",
+      "xp_rate": 3.0,
+      "nodes": [
+        {
+          "id": "generous_seed_training",
+          "power": "generous_seed",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Semente Generosa",
+          "name_en": "Generous Seed"
+        }
+      ],
+      "stats": [
+        {
+          "id": "harvest_chance",
+          "power": "generous_seed",
+          "initial": 0.05,
+          "maximum": 0.1,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "A semente de Lono une o cuidado com a terra ao sustento oferecido a quem segue ao seu lado.",
+        "en_us": "Lono’s seed joins care for the land with sustenance for those who travel beside you."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "InariMantle",
+      "source_id": "inari_mantle",
+      "xp_rate": 3.0,
+      "nodes": [
+        {
+          "id": "favor_of_the_fields_training",
+          "power": "favor_of_the_fields",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Favor dos Campos",
+          "name_en": "Favor of the Fields"
+        }
+      ],
+      "stats": [
+        {
+          "id": "animal_affinity",
+          "power": "favor_of_the_fields",
+          "initial": 0.05,
+          "maximum": 0.1,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "O favor de Inari acompanha o trabalho dos campos e os pequenos guardiões que o protegem.",
+        "en_us": "Inari’s favor follows the work of the fields and the small guardians that protect it."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "FlamingGoldenEyes",
+      "source_id": "flaming_golden_eyes",
+      "xp_rate": 15,
+      "nodes": [
+        {
+          "id": "gaze_of_the_furnace_training",
+          "power": "gaze_of_the_furnace",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Olhar da Fornalha",
+          "name_en": "Gaze of the Furnace"
+        }
+      ],
+      "stats": [
+        {
+          "id": "enchanting_mastery",
+          "power": "gaze_of_the_furnace",
+          "initial": 1.0,
+          "maximum": 2.0,
+          "curve": "LINEAR",
+          "growth": "RELIC_POINTS",
+          "unit": "NUMBER"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "O fogo da fornalha celestial consumiu as cinzas, mas não conseguiu cegar Sun Wukong.",
+        "en_us": "The celestial furnace burned away the ashes, yet could not blind Sun Wukong."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "SeshatSeal",
+      "source_id": "seshat_seal",
+      "xp_rate": 12,
+      "nodes": [
+        {
+          "id": "sacred_writing_training",
+          "power": "sacred_writing",
+          "cap": 40,
+          "unlock": 1,
+          "name_pt": "Escrita Sagrada",
+          "name_en": "Sacred Writing"
+        },
+        {
+          "id": "celestial_geometry_training",
+          "power": "celestial_geometry",
+          "cap": 35,
+          "unlock": 41,
+          "name_pt": "Geometria Celestial",
+          "name_en": "Celestial Geometry"
+        },
+        {
+          "id": "record_of_the_gods_training",
+          "power": "record_of_the_gods",
+          "cap": 25,
+          "unlock": 76,
+          "name_pt": "Registro dos Deuses",
+          "name_en": "Record of the Gods"
+        }
+      ],
+      "stats": [
+        {
+          "id": "experience_discount",
+          "power": "sacred_writing",
+          "initial": 0.05,
+          "maximum": 0.25,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "experience_power",
+          "power": "celestial_geometry",
+          "initial": 0.05,
+          "maximum": 0.15,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "improvement_chance",
+          "power": "record_of_the_gods",
+          "initial": 0.5,
+          "maximum": 1,
+          "curve": "LINEAR",
+          "growth": "POINTS",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "A escriba divina conhece a medida certa de cada símbolo e o preço justo de cada segredo.",
+        "en_us": "The divine scribe knows the right measure of every symbol and the fair price of every secret."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "HeimdallEye",
+      "source_id": "heimdall_eye",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "asgard_vigil_training",
+          "power": "asgard_vigil",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Vigília de Asgard",
+          "name_en": "Asgard Vigil"
+        }
+      ],
+      "stats": [
+        {
+          "id": "detection_range",
+          "power": "asgard_vigil",
+          "initial": 16,
+          "maximum": 96,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "BLOCKS",
+          "safety_maximum": 96
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "O guardião da ponte ensina este olho a reconhecer o que se move além da escuridão.",
+        "en_us": "The guardian of the bridge teaches this eye to recognize what moves beyond the darkness."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "ApolloEye",
+      "source_id": "apollo_eye",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "revealing_light_training",
+          "power": "revealing_light",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Luz Reveladora",
+          "name_en": "Revealing Light"
+        }
+      ],
+      "stats": [
+        {
+          "id": "detection_range",
+          "power": "revealing_light",
+          "initial": 6.0,
+          "maximum": 12.0,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "BLOCKS"
+        },
+        {
+          "id": "ender_interference_range",
+          "power": "revealing_light",
+          "initial": 8,
+          "maximum": 16,
+          "curve": "LINEAR",
+          "growth": "LEVEL",
+          "unit": "BLOCKS"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "Sob a luz de Apolo, sombras e fugas deixam de oferecer abrigo seguro.",
+        "en_us": "Beneath Apollo’s light, shadows and escape cease to offer safe shelter."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "HorusEye",
+      "source_id": "horus_eye",
+      "xp_rate": 4.0,
+      "nodes": [
+        {
+          "id": "falcons_vigil_training",
+          "power": "falcons_vigil",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Vigília do Falcão",
+          "name_en": "Falcon’s Vigil"
+        }
+      ],
+      "stats": [
+        {
+          "id": "detection_range",
+          "power": "falcons_vigil",
+          "initial": 6.0,
+          "maximum": 12.0,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "BLOCKS"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "O olhar de Hórus procura vestígios de riqueza e memória onde outros veem apenas pedra.",
+        "en_us": "Horus’s gaze seeks traces of wealth and memory where others see only stone."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "ThothMonocle",
+      "source_id": "thoth_monocle",
+      "xp_rate": 3.0,
+      "nodes": [
+        {
+          "id": "wisdom_of_thoth_training",
+          "power": "wisdom_of_thoth",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Sabedoria de Thoth",
+          "name_en": "Wisdom of Thoth"
+        }
+      ],
+      "stats": [
+        {
+          "id": "discovery_range",
+          "power": "wisdom_of_thoth",
+          "initial": 8.0,
+          "maximum": 16.0,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "BLOCKS"
+        },
+        {
+          "id": "combat_experience",
+          "power": "wisdom_of_thoth",
+          "initial": 0.1,
+          "maximum": 10,
+          "curve": "EXPONENTIAL",
+          "growth": "LEVEL",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [
+        {
+          "id": "wisdom_of_thoth",
+          "unlock": 1,
+          "name_pt": "Sabedoria de Thoth",
+          "name_en": "Wisdom of Thoth"
+        }
+      ],
+      "lore": {
+        "pt_br": "O escriba divino transforma sinais esquecidos e batalhas vencidas em conhecimento duradouro.",
+        "en_us": "The divine scribe turns forgotten signs and battles won into lasting knowledge."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "OdinVision",
+      "source_id": "odin_vision",
+      "xp_rate": 3.0,
+      "nodes": [
+        {
+          "id": "wanderers_gaze_training",
+          "power": "wanderers_gaze",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Olhar do Viajante",
+          "name_en": "Wanderer’s Gaze"
+        }
+      ],
+      "stats": [
+        {
+          "id": "detection_range",
+          "power": "wanderers_gaze",
+          "initial": 6.0,
+          "maximum": 12.0,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "BLOCKS"
+        }
+      ],
+      "actions": [
+        {
+          "id": "allfathers_mark",
+          "unlock": 100,
+          "name_pt": "Marca do Pai de Todos",
+          "name_en": "Allfather’s Mark"
+        }
+      ],
+      "lore": {
+        "pt_br": "O olhar de Odin procura conhecimento no campo de batalha antes que a primeira espada caia.",
+        "en_us": "Odin’s gaze seeks knowledge on the battlefield before the first sword falls."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "GiantHeart",
+      "source_id": "giant_heart",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "branch_0",
+          "power": "branch_0",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Vigor dos Jötnar",
+          "name_en": "Jötunn Vitality"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {
+        "pt_br": "Um pulsar ancestral, forte como as montanhas das sagas nórdicas. A resistência dos jötnar vive em cada batida.",
+        "en_us": "An ancient pulse, strong as the mountains of Norse sagas. The endurance of the jötnar lives in every beat."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "PhoenixFeather",
+      "source_id": "phoenix_feather",
+      "xp_rate": 4.0,
+      "nodes": [
+        {
+          "id": "return_from_ashes_training",
+          "power": "return_from_ashes",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Retorno das Cinzas",
+          "name_en": "Return from Ashes"
+        }
+      ],
+      "stats": [
+        {
+          "id": "resurrection_health",
+          "power": "return_from_ashes",
+          "initial": 0.1,
+          "maximum": 0.2,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "Uma pena permanece quente mesmo depois do fim, guardando a promessa de outro amanhecer.",
+        "en_us": "A feather stays warm beyond the end, holding the promise of another dawn."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "AthenaAegis",
+      "source_id": "athena_aegis",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "wisdoms_guard_training",
+          "power": "wisdoms_guard",
+          "cap": 50,
+          "unlock": 1,
+          "name_pt": "Guarda da Sabedoria",
+          "name_en": "Wisdom’s Guard"
+        },
+        {
+          "id": "resolute_defense_training",
+          "power": "resolute_defense",
+          "cap": 30,
+          "unlock": 26,
+          "name_pt": "Defesa Resoluta",
+          "name_en": "Resolute Defense"
+        },
+        {
+          "id": "aegis_reprisal_training",
+          "power": "aegis_reprisal",
+          "cap": 20,
+          "unlock": 61,
+          "name_pt": "Resposta da Égide",
+          "name_en": "Aegis Reprisal"
+        }
+      ],
+      "stats": [
+        {
+          "id": "reflection",
+          "power": "wisdoms_guard",
+          "initial": 0.15,
+          "maximum": 0.3,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "reduced_wear",
+          "power": "resolute_defense",
+          "initial": 0.15,
+          "maximum": 0.4,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "riposte",
+          "power": "aegis_reprisal",
+          "initial": 0.2,
+          "maximum": 0.45,
+          "curve": "LINEAR",
+          "growth": "POINTS",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "A proteção de Atena favorece quem enfrenta o perigo sem abandonar a prudência.",
+        "en_us": "Athena’s protection favors those who face danger without abandoning prudence."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "SphinxNemesis",
+      "source_id": "sphinx_nemes",
+      "xp_rate": 3.0,
+      "nodes": [
+        {
+          "id": "riddle_of_endurance_training",
+          "power": "riddle_of_endurance",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Enigma da Permanência",
+          "name_en": "Riddle of Endurance"
+        }
+      ],
+      "stats": [
+        {
+          "id": "support_duration",
+          "power": "riddle_of_endurance",
+          "initial": 0.05,
+          "maximum": 0.1,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "A esfinge não oferece respostas fáceis: seu nemes recompensa quem domina os próprios encantos.",
+        "en_us": "The sphinx offers no easy answers: her nemes rewards those who master their own enchantments."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "NuwaStone",
+      "source_id": "nuwa_stone",
+      "xp_rate": 3.0,
+      "nodes": [
+        {
+          "id": "shard_of_restoration_training",
+          "power": "shard_of_restoration",
+          "cap": 45,
+          "unlock": 1,
+          "name_pt": "Fragmento da Restauração",
+          "name_en": "Shard of Restoration"
+        },
+        {
+          "id": "elemental_harmony_training",
+          "power": "elemental_harmony",
+          "cap": 35,
+          "unlock": 26,
+          "name_pt": "Harmonia Elemental",
+          "name_en": "Elemental Harmony"
+        },
+        {
+          "id": "celestial_reconstruction_training",
+          "power": "celestial_reconstruction",
+          "cap": 20,
+          "unlock": 66,
+          "name_pt": "Reconstrução Celeste",
+          "name_en": "Celestial Reconstruction"
+        }
+      ],
+      "stats": [
+        {
+          "id": "barrier_capacity",
+          "power": "shard_of_restoration",
+          "initial": 0.1,
+          "maximum": 0.5,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.5
+        },
+        {
+          "id": "elemental_conservation",
+          "power": "elemental_harmony",
+          "initial": 0.15,
+          "maximum": 0.45,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "rebuild_interval",
+          "power": "celestial_reconstruction",
+          "initial": 5,
+          "maximum": 3,
+          "curve": "LINEAR",
+          "growth": "POINTS",
+          "unit": "SECONDS"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "Uma pedra de Nuwa guarda o desejo de recompor aquilo que o perigo ameaça romper.",
+        "en_us": "A stone of Nuwa holds the wish to mend what danger threatens to break."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "IsisTear",
+      "source_id": "isis_tear",
+      "xp_rate": 3.0,
+      "nodes": [
+        {
+          "id": "restorative_tears_training",
+          "power": "restorative_tears",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Pranto Restaurador",
+          "name_en": "Restorative Tears"
+        }
+      ],
+      "stats": [
+        {
+          "id": "healing_bonus",
+          "power": "restorative_tears",
+          "initial": 0.1,
+          "maximum": 0.5,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.5
+        },
+        {
+          "id": "restoration_pulse",
+          "power": "restorative_tears",
+          "initial": 0.05,
+          "maximum": 0.1,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "purification_interval",
+          "power": "isiss_cleansing",
+          "initial": 8,
+          "maximum": 1,
+          "curve": "LINEAR",
+          "growth": "LEVEL",
+          "unit": "SECONDS"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "Na lágrima de Ísis, o cuidado com a vida se torna força para atravessar a dor.",
+        "en_us": "In Isis’s tear, care for life becomes strength to endure pain."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "HerculesCuirass",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "HitShot",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "HitShot",
+          "name_en": "HitShot"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "GuanYuBreastplate",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "Block",
+          "cap": 33,
+          "unlock": 1,
+          "name_pt": "Block",
+          "name_en": "Block"
+        },
+        {
+          "id": "effect_1",
+          "power": "CounterPower",
+          "cap": 33,
+          "unlock": 34,
+          "name_pt": "CounterPower",
+          "name_en": "CounterPower"
+        },
+        {
+          "id": "effect_2",
+          "power": "ReactiveShot",
+          "cap": 34,
+          "unlock": 67,
+          "name_pt": "ReactiveShot",
+          "name_en": "ReactiveShot"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "VishnuConch",
+      "source_id": "vishnu_conch",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "preservers_protection_training",
+          "power": "preservers_protection",
+          "cap": 45,
+          "unlock": 1,
+          "name_pt": "Proteção Preservadora",
+          "name_en": "Preserver’s Protection"
+        },
+        {
+          "id": "reach_of_the_conch_training",
+          "power": "reach_of_the_conch",
+          "cap": 35,
+          "unlock": 26,
+          "name_pt": "Alcance da Concha",
+          "name_en": "Reach of the Conch"
+        },
+        {
+          "id": "preservation_of_life_training",
+          "power": "preservation_of_life",
+          "cap": 20,
+          "unlock": 66,
+          "name_pt": "Preservação da Vida",
+          "name_en": "Preservation of Life"
+        }
+      ],
+      "stats": [
+        {
+          "id": "interception",
+          "power": "preservers_protection",
+          "initial": 0.18,
+          "maximum": 0.35,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "protection_range",
+          "power": "reach_of_the_conch",
+          "initial": 6,
+          "maximum": 12,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "BLOCKS"
+        },
+        {
+          "id": "recovery_duration",
+          "power": "preservation_of_life",
+          "initial": 60,
+          "maximum": 120,
+          "curve": "LINEAR",
+          "growth": "POINTS",
+          "unit": "TICKS"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "O chamado de Vishnu reúne forças para preservar a vida diante de um golpe decisivo.",
+        "en_us": "Vishnu’s call gathers strength to preserve life against a decisive blow."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "IshtarAmulet",
+      "source_id": "ishtar_amulet",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "stars_guard_training",
+          "power": "stars_guard",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Guarda da Estrela",
+          "name_en": "Star’s Guard"
+        }
+      ],
+      "stats": [
+        {
+          "id": "entry_barrier",
+          "power": "stars_guard",
+          "initial": 0.03,
+          "maximum": 0.06,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "O amuleto de Ishtar reúne proteção e decisão no instante em que a luta começa.",
+        "en_us": "Ishtar’s amulet gathers protection and resolve at the moment battle begins."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "EreshkigalMantle",
+      "source_id": "ereshkigal_mantle",
+      "xp_rate": 4.0,
+      "nodes": [
+        {
+          "id": "weight_of_the_underworld_training",
+          "power": "weight_of_the_underworld",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Peso do Submundo",
+          "name_en": "Weight of the Underworld"
+        }
+      ],
+      "stats": [
+        {
+          "id": "silence_range",
+          "power": "weight_of_the_underworld",
+          "initial": 6,
+          "maximum": 12,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "BLOCKS"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "O manto de Ereshkigal torna pesado o passo dos feridos e conserva ecos de sua passagem.",
+        "en_us": "Ereshkigal’s mantle weighs upon the steps of the wounded and keeps echoes of their passing."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "KhepriScarab",
+      "source_id": "khepri_scarab",
+      "xp_rate": 400.0,
+      "nodes": [
+        {
+          "id": "renewal_of_dawn_training",
+          "power": "renewal_of_dawn",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Renovação do Amanhecer",
+          "name_en": "Renewal of Dawn"
+        }
+      ],
+      "stats": [
+        {
+          "id": "solar_renewal",
+          "power": "renewal_of_dawn",
+          "initial": 0.05,
+          "maximum": 0.1,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "rest_healing",
+          "power": "renewal_in_repose",
+          "initial": 0.2,
+          "maximum": 1,
+          "curve": "LINEAR",
+          "growth": "LEVEL",
+          "unit": "PERCENT",
+          "safety_maximum": 1
+        },
+        {
+          "id": "rest_delay",
+          "power": "renewal_in_repose",
+          "initial": 30,
+          "maximum": 10,
+          "curve": "LINEAR",
+          "growth": "LEVEL",
+          "unit": "SECONDS"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "Khepri conduz o novo dia e fortalece quem transforma o amanhecer em ação.",
+        "en_us": "Khepri guides the new day and strengthens those who turn dawn into action."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "BaldurShield",
+      "source_id": "baldur_shield",
+      "xp_rate": 4,
+      "nodes": [
+        {
+          "id": "divine_protection_training",
+          "power": "divine_protection",
+          "cap": 50,
+          "unlock": 1,
+          "name_pt": "Proteção Divina",
+          "name_en": "Divine Protection"
+        },
+        {
+          "id": "immortal_purity_training",
+          "power": "immortal_purity",
+          "cap": 30,
+          "unlock": 51,
+          "name_pt": "Pureza Imortal",
+          "name_en": "Immortal Purity"
+        },
+        {
+          "id": "friggs_oath_training",
+          "power": "friggs_oath",
+          "cap": 20,
+          "unlock": 81,
+          "name_pt": "Juramento de Frigg",
+          "name_en": "Frigg’s Oath"
+        }
+      ],
+      "stats": [
+        {
+          "id": "protection",
+          "power": "divine_protection",
+          "initial": 0.05,
+          "maximum": 0.3,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.3
+        },
+        {
+          "id": "purity",
+          "power": "immortal_purity",
+          "initial": 0.2,
+          "maximum": 0.5,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "oath",
+          "power": "friggs_oath",
+          "initial": 0.1,
+          "maximum": 0.2,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "Os juramentos recolhidos por Frigg ainda sussurram entre o ouro e as folhas deste escudo.",
+        "en_us": "The oaths gathered by Frigg still whisper between this shield’s gold and leaves."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "AmaterasuMirror",
+      "source_id": "amaterasu_mirror",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "reflection_of_the_sun_training",
+          "power": "reflection_of_the_sun",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Reflexo do Sol",
+          "name_en": "Reflection of the Sun"
+        }
+      ],
+      "stats": [
+        {
+          "id": "elemental_protection",
+          "power": "reflection_of_the_sun",
+          "initial": 0.05,
+          "maximum": 0.1,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "O espelho de Amaterasu devolve claridade à batalha e enfrenta a hostilidade com um reflexo firme.",
+        "en_us": "Amaterasu’s mirror returns light to battle and meets hostility with a steady reflection."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "TezcatlipocaMirror",
+      "source_id": "tezcatlipoca_mirror",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "smoking_reflection_training",
+          "power": "smoking_reflection",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Reflexo Fumegante",
+          "name_en": "Smoking Reflection"
+        }
+      ],
+      "stats": [
+        {
+          "id": "projectile_dodge",
+          "power": "smoking_reflection",
+          "initial": 0.03,
+          "maximum": 0.06,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "No espelho fumegante de Tezcatlipoca, um ataque certeiro pode encontrar apenas uma imagem passageira.",
+        "en_us": "In Tezcatlipoca’s smoking mirror, a certain strike may find only a fleeting image."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "SekhmetJewel",
+      "source_id": "vampiric_gloves",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "bloodthirst_training",
+          "power": "bloodthirst",
+          "cap": 30,
+          "unlock": 1,
+          "name_pt": "Sede de Sangue",
+          "name_en": "Bloodthirst"
+        },
+        {
+          "id": "lioness_fury_training",
+          "power": "lioness_fury",
+          "cap": 30,
+          "unlock": 31,
+          "name_pt": "Fúria da Leoa",
+          "name_en": "Lioness Fury"
+        },
+        {
+          "id": "divine_blood_training",
+          "power": "divine_blood",
+          "cap": 40,
+          "unlock": 61,
+          "name_pt": "Sangue Divino",
+          "name_en": "Divine Blood"
+        }
+      ],
+      "stats": [
+        {
+          "id": "lifesteal",
+          "power": "bloodthirst",
+          "initial": 0.02,
+          "maximum": 0.2,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.2
+        },
+        {
+          "id": "kill_healing",
+          "power": "lioness_fury",
+          "initial": 0.05,
+          "maximum": 0.1,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "overflow_duration",
+          "power": "divine_blood",
+          "initial": 5,
+          "maximum": 10,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "SECONDS"
+        },
+        {
+          "id": "overflow_capacity",
+          "power": "divine_blood",
+          "initial": 0.15,
+          "maximum": 0.15,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "Consagrada a Sekhmet, a joia une a ferocidade da guerra ao poder de renovar a vida.",
+        "en_us": "Dedicated to Sekhmet, this jewel joins the ferocity of war with the power to renew life."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "FenrirFang",
+      "source_id": "fenrir_fang",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "wolfs_bite_training",
+          "power": "wolfs_bite",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Mordida do Lobo",
+          "name_en": "Wolf’s Bite"
+        }
+      ],
+      "stats": [
+        {
+          "id": "wounded_damage",
+          "power": "wolfs_bite",
+          "initial": 0.1,
+          "maximum": 0.2,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "A fome de Fenrir transforma cada ferida aberta em um convite para continuar a caçada.",
+        "en_us": "Fenrir’s hunger turns every open wound into an invitation to continue the hunt."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "CerberusWrath",
+      "source_id": "cerberus_collar",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "guardians_fangs_training",
+          "power": "guardians_fangs",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Presas do Guardião",
+          "name_en": "Guardian’s Fangs"
+        }
+      ],
+      "stats": [
+        {
+          "id": "summon_damage",
+          "power": "guardians_fangs",
+          "initial": 0.1,
+          "maximum": 0.2,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "A ira do guardião de três cabeças torna os ataques de seus aliados difíceis de ignorar.",
+        "en_us": "The wrath of the three-headed guardian makes your allies’ attacks difficult to ignore."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "KaliHands",
+      "source_id": "kali_hands",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "dance_of_blows_training",
+          "power": "dance_of_blows",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Dança dos Golpes",
+          "name_en": "Dance of Blows"
+        }
+      ],
+      "stats": [
+        {
+          "id": "extra_hit_chance",
+          "power": "dance_of_blows",
+          "initial": 0.05,
+          "maximum": 0.5,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.5
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "As mãos de Kali recordam que a destruição também pode abrir espaço para a renovação.",
+        "en_us": "Kali’s hands recall that destruction can also make room for renewal."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "MauiBracelet",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "Pull",
+          "cap": 25,
+          "unlock": 1,
+          "name_pt": "Pull",
+          "name_en": "Pull"
+        },
+        {
+          "id": "effect_1",
+          "power": "ArmorPenetration",
+          "cap": 25,
+          "unlock": 26,
+          "name_pt": "ArmorPenetration",
+          "name_en": "ArmorPenetration"
+        },
+        {
+          "id": "effect_2",
+          "power": "HitShot",
+          "cap": 25,
+          "unlock": 51,
+          "name_pt": "HitShot",
+          "name_en": "HitShot"
+        },
+        {
+          "id": "effect_3",
+          "power": "HeavyTarget",
+          "cap": 25,
+          "unlock": 76,
+          "name_pt": "HeavyTarget",
+          "name_en": "HeavyTarget"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "CuchulainnHelm",
+      "source_id": "cuchulainn_helm",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "champions_fury_training",
+          "power": "champions_fury",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Fúria do Campeão",
+          "name_en": "Champion’s Fury"
+        }
+      ],
+      "stats": [
+        {
+          "id": "surrounded_damage",
+          "power": "champions_fury",
+          "initial": 0.03,
+          "maximum": 0.06,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "O elmo de Cuchulainn desperta coragem quando o combate deixa de ser um duelo justo.",
+        "en_us": "Cuchulainn’s helm awakens courage when battle ceases to be a fair duel."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "AresBanner",
+      "source_id": "ares_banner",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "call_of_war_training",
+          "power": "call_of_war",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Chamado da Guerra",
+          "name_en": "Call of War"
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_damage",
+          "power": "call_of_war",
+          "initial": 0.05,
+          "maximum": 0.5,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.5
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "O estandarte de Ares cresce em presença quando o combate reúne muitos adversários.",
+        "en_us": "Ares’s banner grows in presence when battle gathers many foes."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "ThorBelt",
+      "source_id": "thor_belt",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "thunders_strength_training",
+          "power": "thunders_strength",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Força do Trovão",
+          "name_en": "Thunder’s Strength"
+        }
+      ],
+      "stats": [
+        {
+          "id": "mighty_strength",
+          "power": "thunders_strength",
+          "initial": 0.1,
+          "maximum": 0.5,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.5
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "O cinturão de Thor firma o braço que transforma pedra e esforço em passagem.",
+        "en_us": "Thor’s belt steadies the arm that turns stone and effort into a passage."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "SobekBelt",
+      "source_id": "sobek_belt",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "rivers_vigor_training",
+          "power": "rivers_vigor",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Vigor do Rio",
+          "name_en": "River’s Vigor"
+        }
+      ],
+      "stats": [
+        {
+          "id": "tidal_strength",
+          "power": "rivers_vigor",
+          "initial": 0.1,
+          "maximum": 0.5,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.5
+        }
+      ],
+      "actions": [
+        {
+          "id": "water_predator",
+          "unlock": 100,
+          "name_pt": "Predador das Águas",
+          "name_en": "Water Predator"
+        }
+      ],
+      "lore": {
+        "pt_br": "Sobek guarda a força paciente das águas e a firmeza de quem nelas encontra abrigo.",
+        "en_us": "Sobek holds the patient strength of water and the resolve of those who find shelter within it."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "LughInsignia",
+      "source_id": "lugh_insignia",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "skillful_hand_training",
+          "power": "skillful_hand",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Mão Habilidosa",
+          "name_en": "Skillful Hand"
+        }
+      ],
+      "stats": [
+        {
+          "id": "projectile_precision",
+          "power": "skillful_hand",
+          "initial": 0.05,
+          "maximum": 0.25,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.25
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "A insígnia de Lugh honra a precisão de quem aprende mais de um ofício.",
+        "en_us": "Lugh’s insignia honors the precision of one who learns more than one craft."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "TlaltecuhtliHeart",
+      "source_id": "tlaltecuhtli_heart",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "earths_impact_training",
+          "power": "earths_impact",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Impacto da Terra",
+          "name_en": "Earth’s Impact"
+        }
+      ],
+      "stats": [
+        {
+          "id": "charged_earth_damage",
+          "power": "earths_impact",
+          "initial": 0.05,
+          "maximum": 0.1,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "kill_healing",
+          "power": "earths_feast",
+          "initial": 0.02,
+          "maximum": 0.2,
+          "curve": "LINEAR",
+          "growth": "LEVEL",
+          "unit": "PERCENT",
+          "safety_maximum": 0.2
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "A força de Tlaltecuhtli sobe do chão para lembrar ao inimigo o peso da terra sob seus pés.",
+        "en_us": "Tlaltecuhtli’s strength rises from the ground to remind foes of the earth’s weight beneath their feet."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "MerlinRobe",
+      "source_id": "merlin_robe",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "avalons_wisdom_training",
+          "power": "avalons_wisdom",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Sabedoria de Avalon",
+          "name_en": "Avalon’s Wisdom"
+        }
+      ],
+      "stats": [
+        {
+          "id": "magic_damage",
+          "power": "avalons_wisdom",
+          "initial": 0.1,
+          "maximum": 1,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 1
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "Entre as dobras desta túnica repousa a disciplina de quem transformou conhecimento em magia.",
+        "en_us": "Within the folds of this robe rests the discipline of one who turned knowledge into magic."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "EnkiSeal",
+      "source_id": "enki_seal",
+      "xp_rate": 3.0,
+      "nodes": [
+        {
+          "id": "wisdom_of_the_waters_training",
+          "power": "wisdom_of_the_waters",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Sabedoria das Águas",
+          "name_en": "Wisdom of the Waters"
+        }
+      ],
+      "stats": [
+        {
+          "id": "cooldown_insight",
+          "power": "wisdom_of_the_waters",
+          "initial": 0.03,
+          "maximum": 0.06,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "O selo de Enki encontra ordem entre os poderes e abre espaço para que sejam usados novamente.",
+        "en_us": "Enki’s seal finds order among powers and makes room for their renewed use."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "ZeusNecklace",
+      "source_id": "zeus_pendant",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "spark_of_olympus_training",
+          "power": "spark_of_olympus",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Faísca do Olimpo",
+          "name_en": "Spark of Olympus"
+        }
+      ],
+      "stats": [
+        {
+          "id": "lightning_damage",
+          "power": "spark_of_olympus",
+          "initial": 0.2,
+          "maximum": 1,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 1
+        },
+        {
+          "id": "lightning_chance",
+          "power": "spark_of_olympus",
+          "initial": 0.05,
+          "maximum": 0.5,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "chain_targets",
+          "power": "spark_of_olympus",
+          "initial": 1,
+          "maximum": 5,
+          "curve": "LINEAR",
+          "growth": "LEVEL",
+          "unit": "NUMBER"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "Um fragmento da autoridade de Zeus responde ao combate com a voz das tempestades.",
+        "en_us": "A fragment of Zeus’s authority answers battle with the voice of storms."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "PoseidonFragment",
+      "source_id": "poseidon_shard",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "fury_of_the_tides_training",
+          "power": "fury_of_the_tides",
+          "cap": 50,
+          "unlock": 1,
+          "name_pt": "Fúria das Marés",
+          "name_en": "Fury of the Tides"
+        },
+        {
+          "id": "currents_mark_training",
+          "power": "currents_mark",
+          "cap": 30,
+          "unlock": 26,
+          "name_pt": "Marca da Correnteza",
+          "name_en": "Current’s Mark"
+        },
+        {
+          "id": "mastery_of_waves_training",
+          "power": "mastery_of_waves",
+          "cap": 20,
+          "unlock": 61,
+          "name_pt": "Domínio das Ondas",
+          "name_en": "Mastery of Waves"
+        }
+      ],
+      "stats": [
+        {
+          "id": "soaked_damage",
+          "power": "fury_of_the_tides",
+          "initial": 0.12,
+          "maximum": 0.3,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "jet_damage",
+          "power": "fury_of_the_tides",
+          "initial": 6,
+          "maximum": 12,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "HEALTH"
+        },
+        {
+          "id": "wet_duration",
+          "power": "currents_mark",
+          "initial": 4,
+          "maximum": 8,
+          "curve": "LINEAR",
+          "growth": "POINTS",
+          "unit": "SECONDS"
+        },
+        {
+          "id": "surge_radius",
+          "power": "mastery_of_waves",
+          "initial": 3,
+          "maximum": 6,
+          "curve": "LINEAR",
+          "growth": "POINTS",
+          "unit": "BLOCKS",
+          "safety_maximum": 6
+        },
+        {
+          "id": "surge_targets",
+          "power": "mastery_of_waves",
+          "initial": 3,
+          "maximum": 3,
+          "curve": "LINEAR",
+          "growth": "LEVEL",
+          "unit": "NUMBER"
+        },
+        {
+          "id": "wet_fire_reduction",
+          "power": "tidal_guard",
+          "initial": 0.2,
+          "maximum": 0.2,
+          "curve": "LINEAR",
+          "growth": "LEVEL",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "wave_chance",
+          "power": "fury_of_the_tides",
+          "initial": 0.1,
+          "maximum": 0.5,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "O fragmento do tridente de Poseidon ainda carrega a força das águas em movimento.",
+        "en_us": "The shard of Poseidon’s trident still carries the force of moving waters."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "RaEye",
+      "source_id": "ra_eye",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "noonday_fire_training",
+          "power": "noonday_fire",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Fogo do Meio-Dia",
+          "name_en": "Noonday Fire"
+        }
+      ],
+      "stats": [
+        {
+          "id": "burning_damage",
+          "power": "noonday_fire",
+          "initial": 0.05,
+          "maximum": 0.1,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "solar_chance",
+          "power": "noonday_fire",
+          "initial": 0.05,
+          "maximum": 0.25,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "solar_damage",
+          "power": "noonday_fire",
+          "initial": 0.1,
+          "maximum": 1.5,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 1.5
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "O olhar de Rá percorre o céu e deixa calor até onde a noite tenta se instalar.",
+        "en_us": "Ra’s gaze crosses the sky and leaves warmth wherever night tries to settle."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "DiachronicBracelet",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "DelayedBlast",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "DelayedBlast",
+          "name_en": "DelayedBlast"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "ChangeRing",
+      "source_id": "change_ring",
+      "xp_rate": 4.0,
+      "nodes": [
+        {
+          "id": "lunar_serenity_training",
+          "power": "lunar_serenity",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Serenidade Lunar",
+          "name_en": "Lunar Serenity"
+        }
+      ],
+      "stats": [
+        {
+          "id": "moon_affinity",
+          "power": "lunar_serenity",
+          "initial": 0.2,
+          "maximum": 0.4,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "O brilho distante de Chang’e torna a noite um lugar de recuperação e movimento leve.",
+        "en_us": "Chang’e’s distant glow makes the night a place of recovery and light movement."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "BrigidRing",
+      "source_id": "brigid_ring",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "restorative_flame_training",
+          "power": "restorative_flame",
+          "cap": 45,
+          "unlock": 1,
+          "name_pt": "Chama Restauradora",
+          "name_en": "Restorative Flame"
+        },
+        {
+          "id": "burning_inspiration_training",
+          "power": "burning_inspiration",
+          "cap": 35,
+          "unlock": 26,
+          "name_pt": "Inspiração Ardente",
+          "name_en": "Burning Inspiration"
+        },
+        {
+          "id": "emergency_flame_training",
+          "power": "emergency_flame",
+          "cap": 20,
+          "unlock": 66,
+          "name_pt": "Chama de Emergência",
+          "name_en": "Emergency Flame"
+        }
+      ],
+      "stats": [
+        {
+          "id": "healing_bonus",
+          "power": "restorative_flame",
+          "initial": 0.1,
+          "maximum": 0.5,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.5
+        },
+        {
+          "id": "inspiration_duration",
+          "power": "burning_inspiration",
+          "initial": 4,
+          "maximum": 8,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "SECONDS"
+        },
+        {
+          "id": "critical_healing",
+          "power": "emergency_flame",
+          "initial": 0.12,
+          "maximum": 0.25,
+          "curve": "LINEAR",
+          "growth": "POINTS",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "inspiration_damage",
+          "power": "burning_inspiration",
+          "initial": 0.1,
+          "maximum": 0.1,
+          "curve": "LINEAR",
+          "growth": "LEVEL",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "A chama de Brigid aquece a vida que retorna e protege o que foi cuidadosamente restaurado.",
+        "en_us": "Brigid’s flame warms returning life and protects what has been carefully restored."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "TlalocBracelet",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "PeriodicShot",
+          "cap": 50,
+          "unlock": 1,
+          "name_pt": "PeriodicShot",
+          "name_en": "PeriodicShot"
+        },
+        {
+          "id": "effect_1",
+          "power": "RainPower",
+          "cap": 50,
+          "unlock": 51,
+          "name_pt": "RainPower",
+          "name_en": "RainPower"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "QuetzalcoatlNecklace",
+      "source_id": "quetzalcoatl_collar",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "feathered_wind_training",
+          "power": "feathered_wind",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Vento Emplumado",
+          "name_en": "Feathered Wind"
+        }
+      ],
+      "stats": [
+        {
+          "id": "projectile_damage",
+          "power": "feathered_wind",
+          "initial": 0.1,
+          "maximum": 0.5,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.5
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "A serpente emplumada empresta aos projéteis a confiança de quem conhece os ventos.",
+        "en_us": "The feathered serpent lends projectiles the confidence of one who knows the winds."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "RaijinCrown",
+      "source_id": "raijin_crown",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "thunder_drum_training",
+          "power": "thunder_drum",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Tambor do Trovão",
+          "name_en": "Thunder Drum"
+        }
+      ],
+      "stats": [
+        {
+          "id": "charged_damage",
+          "power": "thunder_drum",
+          "initial": 0.2,
+          "maximum": 2,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 2
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "Cada golpe carregado pode responder ao ritmo dos tambores de Raijin.",
+        "en_us": "Each charged blow can answer the rhythm of Raijin’s drums."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "HuitzilopochtliTotem",
+      "source_id": "huitzilopochtli_totem",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "solar_ardor_training",
+          "power": "solar_ardor",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Ardor Solar",
+          "name_en": "Solar Ardor"
+        }
+      ],
+      "stats": [
+        {
+          "id": "daylight_damage",
+          "power": "solar_ardor",
+          "initial": 0.1,
+          "maximum": 0.2,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "O sol guerreiro de Huitzilopochtli acompanha a luta de quem avança sob a luz do dia.",
+        "en_us": "Huitzilopochtli’s warrior sun follows those who advance into battle beneath daylight."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "DagdaHarp",
+      "source_id": "dagda_harp",
+      "xp_rate": 4.0,
+      "nodes": [
+        {
+          "id": "song_of_seasons_training",
+          "power": "song_of_seasons",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Canto das Estações",
+          "name_en": "Song of Seasons"
+        }
+      ],
+      "stats": [
+        {
+          "id": "peaceful_regeneration",
+          "power": "song_of_seasons",
+          "initial": 0.03,
+          "maximum": 0.06,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "spring_healing",
+          "power": "song_of_seasons",
+          "initial": 0.02,
+          "maximum": 0.1,
+          "curve": "LINEAR",
+          "growth": "LEVEL",
+          "unit": "PERCENT",
+          "safety_maximum": 0.1
+        },
+        {
+          "id": "summer_damage",
+          "power": "song_of_seasons",
+          "initial": 0.02,
+          "maximum": 0.1,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.1
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "Nas cordas do Dagda, cada estação encontra um modo diferente de acompanhar a jornada.",
+        "en_us": "On the Dagda’s strings, every season finds a different way to accompany the journey."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "ShivaAshes",
+      "source_id": "shiva_ashes",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "destructive_blast_training",
+          "power": "destructive_blast",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Explosão Destrutiva",
+          "name_en": "Destructive Blast"
+        }
+      ],
+      "stats": [
+        {
+          "id": "destructive_damage",
+          "power": "destructive_blast",
+          "initial": 0.05,
+          "maximum": 0.1,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "detonation_hits",
+          "power": "destructive_blast",
+          "initial": 20,
+          "maximum": 5,
+          "curve": "LINEAR",
+          "growth": "LEVEL",
+          "unit": "NUMBER"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "As cinzas de Shiva guardam o silêncio que acompanha uma destruição capaz de renovar o mundo.",
+        "en_us": "Shiva’s ashes hold the silence that follows destruction capable of renewing the world."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "PeleHeart",
+      "source_id": "pele_heart",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "volcanic_pulse_training",
+          "power": "volcanic_pulse",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Pulso Vulcânico",
+          "name_en": "Volcanic Pulse"
+        }
+      ],
+      "stats": [
+        {
+          "id": "charged_fire_damage",
+          "power": "volcanic_pulse",
+          "initial": 0.05,
+          "maximum": 0.1,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "O coração de Pele responde com o calor da terra que nunca deixou de se transformar.",
+        "en_us": "Pele’s heart answers with the heat of earth that has never ceased to change."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "KanaloaConch",
+      "source_id": "kanaloa_conch",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "voice_of_the_depths_training",
+          "power": "voice_of_the_depths",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Voz das Profundezas",
+          "name_en": "Voice of the Depths"
+        }
+      ],
+      "stats": [
+        {
+          "id": "tidal_pulse",
+          "power": "voice_of_the_depths",
+          "initial": 0.05,
+          "maximum": 0.1,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "A concha de Kanaloa leva à superfície uma voz grave, moldada pelo peso do oceano.",
+        "en_us": "Kanaloa’s conch brings to the surface a deep voice shaped by the ocean’s weight."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "KaneSpring",
+      "source_id": "kane_spring",
+      "xp_rate": 20.0,
+      "nodes": [
+        {
+          "id": "sustaining_water_training",
+          "power": "sustaining_water",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Água que Sustenta",
+          "name_en": "Sustaining Water"
+        }
+      ],
+      "stats": [
+        {
+          "id": "healing_bonus",
+          "power": "sustaining_water",
+          "initial": 0.05,
+          "maximum": 0.1,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "restoring_water",
+          "power": "sustaining_water",
+          "initial": 0.02,
+          "maximum": 0.1,
+          "curve": "LINEAR",
+          "growth": "LEVEL",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "As águas de Kāne lembram que toda jornada depende de uma fonte capaz de renovar suas forças.",
+        "en_us": "Kāne’s waters recall that every journey depends on a spring able to renew its strength."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "ShamashCrown",
+      "source_id": "shamash_crown",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "mark_of_judgment_training",
+          "power": "mark_of_judgment",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Marca do Julgamento",
+          "name_en": "Mark of Judgment"
+        }
+      ],
+      "stats": [
+        {
+          "id": "marked_damage",
+          "power": "mark_of_judgment",
+          "initial": 0.05,
+          "maximum": 0.5,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.5
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "Sob a coroa de Shamash, quem ataca deixa um sinal que a luz se recusa a esquecer.",
+        "en_us": "Beneath Shamash’s crown, an attacker leaves a sign that light refuses to forget."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "HadesRing",
+      "source_id": "hades_ring",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "underworld_court_training",
+          "power": "underworld_court",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Corte do Submundo",
+          "name_en": "Underworld Court"
+        }
+      ],
+      "stats": [
+        {
+          "id": "summon_capacity",
+          "power": "underworld_court",
+          "initial": 1.0,
+          "maximum": 2.0,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "NUMBER"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "A autoridade de Hades mantém os servos do submundo reunidos sob uma única vontade.",
+        "en_us": "The authority of Hades gathers the servants of the underworld beneath a single will."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "AnubisMask",
+      "source_id": "anubis_mask",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "jackals_steps_training",
+          "power": "jackals_steps",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Passos do Chacal",
+          "name_en": "Jackal’s Steps"
+        }
+      ],
+      "stats": [
+        {
+          "id": "undead_damage",
+          "power": "jackals_steps",
+          "initial": 0.1,
+          "maximum": 0.2,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "A máscara do guardião funerário encara a morte sem se confundir com seus servos.",
+        "en_us": "The funerary guardian’s mask faces death without mistaking it for its servants."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "SolomonSeal",
+      "source_id": "solomon_seal",
+      "xp_rate": 3.0,
+      "nodes": [
+        {
+          "id": "wise_kings_pact_training",
+          "power": "wise_kings_pact",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Pacto do Rei Sábio",
+          "name_en": "Wise King’s Pact"
+        }
+      ],
+      "stats": [
+        {
+          "id": "ally_strength",
+          "power": "wise_kings_pact",
+          "initial": 0.15,
+          "maximum": 0.6,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.6
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "Os traços do selo dão ordem aos chamados de quem aprendeu a comandar com sabedoria.",
+        "en_us": "The seal’s lines bring order to the calls of one who has learned to command wisely."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "MorriganCloak",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "KillShot",
+          "cap": 50,
+          "unlock": 1,
+          "name_pt": "KillShot",
+          "name_en": "KillShot"
+        },
+        {
+          "id": "effect_1",
+          "power": "KillPower",
+          "cap": 50,
+          "unlock": 51,
+          "name_pt": "KillPower",
+          "name_en": "KillPower"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "Gjallarhorn",
+      "source_id": "gjallarhorn",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "call_of_the_einherjar_training",
+          "power": "call_of_the_einherjar",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Chamado dos Einherjar",
+          "name_en": "Call of the Einherjar"
+        }
+      ],
+      "stats": [
+        {
+          "id": "summon_mastery",
+          "power": "call_of_the_einherjar",
+          "initial": 1.0,
+          "maximum": 2.0,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "NUMBER"
+        },
+        {
+          "id": "companion_health",
+          "power": "call_of_the_einherjar",
+          "initial": 16,
+          "maximum": 32,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "HEALTH"
+        },
+        {
+          "id": "companion_attack",
+          "power": "call_of_the_einherjar",
+          "initial": 3,
+          "maximum": 6,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "HEALTH"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "O eco de Gjallarhorn reúne guerreiros que ainda atendem ao chamado da batalha.",
+        "en_us": "Gjallarhorn’s echo gathers warriors who still answer the call of battle."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "HecateLantern",
+      "source_id": "hecate_lantern",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "crossroads_flames_training",
+          "power": "crossroads_flames",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Chamas da Encruzilhada",
+          "name_en": "Crossroads Flames"
+        }
+      ],
+      "stats": [
+        {
+          "id": "shadow_mastery",
+          "power": "crossroads_flames",
+          "initial": 1.0,
+          "maximum": 2.0,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "NUMBER"
+        },
+        {
+          "id": "companion_health",
+          "power": "crossroads_flames",
+          "initial": 16,
+          "maximum": 32,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "HEALTH"
+        },
+        {
+          "id": "companion_attack",
+          "power": "crossroads_flames",
+          "initial": 3,
+          "maximum": 6,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "HEALTH"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "A lanterna de Hécate ilumina a encruzilhada por onde as sombras encontram seu caminho.",
+        "en_us": "Hecate’s lantern lights the crossroads where shadows find their path."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "OsirisAnkh",
+      "source_id": "osiris_ankh",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "eternitys_guard_training",
+          "power": "eternitys_guard",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Guarda da Eternidade",
+          "name_en": "Eternity’s Guard"
+        }
+      ],
+      "stats": [
+        {
+          "id": "guardian_health",
+          "power": "eternitys_guard",
+          "initial": 80.0,
+          "maximum": 160.0,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "HEALTH"
+        },
+        {
+          "id": "companion_attack",
+          "power": "eternitys_guard",
+          "initial": 3,
+          "maximum": 6,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "HEALTH"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "O ankh de Osíris chama um guardião que reconhece a fronteira entre a vida e a morte.",
+        "en_us": "Osiris’s ankh calls a guardian who knows the boundary between life and death."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "KitsuneScroll",
+      "source_id": "kitsune_scroll",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "fox_pact_training",
+          "power": "fox_pact",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Pacto das Raposas",
+          "name_en": "Fox Pact"
+        }
+      ],
+      "stats": [
+        {
+          "id": "fox_mastery",
+          "power": "fox_pact",
+          "initial": 1.0,
+          "maximum": 2.0,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "NUMBER"
+        },
+        {
+          "id": "companion_health",
+          "power": "fox_pact",
+          "initial": 16,
+          "maximum": 32,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "HEALTH"
+        },
+        {
+          "id": "companion_attack",
+          "power": "fox_pact",
+          "initial": 3,
+          "maximum": 6,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "HEALTH"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "Os traços do pergaminho convidam raposas espirituais a partilhar seus artifícios e suas chamas.",
+        "en_us": "The scroll’s strokes invite spirit foxes to share their tricks and flames."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "MonkeyKingGourd",
+      "source_id": "monkey_king_gourd",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "kings_thousand_reflections_training",
+          "power": "kings_thousand_reflections",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Mil Reflexos do Rei",
+          "name_en": "King’s Thousand Reflections"
+        }
+      ],
+      "stats": [
+        {
+          "id": "clone_mastery",
+          "power": "kings_thousand_reflections",
+          "initial": 1.0,
+          "maximum": 2.0,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "NUMBER"
+        },
+        {
+          "id": "companion_health",
+          "power": "kings_thousand_reflections",
+          "initial": 16,
+          "maximum": 32,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "HEALTH"
+        },
+        {
+          "id": "companion_attack",
+          "power": "kings_thousand_reflections",
+          "initial": 3,
+          "maximum": 6,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "HEALTH"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "A cabaça do Rei Macaco guarda a promessa de que um único adversário nem sempre é apenas um.",
+        "en_us": "The Monkey King’s gourd holds the promise that a single opponent is not always only one."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "TartarusSeed",
+      "source_id": "tartarus_seed",
+      "xp_rate": 3,
+      "nodes": [
+        {
+          "id": "legion_of_the_condemned_training",
+          "power": "legion_of_the_condemned",
+          "cap": 40,
+          "unlock": 1,
+          "name_pt": "Legião dos Condenados",
+          "name_en": "Legion of the Condemned"
+        },
+        {
+          "id": "spectral_fury_training",
+          "power": "spectral_fury",
+          "cap": 35,
+          "unlock": 41,
+          "name_pt": "Fúria dos Espectros",
+          "name_en": "Spectral Fury"
+        },
+        {
+          "id": "roots_of_the_abyss_training",
+          "power": "roots_of_the_abyss",
+          "cap": 25,
+          "unlock": 76,
+          "name_pt": "Raízes do Abismo",
+          "name_en": "Roots of the Abyss"
+        }
+      ],
+      "stats": [
+        {
+          "id": "servant_health",
+          "power": "legion_of_the_condemned",
+          "initial": 16,
+          "maximum": 32,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "HEALTH"
+        },
+        {
+          "id": "servant_damage",
+          "power": "spectral_fury",
+          "initial": 3,
+          "maximum": 6,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "HEALTH"
+        },
+        {
+          "id": "servant_duration",
+          "power": "roots_of_the_abyss",
+          "initial": 60,
+          "maximum": 90,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "SECONDS"
+        },
+        {
+          "id": "maximum_companions",
+          "power": "legion_of_the_condemned",
+          "initial": 1,
+          "maximum": 5,
+          "curve": "LINEAR",
+          "growth": "LEVEL_FRACTION",
+          "unit": "NUMBER"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "Onde esta semente toca o silêncio, os condenados encontram um último caminho de volta à batalha.",
+        "en_us": "Where this seed touches silence, the condemned find one last path back to battle."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "GilgameshBelt",
+      "source_id": "gilgamesh_belt",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "treasures_of_uruk_training",
+          "power": "treasures_of_uruk",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Tesouros de Uruk",
+          "name_en": "Treasures of Uruk"
+        }
+      ],
+      "stats": [
+        {
+          "id": "endurance",
+          "power": "treasures_of_uruk",
+          "initial": 0.1,
+          "maximum": 0.2,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [
+        {
+          "id": "open_gate",
+          "unlock": 1,
+          "name_pt": "Abrir Portão da Babilônia",
+          "name_en": "Open Gate of Babylon"
+        }
+      ],
+      "lore": {
+        "pt_br": "O cinturão do rei de Uruk reúne o que uma longa jornada ensina a não deixar para trás.",
+        "en_us": "The king of Uruk’s belt gathers what a long journey teaches one not to leave behind."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "OuroborosRing",
+      "source_id": "ouroboros_ring",
+      "xp_rate": 3.0,
+      "nodes": [
+        {
+          "id": "renewed_cycle_training",
+          "power": "renewed_cycle",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Ciclo Infinito",
+          "name_en": "Infinite Cycle"
+        }
+      ],
+      "stats": [
+        {
+          "id": "cooldown_reduction",
+          "power": "renewed_cycle",
+          "initial": 0.1,
+          "maximum": 0.5,
+          "curve": "LINEAR",
+          "growth": "LEVEL",
+          "unit": "PERCENT",
+          "safety_maximum": 0.5
+        },
+        {
+          "id": "reset_chance",
+          "power": "devoured_moment",
+          "initial": 0.03,
+          "maximum": 0.15,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.15
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "A serpente que devora a própria cauda lembra que todo fim pode alimentar um novo começo.",
+        "en_us": "The serpent devouring its own tail recalls that every ending can feed a new beginning."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "NyxCloak",
+      "source_id": "nyx_cape",
+      "xp_rate": 2.0,
+      "nodes": [
+        {
+          "id": "mantle_of_night_training",
+          "power": "mantle_of_night",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Manto da Noite",
+          "name_en": "Mantle of Night"
+        }
+      ],
+      "stats": [
+        {
+          "id": "nocturnal_speed",
+          "power": "mantle_of_night",
+          "initial": 0.1,
+          "maximum": 0.2,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [
+        {
+          "id": "sudden_veil",
+          "unlock": 100,
+          "name_pt": "Véu Repentino",
+          "name_en": "Sudden Veil"
+        }
+      ],
+      "lore": {
+        "pt_br": "Nyx estende uma noite discreta sobre o portador que ainda não revelou sua presença.",
+        "en_us": "Nyx casts a quiet night over the bearer who has not yet revealed their presence."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "UzumeBell",
+      "source_id": "uzume_bell",
+      "xp_rate": 3.0,
+      "nodes": [
+        {
+          "id": "liberating_dance_training",
+          "power": "liberating_dance",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Dança Libertadora",
+          "name_en": "Liberating Dance"
+        }
+      ],
+      "stats": [
+        {
+          "id": "cleansing_chance",
+          "power": "liberating_dance",
+          "initial": 0.1,
+          "maximum": 0.2,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "purification_interval",
+          "power": "cleansing_laughter",
+          "initial": 45,
+          "maximum": 5,
+          "curve": "LINEAR",
+          "growth": "LEVEL",
+          "unit": "SECONDS"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "O toque de Ame-no-Uzume recorda que movimento e alegria podem romper um momento de opressão.",
+        "en_us": "Ame-no-Uzume’s chime recalls that movement and joy can break a moment of oppression."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "AmaltheiaCornucopia",
+      "source_id": "amalthea_cornucopia",
+      "xp_rate": 20,
+      "nodes": [
+        {
+          "id": "endless_sustenance_training",
+          "power": "endless_sustenance",
+          "cap": 40,
+          "unlock": 1,
+          "name_pt": "Alimento Inesgotável",
+          "name_en": "Endless Sustenance"
+        },
+        {
+          "id": "vital_nectar_training",
+          "power": "vital_nectar",
+          "cap": 35,
+          "unlock": 41,
+          "name_pt": "Néctar Vital",
+          "name_en": "Vital Nectar"
+        },
+        {
+          "id": "grace_of_abundance_training",
+          "power": "grace_of_abundance",
+          "cap": 25,
+          "unlock": 76,
+          "name_pt": "Graça da Abundância",
+          "name_en": "Grace of Abundance"
+        }
+      ],
+      "stats": [
+        {
+          "id": "food_interval",
+          "power": "endless_sustenance",
+          "initial": 8,
+          "maximum": 2,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "SECONDS"
+        },
+        {
+          "id": "saturation",
+          "power": "endless_sustenance",
+          "initial": 0.1,
+          "maximum": 0.5,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "healing",
+          "power": "vital_nectar",
+          "initial": 0.005,
+          "maximum": 0.015,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "healing_interval",
+          "power": "vital_nectar",
+          "initial": 5,
+          "maximum": 2,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "SECONDS"
+        },
+        {
+          "id": "sharing_range",
+          "power": "grace_of_abundance",
+          "initial": 4,
+          "maximum": 8,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "BLOCKS"
+        },
+        {
+          "id": "sharing_shield_duration",
+          "power": "grace_of_abundance",
+          "initial": 5,
+          "maximum": 10,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "SECONDS"
+        },
+        {
+          "id": "sharing_fraction",
+          "power": "grace_of_abundance",
+          "initial": 0.5,
+          "maximum": 0.75,
+          "curve": "LINEAR",
+          "growth": "POINTS",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "O chifre que alimentou Zeus ainda guarda a promessa de que ninguém à sua mesa ficará sem sustento.",
+        "en_us": "The horn that nourished Zeus still promises that no one at its table shall go hungry."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "LokiCrown",
+      "source_id": "loki_crown",
+      "xp_rate": 30,
+      "nodes": [
+        {
+          "id": "a_thousand_faces_training",
+          "power": "a_thousand_faces",
+          "cap": 40,
+          "unlock": 1,
+          "name_pt": "Mil Faces",
+          "name_en": "A Thousand Faces"
+        },
+        {
+          "id": "stolen_nature_training",
+          "power": "stolen_nature",
+          "cap": 35,
+          "unlock": 41,
+          "name_pt": "Natureza Roubada",
+          "name_en": "Stolen Nature"
+        },
+        {
+          "id": "paths_of_deceit_training",
+          "power": "paths_of_deceit",
+          "cap": 25,
+          "unlock": 76,
+          "name_pt": "Caminhos do Engano",
+          "name_en": "Paths of Deceit"
+        }
+      ],
+      "stats": [
+        {
+          "id": "transformed_speed",
+          "power": "a_thousand_faces",
+          "initial": 0.01,
+          "maximum": 0.15,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "resilience",
+          "power": "stolen_nature",
+          "initial": 0.02,
+          "maximum": 0.1,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "fall_protection",
+          "power": "paths_of_deceit",
+          "initial": 0.1,
+          "maximum": 0.5,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [
+        {
+          "id": "choose_form",
+          "unlock": 1,
+          "name_pt": "Escolher forma",
+          "name_en": "Choose Form"
+        }
+      ],
+      "lore": {
+        "pt_br": "Um rosto é apenas mais uma história quando o trapaceiro dos deuses segura a pena.",
+        "en_us": "A face is merely another story when the gods’ trickster holds the quill."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "CronosRing",
+      "source_id": "cronos_ring",
+      "xp_rate": 4,
+      "nodes": [
+        {
+          "id": "blade_of_instants_training",
+          "power": "blade_of_instants",
+          "cap": 45,
+          "unlock": 1,
+          "name_pt": "Lâmina dos Instantes",
+          "name_en": "Blade of Instants"
+        },
+        {
+          "id": "inexorable_arrow_training",
+          "power": "inexorable_arrow",
+          "cap": 30,
+          "unlock": 46,
+          "name_pt": "Flecha Inexorável",
+          "name_en": "Inexorable Arrow"
+        },
+        {
+          "id": "unbroken_magic_training",
+          "power": "unbroken_magic",
+          "cap": 25,
+          "unlock": 76,
+          "name_pt": "Magia sem Pausa",
+          "name_en": "Unbroken Magic"
+        }
+      ],
+      "stats": [
+        {
+          "id": "melee_chance",
+          "power": "blade_of_instants",
+          "initial": 0.1,
+          "maximum": 0.9,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.9
+        },
+        {
+          "id": "projectile_chance",
+          "power": "inexorable_arrow",
+          "initial": 0.1,
+          "maximum": 0.9,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.9
+        },
+        {
+          "id": "magic_chance",
+          "power": "unbroken_magic",
+          "initial": 0.1,
+          "maximum": 0.9,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.9
+        },
+        {
+          "id": "flow_bonus",
+          "power": "flow_of_moments",
+          "initial": 0.05,
+          "maximum": 0.05,
+          "curve": "LINEAR",
+          "growth": "LEVEL",
+          "unit": "PERCENT"
+        },
+        {
+          "id": "continuum_bonus",
+          "power": "perfect_continuum",
+          "initial": 0.05,
+          "maximum": 0.05,
+          "curve": "LINEAR",
+          "growth": "LEVEL",
+          "unit": "PERCENT"
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "Na fenda entre dois segundos, o titã encontra tempo para mais um golpe.",
+        "en_us": "In the rift between two seconds, the titan finds time for one more blow."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "AtumEssence",
+      "source_id": "atum_essence",
+      "xp_rate": 2,
+      "nodes": [
+        {
+          "id": "primordial_vigor_training",
+          "power": "primordial_vigor",
+          "cap": 40,
+          "unlock": 1,
+          "name_pt": "Vigor Primordial",
+          "name_en": "Primordial Vigor"
+        },
+        {
+          "id": "fist_of_the_creator_training",
+          "power": "fist_of_the_creator",
+          "cap": 35,
+          "unlock": 1,
+          "name_pt": "Punho do Criador",
+          "name_en": "Fist of the Creator"
+        },
+        {
+          "id": "solar_stride_training",
+          "power": "solar_stride",
+          "cap": 25,
+          "unlock": 1,
+          "name_pt": "Passo Solar",
+          "name_en": "Solar Stride"
+        }
+      ],
+      "stats": [
+        {
+          "id": "vital_attributes",
+          "power": "primordial_vigor",
+          "initial": 0.01,
+          "maximum": 0.5,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.5
+        },
+        {
+          "id": "combat_attributes",
+          "power": "fist_of_the_creator",
+          "initial": 0.01,
+          "maximum": 0.5,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.5
+        },
+        {
+          "id": "movement_attributes",
+          "power": "solar_stride",
+          "initial": 0.01,
+          "maximum": 0.5,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.5
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "Do primeiro horizonte veio a centelha que dá força à vida, ao gesto e ao caminho.",
+        "en_us": "From the first horizon came the spark that strengthens life, deed and journey."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "DioscuriBond",
+      "source_id": "dioscuri_bond",
+      "xp_rate": 1.0,
+      "nodes": [
+        {
+          "id": "one_life_two_destinies_training",
+          "power": "one_life_two_destinies",
+          "cap": 50,
+          "unlock": 1,
+          "name_pt": "Uma Vida, Dois Destinos",
+          "name_en": "One Life, Two Destinies"
+        },
+        {
+          "id": "beyond_the_horizon_training",
+          "power": "beyond_the_horizon",
+          "cap": 30,
+          "unlock": 1,
+          "name_pt": "Além do Horizonte",
+          "name_en": "Beyond the Horizon"
+        },
+        {
+          "id": "inseparable_stars_training",
+          "power": "inseparable_stars",
+          "cap": 20,
+          "unlock": 1,
+          "name_pt": "Estrelas Inseparáveis",
+          "name_en": "Inseparable Stars"
+        }
+      ],
+      "stats": [
+        {
+          "id": "bond_range",
+          "power": "one_life_two_destinies",
+          "initial": 16,
+          "maximum": 32,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "BLOCKS"
+        },
+        {
+          "id": "invitation_duration",
+          "power": "beyond_the_horizon",
+          "initial": 30,
+          "maximum": 60,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "SECONDS"
+        },
+        {
+          "id": "rebind_delay",
+          "power": "inseparable_stars",
+          "initial": 5,
+          "maximum": 1,
+          "curve": "LINEAR",
+          "growth": "BALANCED",
+          "unit": "SECONDS"
+        }
+      ],
+      "actions": [
+        {
+          "id": "soul_invitation",
+          "unlock": 1,
+          "name_pt": "Convite dos Dióscuros",
+          "name_en": "Dioscuri Invitation"
+        }
+      ],
+      "lore": {
+        "pt_br": "Pólux dividiu sua imortalidade com Castor. Este laço pede a mesma escolha livre de seus dois portadores.",
+        "en_us": "Pollux shared his immortality with Castor. This bond asks both wearers to make the same free choice."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "ArtemisQuiver",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "RangedDamage",
+          "cap": 33,
+          "unlock": 1,
+          "name_pt": "RangedDamage",
+          "name_en": "RangedDamage"
+        },
+        {
+          "id": "effect_1",
+          "power": "AmmoEconomy",
+          "cap": 33,
+          "unlock": 34,
+          "name_pt": "AmmoEconomy",
+          "name_en": "AmmoEconomy"
+        },
+        {
+          "id": "effect_2",
+          "power": "ArrowShot",
+          "cap": 34,
+          "unlock": 67,
+          "name_pt": "ArrowShot",
+          "name_en": "ArrowShot"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "ErosBow",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "HomingMark",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "HomingMark",
+          "name_en": "HomingMark"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "HouYiBow",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "ArrowShot",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "ArrowShot",
+          "name_en": "ArrowShot"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "ArgosEye",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "Companions",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Companions",
+          "name_en": "Companions"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "MoiraiSpindle",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "Luck",
+          "cap": 25,
+          "unlock": 1,
+          "name_pt": "Luck",
+          "name_en": "Luck"
+        },
+        {
+          "id": "effect_1",
+          "power": "Crit",
+          "cap": 25,
+          "unlock": 26,
+          "name_pt": "Crit",
+          "name_en": "Crit"
+        },
+        {
+          "id": "effect_2",
+          "power": "Dodge",
+          "cap": 25,
+          "unlock": 51,
+          "name_pt": "Dodge",
+          "name_en": "Dodge"
+        },
+        {
+          "id": "effect_3",
+          "power": "FortuneProc",
+          "cap": 25,
+          "unlock": 76,
+          "name_pt": "FortuneProc",
+          "name_en": "FortuneProc"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "PandoraBox",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "PandoraPower",
+          "cap": 50,
+          "unlock": 1,
+          "name_pt": "PandoraPower",
+          "name_en": "PandoraPower"
+        },
+        {
+          "id": "effect_1",
+          "power": "PandoraVariant",
+          "cap": 50,
+          "unlock": 51,
+          "name_pt": "PandoraVariant",
+          "name_en": "PandoraVariant"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "PrometheusFlame",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "CombatFlame",
+          "cap": 50,
+          "unlock": 1,
+          "name_pt": "CombatFlame",
+          "name_en": "CombatFlame"
+        },
+        {
+          "id": "effect_1",
+          "power": "HitShot",
+          "cap": 50,
+          "unlock": 51,
+          "name_pt": "HitShot",
+          "name_en": "HitShot"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "PrometheusChains",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "BindHit",
+          "cap": 50,
+          "unlock": 1,
+          "name_pt": "BindHit",
+          "name_en": "BindHit"
+        },
+        {
+          "id": "effect_1",
+          "power": "HitShot",
+          "cap": 50,
+          "unlock": 51,
+          "name_pt": "HitShot",
+          "name_en": "HitShot"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "OrpheusLyre",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "PeriodicShot",
+          "cap": 50,
+          "unlock": 1,
+          "name_pt": "PeriodicShot",
+          "name_en": "PeriodicShot"
+        },
+        {
+          "id": "effect_1",
+          "power": "HealAura",
+          "cap": 50,
+          "unlock": 51,
+          "name_pt": "HealAura",
+          "name_en": "HealAura"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "ThanatosScythe",
+      "source_id": "thanatos_scythe",
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "final_thread_training",
+          "power": "final_thread",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Último Fio",
+          "name_en": "Final Thread"
+        }
+      ],
+      "stats": [
+        {
+          "id": "execution_threshold",
+          "power": "final_thread",
+          "initial": 0.02,
+          "maximum": 0.2,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.2
+        },
+        {
+          "id": "boss_damage",
+          "power": "final_thread",
+          "initial": 0.001,
+          "maximum": 0.01,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.01
+        },
+        {
+          "id": "boss_current_cap",
+          "power": "final_thread",
+          "initial": 0.5,
+          "maximum": 0.5,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 0.5
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "Tânatos não espalha fúria: reconhece o instante em que um fio de vida está prestes a se romper. A foice conclui a caçada, mas não antecipa o destino dos grandes adversários.",
+        "en_us": "Thanatos brings no fury: he recognizes the instant when a thread of life is ready to break. His scythe ends the hunt without stealing the fate of great adversaries."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "PersephoneVeil",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "SeasonSpirits",
+          "cap": 50,
+          "unlock": 1,
+          "name_pt": "SeasonSpirits",
+          "name_en": "SeasonSpirits"
+        },
+        {
+          "id": "effect_1",
+          "power": "PeriodicShot",
+          "cap": 50,
+          "unlock": 51,
+          "name_pt": "PeriodicShot",
+          "name_en": "PeriodicShot"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "KairosHourglass",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "TemporalRate",
+          "cap": 50,
+          "unlock": 1,
+          "name_pt": "TemporalRate",
+          "name_en": "TemporalRate"
+        },
+        {
+          "id": "effect_1",
+          "power": "TemporalCharge",
+          "cap": 50,
+          "unlock": 51,
+          "name_pt": "TemporalCharge",
+          "name_en": "TemporalCharge"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "JormungandrFang",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "Companions",
+          "cap": 50,
+          "unlock": 1,
+          "name_pt": "Companions",
+          "name_en": "Companions"
+        },
+        {
+          "id": "effect_1",
+          "power": "HitShot",
+          "cap": 50,
+          "unlock": 51,
+          "name_pt": "HitShot",
+          "name_en": "HitShot"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "LeviathanScales",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "DamageResistance",
+          "cap": 33,
+          "unlock": 1,
+          "name_pt": "DamageResistance",
+          "name_en": "DamageResistance"
+        },
+        {
+          "id": "effect_1",
+          "power": "WaterMove",
+          "cap": 33,
+          "unlock": 34,
+          "name_pt": "WaterMove",
+          "name_en": "WaterMove"
+        },
+        {
+          "id": "effect_2",
+          "power": "Companions",
+          "cap": 34,
+          "unlock": 67,
+          "name_pt": "Companions",
+          "name_en": "Companions"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "HolyGrail",
+      "source_id": "holy_grail",
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "mercy_reserve_training",
+          "power": "mercy_reserve",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "Reserva de Misericórdia",
+          "name_en": "Reserve of Mercy"
+        }
+      ],
+      "stats": [
+        {
+          "id": "healing_capacity",
+          "power": "mercy_reserve",
+          "initial": 0.25,
+          "maximum": 2,
+          "curve": "LINEAR",
+          "growth": "RELIC_BALANCED",
+          "unit": "PERCENT",
+          "safety_maximum": 2
+        }
+      ],
+      "actions": [],
+      "lore": {
+        "pt_br": "Nenhuma bênção precisa se perder. O Graal recolhe a cura que transborda e a devolve quando o corpo volta a precisar dela.",
+        "en_us": "No blessing needs to be lost. The Grail gathers healing that overflows and returns it when the body needs it again."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "Ananta",
+      "source_id": "ananta_reliquary",
+      "xp_rate": 1.0,
+      "nodes": [],
+      "stats": [],
+      "actions": [],
+      "lore": {
+        "pt_br": "Ananta sustenta os mundos em suas voltas. Seu relicário abre lugar para outros poderes, sem jamais sustentar a si mesmo.",
+        "en_us": "Ananta bears the worlds upon his coils. His reliquary makes room for other powers, but can never support itself."
+      },
+      "adaptation": "authored-minecraft-metadata"
+    },
+    {
+      "id": "TsukumogamiArmor",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "ArmorEcho",
+          "cap": 50,
+          "unlock": 1,
+          "name_pt": "ArmorEcho",
+          "name_en": "ArmorEcho"
+        },
+        {
+          "id": "effect_1",
+          "power": "ArmorAssimilation",
+          "cap": 50,
+          "unlock": 51,
+          "name_pt": "ArmorAssimilation",
+          "name_en": "ArmorAssimilation"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "TsukumogamiSword",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "WeaponEcho",
+          "cap": 33,
+          "unlock": 1,
+          "name_pt": "WeaponEcho",
+          "name_en": "WeaponEcho"
+        },
+        {
+          "id": "effect_1",
+          "power": "HitShot",
+          "cap": 33,
+          "unlock": 34,
+          "name_pt": "HitShot",
+          "name_en": "HitShot"
+        },
+        {
+          "id": "effect_2",
+          "power": "WeaponAssimilation",
+          "cap": 34,
+          "unlock": 67,
+          "name_pt": "WeaponAssimilation",
+          "name_en": "WeaponAssimilation"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "TritonTrident",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "Companions",
+          "cap": 50,
+          "unlock": 1,
+          "name_pt": "Companions",
+          "name_en": "Companions"
+        },
+        {
+          "id": "effect_1",
+          "power": "PeriodicShot",
+          "cap": 50,
+          "unlock": 51,
+          "name_pt": "PeriodicShot",
+          "name_en": "PeriodicShot"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "TempestAuthority",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "AuthoritySynergy",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "AuthoritySynergy",
+          "name_en": "AuthoritySynergy"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "OceanAuthority",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "AuthoritySynergy",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "AuthoritySynergy",
+          "name_en": "AuthoritySynergy"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "SolarAuthority",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "AuthoritySynergy",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "AuthoritySynergy",
+          "name_en": "AuthoritySynergy"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "LunarAuthority",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "AuthoritySynergy",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "AuthoritySynergy",
+          "name_en": "AuthoritySynergy"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "DeathAuthority",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "AuthoritySynergy",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "AuthoritySynergy",
+          "name_en": "AuthoritySynergy"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "WarAuthority",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "AuthoritySynergy",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "AuthoritySynergy",
+          "name_en": "AuthoritySynergy"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "CreationAuthority",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "AuthoritySynergy",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "AuthoritySynergy",
+          "name_en": "AuthoritySynergy"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "FortuneAuthority",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "AuthoritySynergy",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "AuthoritySynergy",
+          "name_en": "AuthoritySynergy"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "NatureAuthority",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "AuthoritySynergy",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "AuthoritySynergy",
+          "name_en": "AuthoritySynergy"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "MagicAuthority",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "AuthoritySynergy",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "AuthoritySynergy",
+          "name_en": "AuthoritySynergy"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "CelestialAuthority",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "AuthoritySynergy",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "AuthoritySynergy",
+          "name_en": "AuthoritySynergy"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "IllusionAuthority",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "AuthoritySynergy",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "AuthoritySynergy",
+          "name_en": "AuthoritySynergy"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "EternityAuthority",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "AuthoritySynergy",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "AuthoritySynergy",
+          "name_en": "AuthoritySynergy"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "LifeAuthority",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "AuthoritySynergy",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "AuthoritySynergy",
+          "name_en": "AuthoritySynergy"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "DestructionAuthority",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "AuthoritySynergy",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "AuthoritySynergy",
+          "name_en": "AuthoritySynergy"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "ImmortalityAuthority",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "AuthoritySynergy",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "AuthoritySynergy",
+          "name_en": "AuthoritySynergy"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "ArsenalAuthority",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "AuthoritySynergy",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "AuthoritySynergy",
+          "name_en": "AuthoritySynergy"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "KnowledgeAuthority",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [
+        {
+          "id": "effect_0",
+          "power": "AuthoritySynergy",
+          "cap": 100,
+          "unlock": 1,
+          "name_pt": "AuthoritySynergy",
+          "name_en": "AuthoritySynergy"
+        }
+      ],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    },
+    {
+      "id": "DivineSpark",
+      "source_id": null,
+      "xp_rate": 1,
+      "nodes": [],
+      "stats": [],
+      "actions": [],
+      "lore": {},
+      "adaptation": "terraria-implemented-effect-adapter"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "version": "0.5.0",
+  "artifact_sha256": "7485b19df607f0fab94d88ec2c5830e73d15631a5d7493fd6db28d55a81663c7",
+  "relics_per_client": 128,
+  "fusions_per_mode": 18,
+  "network": "two graphical clients and dedicated server on loopback",
+  "scenarios": {
+    "multiplayer": {
+      "assertions": 890,
+      "failed": 0
+    },
+    "single_player": {
+      "assertions": 488,
+      "failed": 0
+    },
+    "reconnect": {
+      "assertions": 8,
+      "failed": 0
+    },
+    "training_and_ui": {
+      "assertions": 26,
+      "failed": 0
+    }
+  },
+  "api_assertions": 1851,
+  "viewports": {
+    "client_a": [
+      1280,
+      720
+    ],
+    "client_b": [
+      1600,
+      900
+    ],
+    "single_player": [
+      960,
+      720
+    ]
+  },
+  "coverage": [
+    "equipment and inherited effects",
+    "attributes and textures",
+    "native combat hits",
+    "interface rendering and button handlers",
+    "native fusion crafting and reusable catalyst",
+    "shared storage and contention",
+    "reforge, inscription and assimilation sync",
+    "consensual bonds and preferences",
+    "owner reconnect, identity, upgraded item and cooldown",
+    "training, research, XP bank and replay protection",
+    "live donor preview and confirmed absorption",
+    "orbiting swords and 120/140 percent UI scale"
+  ],
+  "limits": [
+    "automated scenarios, not all power combinations",
+    "no external-network latency or packet-loss coverage",
+    "no content modpacks or long-duration campaign"
+  ],
+  "raw_evidence": "kept locally; profiles, saves, screenshots and logs are excluded from publication"
+}

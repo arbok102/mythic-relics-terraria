@@ -52,6 +52,7 @@ internal static class RelicNetwork
         if (!player.active) return;
         var relics = player.GetModPlayer<RelicPlayer>();
         var survival = player.GetModPlayer<RelicSurvivalPlayer>().State;
+        if(packet.Kind is RelicMessage.Training or RelicMessage.TrainingSync){RelicTrainingSystem.Receive(packet,whoAmI);return;}
         if (packet.Kind is RelicMessage.Workbench or RelicMessage.VaultChunk) { RelicWorkbenchNetwork.Receive(packet, whoAmI); return; }
         if (packet.Kind == RelicMessage.Interaction) { RelicInteractionSystem.Receive(packet, whoAmI); return; }
         if (Main.netMode == NetmodeID.MultiplayerClient)
@@ -80,11 +81,13 @@ internal static class RelicNetwork
                 timers.MergeFloor(packet.Timers);
                 ModContent.GetInstance<RelicWorldSystem>().TimerLedger.Bind(relics.Identity, timers);
                 RelicWorkbenchSystem.Instance.BindCaptures(player, packet.Captures);
+                RelicTrainingLedger.Bind(player);RelicTrainingSystem.ResetPlayer(player.whoAmI);
                 relics.NetworkReady = true;
                 relics.ReceivedSequence = 0;
             }
             SendSnapshot(player);
             RelicWorkbenchNetwork.Sync(player);
+            foreach(var item in player.GetModPlayer<RelicTrainingPlayer>().AccessibleItems().Take(1))RelicTrainingSystem.Sync(player,item);
             return;
         }
         if (!relics.NetworkReady) return;

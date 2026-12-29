@@ -1,4 +1,4 @@
-# Limitações da versão 0.4.1
+# Limitações da versão 0.5.0
 
 Os 128 itens possuem receitas e efeitos. As 18 Autoridades herdam os componentes e suas interfaces,
 com sinergias próprias; a Centelha possui oito estágios persistentes. Isto ainda é uma versão de desenvolvimento, com diferenças em relação
@@ -30,3 +30,10 @@ ao planejamento completo:
   Moedas de bancos e moedas de outros mods não pagam reforja/inscrições.
 - Alterações posteriores ao último salvamento podem ser perdidas após um crash, como no jogo base.
 - Não há áudio próprio. Efeitos sonoros/musicais descritos nos nomes são ondas visuais e dano/suporte.
+
+- O port usa atributos e adaptadores do Terraria; os metadados Minecraft não implicam execução
+  de classes, scripts ou atributos daquele jogo. O [guia do port](Documentation/original-ui-port.md)
+  identifica as adaptações de XP, pontos, pesquisa, poderes, espadas e memórias.
+- As artes atuais de 48×48 foram preservadas por escolha do usuário nesta atualização.
+  Não são anunciadas como originais nativos 32×32.
+- Visual Divino/Demoníaco na tela Tsukumogami é uma escolha cosmética; não cria novos itens.

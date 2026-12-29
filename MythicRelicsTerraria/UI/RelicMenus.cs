@@ -8,6 +8,7 @@ public static class RelicMenus
     public static void CloseAll()
     {
         if (Main.dedServ) return;
+        ModContent.GetInstance<RelicJournalSystem>().Close();
         ModContent.GetInstance<EffectMenuSystem>().Close();
         ModContent.GetInstance<RelicWorkbenchUI>().Close();
         ModContent.GetInstance<RelicSelectionSystem>().Close();

@@ -20,6 +20,8 @@ public sealed class RelicVault
     public HashSet<int> ActiveArmor = new(), ActiveWeapons = new();
     public int MiningWidth = 3, MiningHeight = 3, VeinLimit = 40, ArsenalMode;
     public bool Veins, AreaMining = true;
+    public int[] Blades=Enumerable.Repeat(-1,5).ToArray();
+    public int BladeMode;
     public int[] Legion = new int[8];
     public string[] LegionNames = new string[8];
     public HashSet<string> Captures = new();
@@ -87,6 +89,7 @@ public sealed class RelicWorkbenchSystem : ModSystem
     }
     public static TagCompound SaveVault(RelicVault vault) => new()
     {
+        ["blades"]=vault.Blades.ToList(),["bladeMode"]=vault.BladeMode,
         ["revision"] = vault.Revision, ["items"] = vault.Items.Select(ItemIO.Save).ToList(),
         ["selected"] = vault.Selected.ToList(), ["armor"] = vault.ArmorTraits, ["weapons"] = vault.WeaponTraits,
         ["activeArmor"] = vault.ActiveArmor.ToList(), ["activeWeapons"] = vault.ActiveWeapons.ToList(),
@@ -96,6 +99,8 @@ public sealed class RelicWorkbenchSystem : ModSystem
     public static RelicVault LoadVault(TagCompound tag)
     {
         var vault = new RelicVault { Revision = Math.Clamp(tag.GetInt("revision"), 0, int.MaxValue - 1) };
+        var blades=tag.GetList<int>("blades");for(int i=0;i<Math.Min(5,blades.Count);i++)vault.Blades[i]=Math.Clamp(blades[i],-1,39);
+        vault.BladeMode=Math.Clamp(tag.GetInt("bladeMode"),0,2);
         var items = tag.GetList<TagCompound>("items");
         for (int i = 0; i < Math.Min(items.Count, vault.Items.Length); i++) vault.Items[i] = ItemIO.Load(items[i]);
         var selected = tag.GetList<bool>("selected"); for (int i = 0; i < Math.Min(selected.Count, vault.Selected.Length); i++) vault.Selected[i] = selected[i];
@@ -159,15 +164,40 @@ public sealed class RelicWorkbenchSystem : ModSystem
         Item source = c.InventorySlot >= 0 ? player.inventory[c.InventorySlot] : null;
         switch (c.Operation)
         {
-            case WorkbenchOperation.Deposit:
+            case WorkbenchOperation.Deposit:case WorkbenchOperation.DepositOne:
                 if (c.Workbench is not (RelicWorkbench.Hermes or RelicWorkbench.Arsenal) || c.Slot >= vault.Items.Length || source == null || source.IsAir ||
-                    !Matches(source, c) || !vault.Items[c.Slot].IsAir || c.Slot >= StorageCapacity(player, c.Workbench) || (c.Workbench == RelicWorkbench.Arsenal && (source.damage <= 0 || source.consumable))) return "InvalidItem";
-                var saved = ItemIO.Save(source); using (var probe = new MemoryStream())
-                { TagIO.ToStream(saved, probe); if (probe.Length > 48000) return "TooLarge"; }
-                vault.Items[c.Slot] = ItemIO.Load(saved); if (!Fits(vault)) { vault.Items[c.Slot] = new(); return "TooLarge"; } source.TurnToAir(); SyncInventory(player, c.InventorySlot); return "Success";
-            case WorkbenchOperation.Withdraw:
-                if (c.Workbench is not (RelicWorkbench.Hermes or RelicWorkbench.Arsenal) || c.Slot >= vault.Items.Length || vault.Items[c.Slot].IsAir || source == null || !source.IsAir) return "InvalidItem";
-                player.inventory[c.InventorySlot] = vault.Items[c.Slot]; vault.Items[c.Slot] = new(); SyncInventory(player, c.InventorySlot); return "Success";
+                    !Matches(source, c) || c.Slot >= StorageCapacity(player, c.Workbench) || (c.Workbench == RelicWorkbench.Arsenal && (source.damage <= 0 || source.consumable))) return "InvalidItem";
+                Item deposited=source.Clone();Item destination=vault.Items[c.Slot].Clone();
+                if(!MoveStack(deposited,ref destination,c.Operation==WorkbenchOperation.DepositOne?1:int.MaxValue))return "InvalidItem";
+                if(!FitsItem(destination))return "TooLarge";
+                Item prior=vault.Items[c.Slot];vault.Items[c.Slot]=destination;
+                if(!Fits(vault)){vault.Items[c.Slot]=prior;return "TooLarge";}
+                player.inventory[c.InventorySlot]=deposited;SyncInventory(player,c.InventorySlot);return "Success";
+            case WorkbenchOperation.Withdraw:case WorkbenchOperation.WithdrawOne:
+                if (c.Workbench is not (RelicWorkbench.Hermes or RelicWorkbench.Arsenal) || c.Slot >= vault.Items.Length || vault.Items[c.Slot].IsAir || source == null || (source.IsAir?c.ExpectedType!=0||c.ExpectedStack!=0:!Matches(source,c))) return "InvalidItem";
+                Item withdrawn=vault.Items[c.Slot].Clone();Item receiving=source.Clone();
+                if(!MoveStack(withdrawn,ref receiving,c.Operation==WorkbenchOperation.WithdrawOne?1:int.MaxValue))return "InvalidItem";
+                if(!FitsItem(receiving))return "TooLarge";
+                player.inventory[c.InventorySlot]=receiving;vault.Items[c.Slot]=withdrawn;
+                if(withdrawn.IsAir)for(int i=0;i<5;i++)if(record.Blades[i]==c.Slot)record.Blades[i]=-1;
+                SyncInventory(player,c.InventorySlot);return "Success";
+            case WorkbenchOperation.SortStorage:
+                if(c.Workbench is not (RelicWorkbench.Hermes or RelicWorkbench.Arsenal))return "Denied";
+                int count=StorageCapacity(player,c.Workbench);
+                var ordered=Enumerable.Range(0,count).OrderBy(i=>vault.Items[i].IsAir).ThenBy(i=>vault.Items[i].Name,StringComparer.CurrentCulture).ToArray();
+                var sorted=ordered.Select(i=>vault.Items[i]).ToArray();var toggles=ordered.Select(i=>vault.Selected[i]).ToArray();
+                for(int i=0;i<count;i++){vault.Items[i]=sorted[i];vault.Selected[i]=toggles[i];}
+                for(int i=0;i<5;i++)if(record.Blades[i]>=0&&record.Blades[i]<count)record.Blades[i]=Array.IndexOf(ordered,record.Blades[i]);
+                return "Success";
+            case WorkbenchOperation.AssignBlade:
+                if(c.Workbench!=RelicWorkbench.Arsenal||c.Slot>=5||!BladesUnlocked(player))return "LevelRequired";
+                int blade=c.Option-1;
+                if(blade>=StorageCapacity(player,c.Workbench)||blade>=0&&(record.Items[blade].IsAir||!record.Items[blade].DamageType.CountsAsClass(DamageClass.Melee)||record.Items[blade].consumable))return "InvalidItem";
+                if(blade>=0)for(int i=0;i<5;i++)if(record.Blades[i]==blade)record.Blades[i]=-1;
+                record.Blades[c.Slot]=blade;return "Success";
+            case WorkbenchOperation.ConfigureBlades:
+                if(c.Workbench!=RelicWorkbench.Arsenal||c.Option>2)return "Denied";
+                record.BladeMode=c.Option;return "Success";
             case WorkbenchOperation.ToggleWeapon:
                 if (c.Workbench != RelicWorkbench.Arsenal || c.Slot >= vault.Selected.Length) return "Denied";
                 vault.Selected[c.Slot] = !vault.Selected[c.Slot]; return "Success";
@@ -190,14 +220,19 @@ public sealed class RelicWorkbenchSystem : ModSystem
                 inscription.Level++; SyncInventory(player, c.InventorySlot); return "Success";
             case WorkbenchOperation.Assimilate:
                 if (c.Workbench is not (RelicWorkbench.Armor or RelicWorkbench.Weapon) || source == null || source.IsAir || !Matches(source, c) ||
-                    source.ModItem is Content.CatalogRelic || (c.Workbench == RelicWorkbench.Armor ? source.defense <= 0 || (source.headSlot < 0 && source.bodySlot < 0 && source.legSlot < 0) : source.damage <= 0 || source.consumable)) return "InvalidItem";
+                    source.ModItem is RelicAccessory || (c.Workbench == RelicWorkbench.Armor ? source.defense <= 0 || (source.headSlot < 0 && source.bodySlot < 0 && source.legSlot < 0) : source.damage <= 0 || source.consumable)) return "InvalidItem";
+                Item living=c.LivingIdentity==Guid.Empty?null:player.GetModPlayer<RelicTrainingPlayer>().Find(c.LivingIdentity);
+                if(c.LivingIdentity!=Guid.Empty&&(living==null||!Content.RelicTrainingItem.TryId(living,out var livingId)||!FusionCatalog.Grants(livingId,Required(c.Workbench))))return "InvalidItem";
                 var traits = c.Workbench == RelicWorkbench.Armor ? record.ArmorTraits : record.WeaponTraits;
                 if (traits.Count >= 128) return "Maximum";
                 if (traits.Any(t => ItemIO.Load(t.GetCompound("item")).type == source.type)) return "AlreadyKnown";
                 traits.Add(new TagCompound { ["item"] = ItemIO.Save(source), ["defense"] = source.defense,
                     ["damage"] = source.damage, ["crit"] = source.crit, ["speed"] = source.useTime, ["shoot"] = source.shoot });
                 if (!Fits(record)) { traits.RemoveAt(traits.Count - 1); return "TooLarge"; }
-                source.TurnToAir(); SyncInventory(player, c.InventorySlot); return "Success";
+                int reward=Math.Clamp(1+source.damage/10+source.defense,1,100);
+                source.stack--;if(source.stack<=0)source.TurnToAir();
+                if(living!=null){living.GetGlobalItem<Content.RelicTrainingItem>().Award(living,reward);RelicTrainingLedger.Remember(living,true);RelicTrainingSystem.Sync(player,living);}
+                SyncInventory(player, c.InventorySlot); return "Success";
             case WorkbenchOperation.ToggleTrait:
                 if (c.Workbench is not (RelicWorkbench.Armor or RelicWorkbench.Weapon)) return "Denied";
                 var list = c.Workbench == RelicWorkbench.Armor ? record.ArmorTraits : record.WeaponTraits;
@@ -220,6 +255,18 @@ public sealed class RelicWorkbenchSystem : ModSystem
             default: return "Denied";
         }
     }
+    public static bool BladesUnlocked(Player player)=>player.GetModPlayer<RelicTrainingPlayer>().Equipped.Any(item=>Content.RelicTrainingItem.TryId(item,out var id)&&
+        FusionCatalog.Grants(id,RelicId.GilgameshBelt)&&item.GetGlobalItem<Content.RelicTrainingItem>().StateFor(RelicId.GilgameshBelt).Level>=100);
+    private static bool MoveStack(Item source,ref Item destination,int limit)
+    {
+        if(source.IsAir)return false;
+        int count=Math.Min(source.stack,limit);
+        if(destination.IsAir){destination=ItemLoader.TransferWithLimit(source,count);if(source.stack<=0)source.TurnToAir();return !destination.IsAir;}
+        if(destination.type!=source.type||destination.stack>=destination.maxStack||!ItemLoader.CanStack(destination,source))return false;
+        ItemLoader.StackItems(destination,source,out int moved,false,Math.Min(count,destination.maxStack-destination.stack));
+        if(source.stack<=0)source.TurnToAir();return moved>0;
+    }
+    private static bool FitsItem(Item item){using var stream=new MemoryStream();TagIO.ToStream(ItemIO.Save(item),stream);return stream.Length<=48000;}
     private static bool Fits(RelicVault vault)
     { using var stream = new MemoryStream(); TagIO.ToStream(SaveVault(vault), stream); return stream.Length <= 1000000; }
     public static int ReforgeCost(Item item, Player player) => (int)Math.Clamp((long)(Math.Max(10000L, (long)item.value * 3) *

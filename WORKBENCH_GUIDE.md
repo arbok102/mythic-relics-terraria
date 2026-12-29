@@ -42,3 +42,21 @@ No multiplayer, a confirmação atualiza os espaços alterados do inventário e 
 Abrir outro menu fecha o anterior; espaços e efeitos mantêm ordem estável.
 
 Os limites de compatibilidade estão em [KNOWN_ISSUES.md](KNOWN_ISSUES.md).
+
+## Interfaces originais na versão 0.5.0
+
+P abre o diário de XP e melhorias; V ativa o poder manual escolhido. Os poderes automáticos
+continuam automáticos. [Consulte os controles e a adaptação](Documentation/original-ui-port.md).
+
+Hermes e Gilgamesh usam dez colunas e o inventário real: selecione os espaços e use os botões,
+Shift para transferir uma pilha ou botão direito para uma unidade. A busca e os filtros mantêm
+os itens e seus dados. Ordenar reorganiza o armazenamento e preserva vínculos de espadas.
+Gilgamesh mantém seus modos anteriores, além de cinco espadas orbitais desbloqueadas no
+nível 100. Selecione uma espada no armazenamento e clique num espaço lateral para vinculá-la;
+botão direito desfaz o vínculo. Os modos Real, Chuva e Clássico mudam trajetórias e alvos.
+
+Em Tsukumogami, clique no slot do item vivo para alternar exemplares. Selecione o doador no
+inventário e use Prévia. Somente CONFIRMAR consome um doador compatível após validação.
+O item vivo selecionado recebe XP. As memórias existentes continuam por personagem e mundo.
+O limite real é de três memórias simultâneas; armaduras respeitam cabeça, corpo e pernas.
+A escolha Divina/Demoníaca modifica apenas os detalhes cosméticos da mesma tela.

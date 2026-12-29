@@ -33,9 +33,18 @@ public static class FusionRecipes
     {
         if (output.ModItem is not CatalogRelic relic || !FusionCatalog.ById.TryGetValue(relic.Definition.Id, out var fusion)) return;
         int level = 0;
+        var training=output.GetGlobalItem<RelicTrainingItem>();
         foreach (Item item in consumed)
             if (item.stack > 0 && item.ModItem is Common.RelicAccessory && Enum.TryParse<RelicId>(item.ModItem.Name, out var source) && fusion.Components.Contains(source))
+                {
                 level = Math.Max(level, item.GetGlobalItem<MythicInscription>().Level);
+                var component=item.GetGlobalItem<RelicTrainingItem>();
+                training.ComponentIdentities[source]=component.Identity;
+                foreach(var pair in component.ComponentIdentities)training.ComponentIdentities[pair.Key]=pair.Value;
+                training.Components[source]=component.Training.Copy(TrainingCatalog.All[source]);
+                foreach(var pair in component.Components)training.Components[pair.Key]=pair.Value.Copy(TrainingCatalog.All[pair.Key]);
+                foreach(var pair in component.Cooldowns)training.Cooldowns[pair.Key]=Math.Max(training.Cooldowns.GetValueOrDefault(pair.Key),pair.Value);
+            }
         output.GetGlobalItem<MythicInscription>().Level = Math.Clamp(level, 0, 10);
     }
 }

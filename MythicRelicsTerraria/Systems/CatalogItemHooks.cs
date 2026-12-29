@@ -53,6 +53,7 @@ public sealed class CatalogTileHooks : GlobalTile
             if (distance < nearest) { nearest = distance; owner = player; }
         }
         if (owner == null) return;
+        if(owner.HeldItem.pick>0&&!RelicMiningSystem.Processing)owner.GetModPlayer<RelicTrainingPlayer>().Award(.2);
         var state = owner.GetModPlayer<ExpandedRelicPlayer>();
         RelicMiningSystem.Schedule(owner, i, j, type);
         if (type == TileID.BloomingHerbs && state.Has(PassiveKind.CropHealing)) CatalogUtility.Heal(owner, (int)state.Value(PassiveKind.CropHealing));

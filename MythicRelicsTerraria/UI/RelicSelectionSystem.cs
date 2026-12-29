@@ -40,7 +40,7 @@ public sealed class RelicSelectionSystem : ModSystem
 
 internal sealed class RelicSelection : UIState
 {
-    private readonly UIPanel panel = new() { HAlign = .5f, VAlign = .5f };
+    private readonly RelicPanel panel = new("frame") { HAlign = .5f, VAlign = .5f };
     private RelicId relic;
     private int nextRefresh;
     private UIScrollbar scrollbar;
@@ -66,12 +66,12 @@ internal sealed class RelicSelection : UIState
         if (relic == RelicId.LokiCrown)
         {
             var list = new UIList { ListPadding = 3, ManualSortMethod = _ => { } }; list.Top.Set(55, 0); list.Width.Set(475, 0); list.Height.Set(210, 0); panel.Append(list);
-            var bar = new UIScrollbar(); scrollbar = bar; bar.Left.Set(480, 0); bar.Top.Set(55, 0); bar.Height.Set(210, 0); panel.Append(bar); list.SetScrollbar(bar); bar.ViewPosition = scroll;
+            var bar = new RelicScrollbar(); scrollbar = bar; bar.Left.Set(480, 0); bar.Top.Set(55, 0); bar.Height.Set(210, 0); panel.Append(bar); list.SetScrollbar(bar); bar.ViewPosition = scroll;
             var types = state.Captured.Append(NPCID.Bunny).Where(RelicInteractionSystem.ValidMorph).Distinct().OrderBy(Lang.GetNPCNameValue);
             foreach (int type in types)
             {
                 int selected = type;
-                var button = new UITextPanel<string>(Lang.GetNPCNameValue(type) + (state.MorphType == type ? " [x]" : ""), .75f);
+                var button = new RelicButton(Lang.GetNPCNameValue(type) + (state.MorphType == type ? " [x]" : ""), .75f);
                 button.Width.Set(0, 1); button.Height.Set(32, 0); button.OnLeftClick += (_, _) => RelicInteractionSystem.Request(RelicInteraction.SelectMorph, selected); list.Add(button);
             }
             var note = new UIText(Text("MorphNote"), .75f); note.Top.Set(280, 0); panel.Append(note);
@@ -86,12 +86,12 @@ internal sealed class RelicSelection : UIState
                 Add(Text("AcceptBond") + " " + Main.player[from].name, 0, 75, 500, () => RelicInteractionSystem.Request(RelicInteraction.Accept, from));
             }
             var list = new UIList { ListPadding = 3, ManualSortMethod = _ => { } }; list.Top.Set(120, 0); list.Width.Set(475, 0); list.Height.Set(150, 0); panel.Append(list);
-            var bar = new UIScrollbar(); scrollbar = bar; bar.Left.Set(480, 0); bar.Top.Set(120, 0); bar.Height.Set(150, 0); panel.Append(bar); list.SetScrollbar(bar); bar.ViewPosition = scroll;
+            var bar = new RelicScrollbar(); scrollbar = bar; bar.Left.Set(480, 0); bar.Top.Set(120, 0); bar.Height.Set(150, 0); panel.Append(bar); list.SetScrollbar(bar); bar.ViewPosition = scroll;
             foreach (Player player in Main.ActivePlayers)
             {
                 if (player.whoAmI == Main.myPlayer) continue;
                 int target = player.whoAmI;
-                var button = new UITextPanel<string>(Text("OfferBond") + " " + player.name, .75f); button.Width.Set(0, 1); button.Height.Set(32, 0);
+                var button = new RelicButton(Text("OfferBond") + " " + player.name, .75f); button.Width.Set(0, 1); button.Height.Set(32, 0);
                 button.OnLeftClick += (_, _) => RelicInteractionSystem.Request(RelicInteraction.Offer, target); list.Add(button);
             }
             Add(Text("CancelBond"), 0, 290, 500, () => RelicInteractionSystem.Request(RelicInteraction.Cancel));
@@ -99,7 +99,7 @@ internal sealed class RelicSelection : UIState
     }
     private void Add(string text, int x, int y, int width, Action action)
     {
-        var button = new UITextPanel<string>(text, .75f); button.Left.Set(x, 0); button.Top.Set(y, 0);
+        var button = new RelicButton(text, .75f); button.Left.Set(x, 0); button.Top.Set(y, 0);
         button.Width.Set(width, 0); button.Height.Set(32, 0); button.OnLeftClick += (_, _) => action(); panel.Append(button);
     }
 }

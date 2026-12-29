@@ -8,7 +8,7 @@ using Terraria.UI;
 
 namespace MythicRelicsTerraria.UI;
 
-internal sealed class SearchInput : UIPanel
+internal sealed class SearchInput : RelicPanel
 {
     public string Value { get; private set; } = "";
     private bool focused;

@@ -6,9 +6,10 @@ from check_playtest import AREA, request, result, send, read, check, checks, pla
 
 def main():
     deadline=time.monotonic()+240
+    started=read(AREA/'processes.json')['solo']['started']
     while time.monotonic()<deadline:
         state=read(AREA/'solo/heartbeat.json')
-        if state and state['mode']==0 and state['rendered']>0 and state['players']:break
+        if state and (AREA/'solo/heartbeat.json').stat().st_mtime>=started and time.time()-(AREA/'solo/heartbeat.json').stat().st_mtime<10 and state['mode']==0 and state['rendered']>0 and state['players']:break
         time.sleep(1)
     else:raise TimeoutError('Single-player client did not enter the disposable world')
     check(state['mode']==0 and state['rendered']>0,'solo:real_graphical_single_player')
@@ -18,7 +19,7 @@ def main():
     (AREA/'solo-batch.json').write_text(json.dumps(saved,indent=2),encoding='utf-8')
     check(len(saved['checks'])==384,'solo:all_128_equipment_and_textures')
     check(any(target['hits']>0 for target in saved['state']['targets']),'solo:native_combat_hits',saved['state']['targets'])
-    interfaces=['Effects','HermesBoots','BrokkBracelet','FlamingGoldenEyes','SeshatSeal','TartarusSeed','GilgameshBelt','LokiCrown','DioscuriBond','TsukumogamiArmor','TsukumogamiSword','CreationAuthority']
+    interfaces=['Journal','Effects','HermesBoots','BrokkBracelet','FlamingGoldenEyes','SeshatSeal','TartarusSeed','GilgameshBelt','LokiCrown','DioscuriBond','TsukumogamiArmor','TsukumogamiSword','CreationAuthority']
     for relic in interfaces:
         request('solo',op='close')
         state=request('solo',op='ui',relic=relic,capture='ui-'+relic)

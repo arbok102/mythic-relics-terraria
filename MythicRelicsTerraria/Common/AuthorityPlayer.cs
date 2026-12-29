@@ -83,7 +83,7 @@ public sealed class AuthorityPlayer : ModPlayer
         foreach (var fusion in FusionCatalog.All)
         {
             if (!Active(fusion.Id)) continue;
-            var rule = Rule(fusion.Id); if (rule.Kind != PassiveKind.AuthoritySynergy) continue;
+            var rule = Player.GetModPlayer<RelicTrainingPlayer>().Adjust(Rule(fusion.Id)); if (rule.Kind != PassiveKind.AuthoritySynergy) continue;
             if (State.OwnerReady && Main.GameUpdateCount % 60 == 0)
             {
                 int sigils = fusion.Id == RelicId.MagicAuthority ? 3 : fusion.Id is RelicId.SolarAuthority or RelicId.LunarAuthority or RelicId.TempestAuthority or
@@ -160,18 +160,18 @@ public sealed class AuthorityPlayer : ModPlayer
         if (Active(RelicId.WarAuthority))
         {
             warHits = Math.Min(6, warHits + 1);
-            var rule = Rule(RelicId.WarAuthority);
+            var rule = Player.GetModPlayer<RelicTrainingPlayer>().Adjust(Rule(RelicId.WarAuthority));
             if (warHits >= 6 && State.Timers.TryStart(rule.Id, rule.Interval)) { warHits = 0; DivineStrike.Fire(Player, rule, target, 3, origin: target.Center); }
         }
         if (Active(RelicId.IllusionAuthority))
         {
-            var rule = Rule(RelicId.IllusionAuthority);
+            var rule = Player.GetModPlayer<RelicTrainingPlayer>().Adjust(Rule(RelicId.IllusionAuthority));
             if (State.Timers.TryStart(rule.Id, rule.Interval))
             { AuthoritySigil.Ensure(Player, rule, 3, 180); for (int i = 0; i < 3; i++) State.EchoHeld(rule, target, OrbPosition(i), .3f); }
         }
         if (Active(RelicId.DestructionAuthority) && Player.velocity.Y == 0)
         {
-            var rule = Rule(RelicId.DestructionAuthority);
+            var rule = Player.GetModPlayer<RelicTrainingPlayer>().Adjust(Rule(RelicId.DestructionAuthority));
             if (State.Timers.TryStart(rule.Id, rule.Interval))
             { DivineStrike.Fire(Player, rule, target, 5, origin: target.Bottom, variant: 1); DivineStrike.Fire(Player, rule, target, 3, variant: 2); }
         }

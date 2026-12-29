@@ -4,9 +4,9 @@ using System.Collections.Generic;
 namespace MythicRelicsTerraria.Core;
 
 public enum RelicWorkbench : byte { Hermes, Arsenal, Forge, Seshat, Armor, Weapon, Legion, Mining }
-public enum WorkbenchOperation : byte { Open, Deposit, Withdraw, Reforge, Upgrade, Assimilate, ToggleTrait, SelectCreature, ConfigureMining, ConfigureArsenal, ToggleWeapon }
+public enum WorkbenchOperation : byte { Open, Deposit, Withdraw, Reforge, Upgrade, Assimilate, ToggleTrait, SelectCreature, ConfigureMining, ConfigureArsenal, ToggleWeapon, DepositOne, WithdrawOne, SortStorage, AssignBlade, ConfigureBlades }
 public readonly record struct WorkbenchCommand(RelicWorkbench Workbench, WorkbenchOperation Operation,
-    int Revision, int InventorySlot, int Slot, int Option, int ExpectedType, int ExpectedPrefix, int ExpectedStack, ulong Stamp = 0);
+    int Revision, int InventorySlot, int Slot, int Option, int ExpectedType, int ExpectedPrefix, int ExpectedStack, ulong Stamp = 0, Guid LivingIdentity=default);
 
 public static class WorkbenchRules
 {

@@ -1,11 +1,12 @@
 # Mythic Relics — Terraria Edition
 
-Mod de acessórios passivos para tModLoader 2026.10 / .NET 8, em desenvolvimento.
-**Versão 0.4.1: 128 relíquias, 298 efeitos configuráveis e 10 interfaces exclusivas.**
+Mod de relíquias para tModLoader 2026.10 / .NET 8, em desenvolvimento.
+**Versão 0.5.0: 128 relíquias, diário de progressão e interfaces com os componentes visuais originais.**
 
-Corrigidos o inventário do dono após transações multiplayer, menus sobrepostos e listas fora
-de ordem. As 128 relíquias, interfaces e 18 fusões foram exercitadas em clientes gráficos reais,
-no modo solo e com dois clientes conectados a um servidor local.
+O diário mostra XP, níveis, pontos, melhorias individuais, pesquisa, poderes ativos e sinergias.
+P abre o diário; V usa o poder selecionado. Hermes e Gilgamesh têm grades de dez colunas,
+busca, filtros, organização e transferências com empilhamento. Tsukumogami separa prévia e
+confirmação da absorção. Os modos e dados anteriores foram preservados.
 
 Os 128 itens usam as artes fornecidas na folha numerada 001–128. Os números aparecem no menu
 e nos tooltips. As 18 Autoridades Divinas herdam os poderes e interfaces de seus componentes,
@@ -18,8 +19,8 @@ as [fusões das Autoridades](FUSION_CATALOG.md): componentes, 10 Barras de Lumin
 lunares no Ancient Manipulator, em um mundo pós-Moon Lord.
 
 As relíquias funcionam em slots nativos de acessórios. Abra o inventário e clique em **Relíquias**
-para pesquisar efeitos e ativá-los individualmente. Configurações do servidor têm prioridade.
-Não existem teclas para ativar poderes.
+para abrir o diário. A aba Detalhes permite configurar efeitos e escolher o poder manual.
+Configurações do servidor têm prioridade. As teclas P e V podem ser alteradas nos controles.
 
 Use o **botão direito** nos itens Hermes, Brokk, Olhos Dourados, Seshat, Tártaro, Gilgamesh,
 Loki, Dióscuros e nas duas relíquias Tsukumogami para configurar seus sistemas.
@@ -55,7 +56,8 @@ O relatório em [TESTING.md](TESTING.md) separa os checks de API dos cenários e
 
 - [Catálogo das relíquias](RELIC_CATALOG.md) e [comportamento dos efeitos](ABILITY_CATALOG.md).
 - [Receitas](RECIPES.md), [fusões](FUSION_CATALOG.md) e [progressão da Centelha](PROGRESSION.md).
+- [Adaptação das interfaces e XP](Documentation/original-ui-port.md).
 - [Testes](TESTING.md), [mudanças](CHANGELOG.md) e [compatibilidade](COMPATIBILITY.md).
 
 Os ícones das relíquias são as artes fornecidas pelo usuário. Outros visuais usam referências
-vanilla pela API do tModLoader. Nenhum asset de outro mod é distribuído.
+vanilla pela API do tModLoader. As interfaces reutilizam componentes originais do Mythic Relics. Não são distribuídos recursos de mods de terceiros.

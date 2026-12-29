@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.5.0 — identidade original e progressão por item
+
+- Reutilizados 22 componentes originais de interface, com molduras escaláveis, botões, ícones, seleções e barras violetas. Artes aprovadas e arcos preservados.
+- Diário com XP, nível 1–100, pontos por ramo, prévia real, redistribuição, investimento automático, pesquisa e evolução com XP de prática.
+- Metadados originais de 86 perfis, mais adaptadores dos efeitos exclusivos do Terraria. Limites de ramo e desbloqueios específicos.
+- Teclas configuráveis P/V; seleção dos poderes herdados e preservação dos ataques automáticos.
+- Treinamento por item salvo, clonado e transmitido; servidor guarda estados aceitos, bloqueia repetições e preserva progressão e recargas nas fusões.
+- Grades de dez colunas, busca/filtros, organização, empilhamento e transferência de uma unidade ou pilha. Cinco vínculos de espadas orbitais no nível 100 e modos Real/Chuva/Clássico.
+- Tsukumogami com prévia sem consumo, confirmação validada, memórias reais, nível, forma e visuais cosméticos Divino/Demoníaco.
+- XP e pesquisa sincronizados já na entrada/reconexão, após identificar o personagem; bloqueado o envio de estado anterior ao handshake.
+- Protocolo v6; atualizar clientes e servidor juntos.
+
 ## 0.4.1 — correções verificadas em clientes gráficos
 
 - Corrigido o inventário do próprio jogador após depósito, retirada, reforja, inscrição e assimilação no multiplayer. A resposta aplica os espaços alterados e seus dados antes de liberar a interface.

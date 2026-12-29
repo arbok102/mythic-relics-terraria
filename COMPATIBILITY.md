@@ -4,7 +4,7 @@ O mod compila contra os assemblies da instalação indicada em `TMLPath`, com TM
 net8.0 e C# 12. O repositório upstream pode estar adiante da instalação.
 Os projetos e scripts aceitam o caminho pela variável de ambiente. Não há dependências de mods de conteúdo.
 
-Na versão 0.4.1, são 128 itens e o protocolo de rede é v5: atualize clientes e servidor juntos.
+Na versão 0.5.0, são 128 itens e o protocolo de rede é v6: atualize clientes e servidor juntos.
 Os IDs das 109 relíquias e dos 279 efeitos anteriores foram preservados. As Autoridades usam os
 mesmos efeitos, recargas e configurações dos componentes, sem empilhá-los duas vezes. Bloquear
 uma Autoridade no servidor remove seus efeitos herdados, mantendo componentes permitidos que

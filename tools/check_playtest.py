@@ -63,7 +63,7 @@ def main():
         check(any(t['hits']>0 for t in saved['state']['targets']),role+':native_attacks_hit_target',saved['state']['targets'])
     server = request('server', op='snapshot')
     check(all(p['equipped'] == 'DivineSpark' for p in server['players']), 'server:equipment_packets_received')
-    interfaces = ['Effects','HermesBoots','BrokkBracelet','FlamingGoldenEyes','SeshatSeal','TartarusSeed',
+    interfaces = ['Journal','Effects','HermesBoots','BrokkBracelet','FlamingGoldenEyes','SeshatSeal','TartarusSeed',
         'GilgameshBelt','LokiCrown','DioscuriBond','TsukumogamiArmor','TsukumogamiSword','CreationAuthority']
     for relic in interfaces:
         request('client-a', op='close')
@@ -76,9 +76,7 @@ def main():
                 x,y,width,height=dims
                 check(x >= 0 and y >= 0 and x+width <= state['viewport']['width']+1 and y+height <= state['viewport']['height']+1, 'ui:bounds_' + relic, dims)
         if relic in {'HermesBoots','GilgameshBelt'}:
-            rows=visible[0]['rows'][1]
-            numbers=[int(re.search(r'(\d+):',row).group(1)) for row in rows]
-            check(numbers==list(range(1,len(numbers)+1)),'ui:numeric_slot_order_'+relic,numbers)
+            check(visible[0]['slots']>=70,'ui:terraria_grid_'+relic,visible[0]['slots'])
     request('client-a', op='close')
     request('client-a', op='ui', relic='HermesBoots', capture='ui-before-switch')
     switched = request('client-a', op='ui', relic='LokiCrown', capture='ui-switch')

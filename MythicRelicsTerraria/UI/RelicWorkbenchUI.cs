@@ -3,6 +3,9 @@ using System.Collections.Generic;
 using System.Linq;
 using Microsoft.Xna.Framework;
 using MythicRelicsTerraria.Core;
+using MythicRelicsTerraria.Common;
+using MythicRelicsTerraria.Content;
+using Microsoft.Xna.Framework.Input;
 using MythicRelicsTerraria.Systems;
 using Terraria;
 using Terraria.GameContent.UI.Elements;
@@ -41,10 +44,14 @@ public sealed class RelicWorkbenchUI : ModSystem
 
 internal sealed class WorkbenchMenu : UIState
 {
-    private readonly UIPanel panel = new() { HAlign = .5f, VAlign = .5f };
+    private readonly RelicPanel panel = new("frame") { HAlign = .5f, VAlign = .5f };
     private RelicWorkbench kind;
     private int selectedInventory = -1, selectedVault, selectedOption, revision = -1;
-    private bool confirm, busy;
+    private bool confirm, busy, storageDirty, divineSkin;
+    private SearchInput storageSearch;
+    private int filter;
+    private ulong previewStamp;
+    private Guid selectedLiving;
     private ulong timeout;
     private string status = "Ready";
     private static string T(string key) => Language.GetTextValue("Mods.MythicRelicsTerraria.UI.Workbench." + key);
@@ -53,17 +60,18 @@ internal sealed class WorkbenchMenu : UIState
     public void Open(RelicWorkbench value)
     {
         kind = value; selectedInventory = -1; selectedVault = selectedOption = 0; confirm = busy = false;
+        divineSkin=kind==RelicWorkbench.Armor;storageSearch=new SearchInput(()=>storageDirty=true);filter=0;
         Main.playerInventory = Visible = true; status = "Ready"; RemoveAllChildren(); Append(panel); Refresh();
         Send(WorkbenchOperation.Open);
     }
-    public void Close() { Visible = false; RemoveAllChildren(); }
+    public void Close() { storageSearch?.Blur();Visible = false; RemoveAllChildren(); }
     public void Result(string value) { busy = false; status = value; if (Visible) Refresh(); }
     public override void Update(GameTime gameTime)
     {
         base.Update(gameTime);
         if (panel.IsMouseHovering) Main.LocalPlayer.mouseInterface = true;
         if (busy && Main.GameUpdateCount > timeout) { busy = false; status = "Retry"; Refresh(); }
-        if (revision != Vault.Revision) Refresh();
+        if (revision != Vault.Revision||storageDirty){storageDirty=false;Refresh();}
     }
     private void Send(WorkbenchOperation operation, int slot = -1, int option = -1)
     {
@@ -71,12 +79,14 @@ internal sealed class WorkbenchMenu : UIState
         Item item = selectedInventory >= 0 ? Main.LocalPlayer.inventory[selectedInventory] : new();
         busy = true; timeout = Main.GameUpdateCount + 180;
         RelicWorkbenchNetwork.Request(new(kind, operation, Vault.Revision, selectedInventory,
-            slot < 0 ? selectedVault : slot, option < 0 ? selectedOption : option, item.type, item.prefix, item.stack, RelicWorkbenchSystem.Fingerprint(item)));
+            slot < 0 ? selectedVault : slot, option < 0 ? selectedOption : option, item.type, item.prefix, item.stack, RelicWorkbenchSystem.Fingerprint(item),kind is RelicWorkbench.Armor or RelicWorkbench.Weapon?selectedLiving:Guid.Empty));
     }
     private void Refresh()
     {
         if (selectedInventory >= 0 && Main.LocalPlayer.inventory[selectedInventory].IsAir && kind is not (RelicWorkbench.Hermes or RelicWorkbench.Arsenal)) selectedInventory = -1;
-        revision = Vault.Revision; panel.RemoveAllChildren();
+        revision = Vault.Revision; panel.RemoveAllChildren();panel.EyeTint=null;
+        if(kind is RelicWorkbench.Hermes or RelicWorkbench.Arsenal){Storage();return;}
+        if(kind is RelicWorkbench.Armor or RelicWorkbench.Weapon){Living();return;}
         float width = Math.Max(480, Math.Min(860, Main.screenWidth / Main.UIScale - 30));
         float height = Math.Max(380, Math.Min(610, Main.screenHeight / Main.UIScale - 30));
         panel.Width.Set(width, 0); panel.Height.Set(height, 0);
@@ -166,24 +176,132 @@ internal sealed class WorkbenchMenu : UIState
                 Row(right, T("MiningNote"), () => { }); break;
         }
     }
+    private void Storage()
+    {
+        int count=RelicWorkbenchSystem.VisibleStorageSlots(Main.LocalPlayer,kind),rows=(count+9)/10;
+        float height=Math.Min(610,Main.screenHeight/Main.UIScale-24),slot=Math.Clamp((height-260)/(rows+5),22,42);
+        float width=Math.Min(Main.screenWidth/Main.UIScale-24,slot*10+140),gridX=kind==RelicWorkbench.Arsenal?58:12;
+        panel.Width.Set(width,0);panel.Height.Set(height,0);
+        Label(T(kind.ToString()),gridX,0,.92f);Button("×",width-65,0,30,Close);
+        Label($"{Vault.Items.Take(RelicWorkbenchSystem.StorageCapacity(Main.LocalPlayer,kind)).Count(i=>i.IsAir)}/{RelicWorkbenchSystem.StorageCapacity(Main.LocalPlayer,kind)} "+T("SlotsAvailable"),gridX,27,.67f);
+        storageSearch.Left.Set(gridX,0);storageSearch.Top.Set(51,0);storageSearch.Width.Set(slot*10-82,0);storageSearch.Height.Set(29,0);panel.Append(storageSearch);
+        Button(T("Sort"),gridX+slot*10-78,51,74,()=>Send(WorkbenchOperation.SortStorage));
+        Button(T("Filter"+filter),gridX,84,slot*5-4,()=>{filter=(filter+1)%5;Refresh();});
+        Button(T("QuickTransfer"),gridX+slot*5,84,slot*5-4,()=>{status="TransferHelp";Refresh();});
+        bool Matches(Item item)=>item.IsAir||item.Name.Contains(storageSearch.Value,StringComparison.CurrentCultureIgnoreCase)&&filter switch
+        {1=>item.damage>0,2=>item.defense>0,3=>item.material,4=>item.consumable,_=>true};
+        for(int i=0;i<count;i++)
+        {
+            int index=i;var cell=new RelicItemSlot(()=>Vault.Items[index],one=>
+            {
+                if(busy)return;selectedVault=index;
+                if(one||Main.keyState.IsKeyDown(Keys.LeftShift)||Main.keyState.IsKeyDown(Keys.RightShift))Withdraw(index,one);else Refresh();
+            },(int)slot){Selected=selectedVault==i,Locked=!Matches(Vault.Items[i])};
+            cell.Left.Set(gridX+i%10*slot,0);cell.Top.Set(119+i/10*slot,0);panel.Append(cell);
+        }
+        float invY=130+rows*slot;Label(T("Inventory"),gridX,invY,.72f);
+        for(int i=0;i<50;i++)
+        {
+            int index=i;var cell=new RelicItemSlot(()=>Main.LocalPlayer.inventory[index],one=>
+            {
+                if(busy)return;selectedInventory=index;confirm=false;
+                if(one||Main.keyState.IsKeyDown(Keys.LeftShift)||Main.keyState.IsKeyDown(Keys.RightShift))Deposit(index,one);else Refresh();
+            },(int)slot){Selected=selectedInventory==i};
+            cell.Left.Set(gridX+i%10*slot,0);cell.Top.Set(invY+23+i/10*slot,0);panel.Append(cell);
+        }
+        Button(T("Deposit"),gridX,height-66,slot*3-4,()=>{if(selectedInventory>=0)Send(WorkbenchOperation.Deposit);});
+        Button(T("Withdraw"),gridX+slot*3,height-66,slot*3-4,()=>Withdraw(selectedVault,false));
+        if(kind==RelicWorkbench.Arsenal)
+        {
+            Button(T("Toggle"),gridX+slot*6,height-66,slot*4-4,()=>Send(WorkbenchOperation.ToggleWeapon));
+            Button(T("Mode")+": "+T("Mode"+Vault.ArsenalMode),gridX,height-99,slot*5-4,()=>Send(WorkbenchOperation.ConfigureArsenal,option:(Vault.ArsenalMode+1)%5));
+            Button(T("BladeMode"+Vault.BladeMode),gridX+slot*5,height-99,slot*5-4,()=>Send(WorkbenchOperation.ConfigureBlades,option:(Vault.BladeMode+1)%3));
+            bool unlocked=RelicWorkbenchSystem.BladesUnlocked(Main.LocalPlayer);
+            for(int i=0;i<5;i++)
+            {
+                int index=i;var blade=new RelicItemSlot(()=>Vault.Blades[index]>=0?Vault.Items[Vault.Blades[index]]:new Item(),right=>Send(WorkbenchOperation.AssignBlade,index,right?0:selectedVault+1),38){Locked=!unlocked};
+                blade.Left.Set(4,0);blade.Top.Set(122+i*40,0);blade.OnUpdate+=element=>{if(element.IsMouseHovering)Main.instance.MouseText(T(unlocked?"BladeHelp":"BladeLocked"));};panel.Append(blade);
+            }
+        }
+        Label(T(status),gridX,height-28,.65f);Recalculate();
+    }
+    private void Deposit(int inventory,bool one)
+    {
+        Item item=Main.LocalPlayer.inventory[inventory];if(item.IsAir)return;
+        int count=RelicWorkbenchSystem.StorageCapacity(Main.LocalPlayer,kind);
+        int slot=Enumerable.Range(0,count).FirstOrDefault(i=>!Vault.Items[i].IsAir&&Vault.Items[i].type==item.type&&Vault.Items[i].stack<Vault.Items[i].maxStack&&ItemLoader.CanStack(Vault.Items[i],item),-1);
+        if(slot<0)slot=Array.FindIndex(Vault.Items,0,count,i=>i.IsAir);
+        if(slot<0){status="Maximum";Refresh();return;}
+        selectedInventory=inventory;selectedVault=slot;Send(one?WorkbenchOperation.DepositOne:WorkbenchOperation.Deposit);
+    }
+    private void Withdraw(int vault,bool one)
+    {
+        Item item=Vault.Items[vault];if(item.IsAir)return;
+        int slot=Enumerable.Range(0,50).FirstOrDefault(i=>!Main.LocalPlayer.inventory[i].IsAir&&Main.LocalPlayer.inventory[i].type==item.type&&Main.LocalPlayer.inventory[i].stack<Main.LocalPlayer.inventory[i].maxStack&&ItemLoader.CanStack(Main.LocalPlayer.inventory[i],item),-1);
+        if(slot<0)slot=Array.FindIndex(Main.LocalPlayer.inventory,0,50,i=>i.IsAir);
+        if(slot<0){status="Maximum";Refresh();return;}
+        selectedInventory=slot;selectedVault=vault;Send(one?WorkbenchOperation.WithdrawOne:WorkbenchOperation.Withdraw);
+    }
+    private void Living()
+    {
+        float width=Math.Min(760,Main.screenWidth/Main.UIScale-24),height=Math.Min(610,Main.screenHeight/Main.UIScale-24);
+        panel.Width.Set(width,0);panel.Height.Set(height,0);
+        panel.EyeTint=divineSkin?new Color(255,239,186):new Color(190,52,71);
+        Button(T(divineSkin?"DivineSkin":"DemonicSkin"),width-260,0,180,()=>{divineSkin=!divineSkin;Refresh();});
+        var candidates=Main.LocalPlayer.GetModPlayer<RelicTrainingPlayer>().AccessibleItems().Where(item=>RelicTrainingItem.TryId(item,out var id)&&FusionCatalog.Grants(id,RelicWorkbenchSystem.Required(kind))).ToArray();
+        var living=candidates.FirstOrDefault(item=>item.GetGlobalItem<RelicTrainingItem>().Identity==selectedLiving)??candidates.FirstOrDefault();
+        selectedLiving=living?.GetGlobalItem<RelicTrainingItem>().Identity??Guid.Empty;
+        RelicId source=RelicWorkbenchSystem.Required(kind);var state=living?.GetGlobalItem<RelicTrainingItem>().StateFor(source)??new RelicTrainingState();
+        var traits=kind==RelicWorkbench.Armor?Vault.ArmorTraits:Vault.WeaponTraits;var active=kind==RelicWorkbench.Armor?Vault.ActiveArmor:Vault.ActiveWeapons;
+        Label(T(kind.ToString()),0,0,.95f);Button("×",width-64,0,30,Close);
+        var self=new RelicItemSlot(()=>living??new Item(),_=>{if(candidates.Length<2)return;selectedLiving=candidates[(Array.IndexOf(candidates,living)+1)%candidates.Length].GetGlobalItem<RelicTrainingItem>().Identity;confirm=false;Refresh();});self.Left.Set(4,0);self.Top.Set(39,0);panel.Append(self);
+        var donor=new RelicItemSlot(()=>selectedInventory>=0?Main.LocalPlayer.inventory[selectedInventory]:new Item());donor.Left.Set(70,0);donor.Top.Set(39,0);panel.Append(donor);
+        Button(T("Preview"),130,43,(width-170)/2-8,()=>
+        {if(selectedInventory<0||Main.LocalPlayer.inventory[selectedInventory].IsAir)return;
+            Item donor=Main.LocalPlayer.inventory[selectedInventory];
+            if(donor.ModItem is RelicAccessory||(kind==RelicWorkbench.Armor?donor.defense<=0||(donor.headSlot<0&&donor.bodySlot<0&&donor.legSlot<0):donor.damage<=0||donor.consumable)){confirm=false;status="InvalidItem";Refresh();return;}
+            if(traits.Any(trait=>ItemIO.Load(trait.GetCompound("item")).type==donor.type)){confirm=false;status="AlreadyKnown";Refresh();return;}
+            previewStamp=RelicWorkbenchSystem.Fingerprint(Main.LocalPlayer.inventory[selectedInventory]);confirm=true;Refresh();});
+        var devour=new RelicButton(T("ConfirmDestroy"),.7f){Enabled=confirm&&selectedInventory>=0&&previewStamp==RelicWorkbenchSystem.Fingerprint(Main.LocalPlayer.inventory[selectedInventory])};
+        devour.Left.Set(130+(width-170)/2,0);devour.Top.Set(43,0);devour.Width.Set((width-170)/2-8,0);devour.Height.Set(30,0);
+        devour.OnLeftClick+=(_,_)=>{if(!confirm||selectedInventory<0||previewStamp!=RelicWorkbenchSystem.Fingerprint(Main.LocalPlayer.inventory[selectedInventory])){confirm=false;Refresh();return;}confirm=false;Send(WorkbenchOperation.Assimilate);};panel.Append(devour);
+        var list=List(4,92,width-40,height-421);
+        if(confirm&&selectedInventory>=0)
+        {
+            Item item=Main.LocalPlayer.inventory[selectedInventory];
+            list.Add(new RelicParagraph(T("PreviewStats")+" "+item.Name+$"\n{T("Defense")}: {item.defense} · {T("Damage")}: {item.damage} · {T("Critical")}: {item.crit}\n{T("AssimilateNote")}",width-84,.7f,RelicTheme.Gold));
+        }
+        for(int i=0;i<traits.Count;i++)
+        {int index=i;Item item=ItemIO.Load(traits[i].GetCompound("item"));Row(list,(active.Contains(i)?"✓ ":"○ ")+item.Name,()=>Send(WorkbenchOperation.ToggleTrait,index));}
+        if(traits.Count==0)list.Add(new RelicParagraph(T("NoTraits"),width-84));
+        float infoY=height-310;
+        Label(RelicJournal.T("Level",state.Level,state.Available)+$" · {T("Active")}: {active.Count}/3",8,infoY,.72f);
+        Label(T("Form")+": "+T("Form"+(state.Level>=100?3:state.Level>=50?2:state.Level>=25?1:0)),8,infoY+23,.72f);
+        var bar=new RelicExperienceBar(()=>state);bar.Left.Set(4,0);bar.Top.Set(infoY+48,0);bar.Width.Set(width-40,0);panel.Append(bar);
+        float slot=Math.Min(39,(width-40)/10);
+        for(int i=0;i<50;i++)
+        {int index=i;var cell=new RelicItemSlot(()=>Main.LocalPlayer.inventory[index],_=>{selectedInventory=index;confirm=false;Refresh();},(int)slot){Selected=selectedInventory==i};cell.Left.Set(4+i%10*slot,0);cell.Top.Set(infoY+79+i/10*slot,0);panel.Append(cell);}
+        Label(T(status),width-240,height-28,.64f);
+        Label(RelicJournal.T("Experience",state.Experience.ToString("0.0"),RelicTrainingState.Threshold(Math.Min(100,state.Level+1)).ToString("0.0")),width*.5f,infoY+23,.64f);Recalculate();
+    }
     private void Mining(int? width = null, int? height = null, bool? area = null, bool? veins = null, int? limit = null)
         => Send(WorkbenchOperation.ConfigureMining, (limit ?? Vault.VeinLimit) / 4,
             (width ?? Vault.MiningWidth) | ((height ?? Vault.MiningHeight) << 4) | ((veins ?? Vault.Veins) ? 256 : 0) | ((area ?? Vault.AreaMining) ? 512 : 0));
     private void Label(string text, float x, float y, float scale)
-    { var label = new UIText(text, scale); label.Left.Set(x, 0); label.Top.Set(y, 0); panel.Append(label); }
+    { var label = new UIText(text, scale){TextColor=y==0?RelicTheme.Gold:RelicTheme.Text}; label.Left.Set(x, 0); label.Top.Set(y, 0); panel.Append(label); }
     private void Button(string text, float x, float y, float width, Action action)
     {
-        var button = new UITextPanel<string>(text, .7f); button.Left.Set(x, 0); button.Top.Set(y, 0);
+        var button = new RelicButton(text, .7f); button.Left.Set(x, 0); button.Top.Set(y, 0);
         button.Width.Set(width, 0); button.Height.Set(30, 0); button.OnLeftClick += (_, _) => { if (!busy) action(); }; panel.Append(button);
     }
     private UIList List(float x, float y, float width, float height)
     {
         var list = new UIList { ListPadding = 3, ManualSortMethod = _ => { } }; list.Left.Set(x, 0); list.Top.Set(y, 0); list.Width.Set(width - 18, 0); list.Height.Set(height, 0); panel.Append(list);
-        var bar = new UIScrollbar(); bar.Left.Set(x + width - 16, 0); bar.Top.Set(y, 0); bar.Height.Set(height, 0); bar.SetView(100, 1000); panel.Append(bar); list.SetScrollbar(bar); return list;
+        var bar = new RelicScrollbar(); bar.Left.Set(x + width - 16, 0); bar.Top.Set(y, 0); bar.Height.Set(height, 0); bar.SetView(100, 1000); panel.Append(bar); list.SetScrollbar(bar); return list;
     }
     private void Row(UIList list, string text, Action action)
     {
-        var row = new UITextPanel<string>(text, .65f); row.Width.Set(0, 1); row.Height.Set(34, 0);
+        var row = new RelicButton(text, .65f); row.Width.Set(0, 1); row.Height.Set(34, 0);
         row.OnLeftClick += (_, _) => { if (!busy) action(); }; list.Add(row);
     }
 }

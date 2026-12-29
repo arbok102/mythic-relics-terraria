@@ -22,3 +22,17 @@ No estágio 7, a Centelha **Ascendida** catalisa as Autoridades. Coloque-a no in
 A evolução usa marcos do mundo, não experiência pessoal. Os atributos só são aplicados quando a Centelha está equipada; usá-la como catalisador não concede seus atributos. Duas Centelhas equipadas não duplicam os poderes.
 
 A progressão e as receitas anteriores das 109 relíquias foram preservadas. Consulte [receitas](RECIPES.md), [fusões](FUSION_CATALOG.md) e [limites](KNOWN_ISSUES.md).
+
+## Treinamento das relíquias
+
+P abre o diário. Cada relíquia treinável guarda XP, pontos e ramos no próprio item. A curva
+original tem 100 níveis e 4.970 XP cumulativos. Derrotas, mineração, movimento e uso de poderes
+concedem prática; o orçamento de recompensa por item é de 250 XP por cinco segundos. O diário
+mostra o próximo custo, investimento automático e redistribuição gratuita. Evoluir cobra do
+banco de prática do personagem. Pesquisa registra compreensão após cinco práticas e dez XP.
+
+Pontos melhoram os adaptadores dos efeitos no Terraria; o avaliador usado na prévia também
+é usado durante o jogo. Funções binárias não se transformam em quantidades fracionadas:
+seu treinamento melhora o ganho de XP e a recarga dos poderes manuais. Ananta e a Centelha
+mantêm sua progressão por marcos, sem compra de níveis. As fusões conservam os estados de
+seus componentes. Veja [a adaptação completa](Documentation/original-ui-port.md).

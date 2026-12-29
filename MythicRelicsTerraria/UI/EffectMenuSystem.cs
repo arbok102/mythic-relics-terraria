@@ -13,6 +13,7 @@ public sealed class EffectMenuSystem : ModSystem
     private EffectMenu menu;
     private GameTime lastUpdate = new();
     public void Close() => menu?.Close();
+    public void Open() { Main.playerInventory=true;menu?.Show(); }
     public override void Load()
     {
         menu = new EffectMenu(); menu.Activate();

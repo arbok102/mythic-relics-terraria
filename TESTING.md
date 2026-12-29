@@ -1,4 +1,4 @@
-# Verificação da versão 0.4.1
+# Verificação da versão 0.5.0
 
 ```powershell
 python -m unittest discover -v
@@ -8,7 +8,7 @@ python tools/headless_check.py
 git diff --check
 ```
 
-A suíte local possui **44 testes**: 38 casos do núcleo C#, três verificações de artes,
+A suíte local possui **48 testes**: 42 casos do núcleo C#, três verificações de artes,
 compilação do mod, paridade das localizações e o teste original do scaffold. O núcleo testa recargas, barreiras, PvP, preferências,
 deduplicação, flags, timers, comandos de interface, fragmentos limitados, revisões e troco.
 O catálogo também verifica os 128 registros e preserva os 109 IDs de relíquias e 279 IDs de efeitos anteriores.
@@ -21,7 +21,7 @@ O servidor confere a presença de cada recurso empacotado (PNG ou rawimg, format
 e a ligação de cada um dos 128 itens à textura correspondente. A numeração pública permanece
 independente dos números internos usados por saves e regras de combate.
 
-O diagnóstico de integração no servidor aprovou **1311 verificações de API**. Exercita registro
+O diagnóstico de integração no servidor aprovou **1851 verificações de API**. Exercita registro
 dos 128 itens e receitas, ItemIO, clones, equipamento, saves antigos, buffs, Ananta, consentimento,
 depósito/retirada entre personagens, repetição de pedidos, alteração do item, cobrança atômica,
 reforja preservando dados, assimilação, inscrição e absorção parcial/completa sem consumo duplicado.
@@ -37,12 +37,12 @@ identificador inválido em processos sem janela é do console do tModLoader e n�
 das verificações do mod.
 
 O empacotamento teve zero erros e avisos C#. Pacote validado:
-MythicRelicsTerraria-0.4.1.tmod, SHA-256
-79c6058e3b49accc95896c0c28302483e45d58564e56c1e04ddbbb10960359a5.
+MythicRelicsTerraria-0.5.0.tmod, SHA-256
+7485b19df607f0fab94d88ec2c5830e73d15631a5d7493fd6db28d55a81663c7.
 
-Recibos locais: pacote ec29186eaa0b4467819c44eb e servidor f663f16f55ec4805b02ac0f6.
+Recibos locais: suíte d749e6d2514c41ae81530111 e servidor da5489a4988042bbb296c1fc.
 
-Clientes gráficos reais aprovaram **888 verificações multiplayer e 486 solo**. Cada cliente
+Clientes gráficos reais aprovaram **890 verificações multiplayer e 488 solo**. Cada cliente
 equipou as 128 relíquias por 24 atualizações, conferindo efeitos herdados, atributos e texturas.
 Ataques reais atingiram um NPC de teste. As 18 fusões foram fabricadas por Main.CraftItem em
 solo e multiplayer, verificando resultado, consumo dos componentes e preservação da Centelha.
@@ -55,13 +55,14 @@ vínculos com consentimento e preferências. O teste reproduziu a falha de inven
 a rodada corrigida passou sem falhas.
 
 Cliente A: 1280×720; cliente B: 1600×900; solo: 960×720. Os menus foram inspecionados no A e
-no solo, com as escalas efetivas do jogo. Recibos brutos e capturas ficam em .artifacts/playtest-041,
+no solo, com as escalas efetivas do jogo. Recibos brutos e capturas ficam em .artifacts/playtest-050-ship2,
 fora da publicação. O mod PlaytestHarness é separado do mod distribuído e recusa execução fora
 de um perfil temporário em .artifacts. Não deve ser habilitado no perfil normal do jogador.
 
 Depois do empacotamento e do teste headless, reproduza o multiplayer com:
 
 ```powershell
+$env:MYTHIC_PLAYTEST_RUN = 'ship2'
 python tools/package_playtest.py
 python tools/playtest_game.py server
 python tools/playtest_game.py client-a
@@ -73,11 +74,23 @@ O solo usa tools/playtest_game.py solo e tools/check_solo_playtest.py. O teste d
 usa tools/check_reconnect_playtest.py com o servidor e cliente A em execução.
 Uma rodada adicional deve usar outro rótulo em MYTHIC_PLAYTEST_RUN para criar perfis novos,
 por exemplo `$env:MYTHIC_PLAYTEST_RUN = 'rodada2'`, antes de empacotar o harness e iniciar processos.
-As cinco verificações de reconexão aprovaram identidade, item inscrito, recarga da Fênix e handshake.
-O resumo técnico sem dados dos personagens está em Documentation/playtest-0.4.1.json.
+A reconexão verifica identidade, item inscrito, recarga da Fênix, handshake, treinamento, banco de XP e pesquisa.
+O resumo técnico sem dados dos personagens está em Documentation/playtest-0.5.0.json.
 Esses cenários não esgotam combinações de poderes, progressão inteira em uma partida normal,
 longa duração, controle, modpacks, redes externas, latência e perda de pacotes.
 
 O GitHub Actions executa o núcleo e as verificações de catálogo. O build completo precisa da
 instalação local do tModLoader; configure TMLPath. No Windows sem runtime .NET 8 global, os
 scripts locais usam o dotnet fornecido pelo tModLoader.
+
+A verificação de treinamento usa `python tools/check_training_playtest.py` após o cenário
+multiplayer. Confere concessão de XP pelo servidor, investimento, redistribuição, pesquisa,
+recarga de poder manual, abas, empilhamento, prévia sem consumo, confirmação de absorção,
+espadas orbitais e escala de interface. O check de API também rejeita dono falso, item não
+possuído, repetição de requisição e sincronização antiga do inventário que tentaria regredir XP.
+
+O harness solo mantém a simulação ativa quando sua janela está em segundo plano. Esse hook
+existe apenas no mod de diagnóstico, verifica o perfil temporário e não integra o mod distribuído.
+Os testes não acionam o ponteiro ou o teclado do sistema. Logs, saves e identidades dos testes
+permanecem locais. O cliente solo usa sua própria pasta de mods, permitindo preparar o harness
+com `python tools/package_playtest.py --stage-only` quando outros clientes já estiverem abertos.

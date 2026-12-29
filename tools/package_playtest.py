@@ -2,6 +2,7 @@
 from pathlib import Path
 import shutil
 import subprocess
+import sys
 from playtest_game import ROOT, TML, AREA, DOTNET
 
 def main():
@@ -10,7 +11,7 @@ def main():
     subprocess.run([DOTNET,'tModLoader.dll','-server','-nosteam','-tmlsavedirectory',str(AREA/'build'),
         '-build',str(harness),'-eac',str(harness/'bin/Debug/net8.0/PlaytestHarness.dll')],cwd=TML,check=True)
     (AREA/'Mods').mkdir(parents=True,exist_ok=True)
-    shutil.copy2(AREA/'build/Mods/PlaytestHarness.tmod',AREA/'Mods/PlaytestHarness.tmod')
+    if '--stage-only' not in sys.argv:shutil.copy2(AREA/'build/Mods/PlaytestHarness.tmod',AREA/'Mods/PlaytestHarness.tmod')
     print('PLAYTEST_HARNESS_PACKAGED',flush=True)
 
 if __name__=='__main__':main()

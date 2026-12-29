@@ -115,7 +115,7 @@ var tests = new Dictionary<string, Action>
     ["catalog_unique_stable_ids"] = () => {
         Check(EffectCatalog.All.Select(e => e.Key).Distinct().Count() == EffectCatalog.All.Count, "Unique IDs");
         for (int i = 0; i < EffectCatalog.All.Count; i++) Check((int)EffectCatalog.All[i].Id == i, "Stable wire index");
-        Check(EffectCatalog.All.Count > 128 && RelicWire.Version == 5, "Transactional inventory sync uses protocol v5");
+        Check(EffectCatalog.All.Count > 128 && RelicWire.Version == 6, "Transactional inventory sync uses protocol v6");
     },
     ["wire_roundtrip"] = () => {
         var packets = new[] {
@@ -279,6 +279,45 @@ tests["authority_rescue_cooldowns_never_accelerate"] = () => {
     for (int i=0;i<100;i++) timers.Tick(1.5f);
     Check(timers[EffectId.EternityAuthority_AuthoritySynergy] == 17900 && timers[EffectId.ImmortalityAuthority_AuthoritySynergy] == 800, "Defensive cooldowns preserve time");
     Check(timers[EffectId.TempestAuthority_AuthoritySynergy] == 750, "Offensive synergy can accelerate");
+};
+
+tests["training_curve_and_budgets"] = () => {
+    var profile=TrainingCatalog.All[RelicId.LokiCrown];var state=new RelicTrainingState();
+    Check(state.Level==1&&state.Available==1,"Initial point");
+    Check(RelicTrainingState.Threshold(100)==4970,"Authored cumulative total");
+    for(int level=1;level<=100;level++){Check(RelicTrainingState.LevelFor(RelicTrainingState.Threshold(level))==level,"Exact threshold");if(level<100)Check(RelicTrainingState.Threshold(level+1)>RelicTrainingState.Threshold(level),"Strictly increasing curve");}
+    foreach(var node in profile.Nodes)state.Invest(profile,node.Id,true);
+    Check(state.Spent<=1,"Cannot overspend or use a locked node");
+    state.Award(999999,profile);foreach(var node in profile.Nodes)state.Invest(profile,node.Id,true);
+    Check(state.Level==100&&state.Spent<=100&&state.Points.All(p=>p.Value<=profile.Nodes.Single(n=>n.Id==p.Key).Cap),"Total and individual caps");
+    var copy=state.Copy(profile);copy.Reset();Check(state.Spent>0&&copy.Spent==0,"Deep copy of mutable points");
+};
+tests["training_restore_and_auto"] = () => {
+    foreach(var profile in TrainingCatalog.All.Values){
+        var state=new RelicTrainingState();
+        state.Restore(double.NaN,profile.Nodes.Select(n=>new KeyValuePair<string,int>(n.Id,int.MaxValue)),profile);
+        Check(state.Level==1&&state.Spent<=1,"Malformed state bounded");
+        state.Automatic.UnionWith(profile.Nodes.Select(n=>n.Id));state.Award(4970,profile);
+        Check(state.Spent<=state.Level&&state.Points.All(p=>p.Value>=0),"Automatic allocation obeys budget");
+        state.Reset();Check(state.Available==100,"Free redistribution preserves XP");
+    }
+};
+tests["training_real_previews"] = () => {
+    foreach(var profile in TrainingCatalog.All.Values){
+        var state=new RelicTrainingState();state.Award(4970,profile);
+        foreach(var rule in RelicRuntimeCatalog.ById[profile.Id].Rules){
+            var node=TrainingScaling.Node(profile,rule.Id);if(node==null)continue;
+            float before=TrainingScaling.Evaluate(rule,state,1,node.Id).Value;
+            state.Invest(profile,node.Id);float actual=TrainingScaling.Evaluate(rule,state).Value;
+            Check(Math.Abs(before-actual)<.0001,"Displayed next value equals runtime after investment");state.Reset();
+        }
+    }
+};
+tests["training_wire_bounds"] = () => {
+    var request=new RelicPacket(RelicMessage.Training,1,Sequence:3,Identity:Guid.NewGuid(),Target:(int)TrainingOperation.Invest,Argument:0,Effect:(int)RelicId.LokiCrown);
+    Check(Roundtrip(request)==request,"Training request roundtrip");
+    foreach(int node in new[]{-1,256}){using var stream=new MemoryStream();using var writer=new BinaryWriter(stream);RelicWire.Write(writer,request with {Argument=node});ExpectInvalid(stream.ToArray());}
+    var sync=Roundtrip(new(RelicMessage.TrainingSync,1,Body:new byte[48000]));Check(sync.Body!.Length==48000,"Bounded snapshot");
 };
 
 foreach (var test in tests.Where(t => selected == null || t.Key == selected))

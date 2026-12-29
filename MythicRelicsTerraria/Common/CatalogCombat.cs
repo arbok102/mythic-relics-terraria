@@ -11,7 +11,7 @@ namespace MythicRelicsTerraria.Common;
 
 internal static class CatalogCombat
 {
-    public static bool Generated(Projectile projectile) => projectile.GetGlobalProjectile<global::MythicRelicsTerraria.Systems.RelicEchoOrigin>().Generated || projectile.ModProjectile is RelicBolt or RelicCompanion or DivineStrike or AuthoritySigil || projectile.type == ProjectileID.WoodenArrowHostile;
+    public static bool Generated(Projectile projectile) => projectile.GetGlobalProjectile<global::MythicRelicsTerraria.Systems.RelicEchoOrigin>().Generated || projectile.ModProjectile is RelicBolt or RelicCompanion or DivineStrike or AuthoritySigil or ArsenalBlade || projectile.type == ProjectileID.WoodenArrowHostile;
     public static void Update(Player player, ExpandedRelicPlayer state)
     {
         if (!state.OwnerReady) return;

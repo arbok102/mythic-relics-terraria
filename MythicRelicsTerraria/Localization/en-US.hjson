@@ -2735,6 +2735,35 @@ Mods: {
 				Veins: Excavate veins
 				Limit: Tile limit
 				MiningNote: Click to change. Pickaxe power and world protection are respected.
+				SlotsAvailable: slots free
+				Sort: Sort
+				Filter0: All
+				Filter1: Weapons
+				Filter2: Armor
+				Filter3: Materials
+				Filter4: Consumables
+				QuickTransfer: Shift / right-click
+				TransferHelp: Select then transfer; Shift transfers a stack, right-click transfers one item.
+				BladeMode0: Royal Execution
+				BladeMode1: Sword Rain
+				BladeMode2: Classic Formation
+				BladeHelp: Click to bind the selected stored sword. Right-click removes the binding.
+				BladeLocked: Five orbiting swords unlock at Gilgamesh Belt level 100.
+				Preview: Preview
+				PreviewStats: Donor preview:
+				Defense: Defense
+				Damage: Damage
+				Critical: Critical
+				NoTraits: Select an inventory donor, preview, then confirm. Preview does not consume equipment.
+				Active: Active
+				Form: Form
+				Form0: Awakened
+				Form1: Growing
+				Form2: Exalted
+				Form3: Supreme
+				LevelRequired: Level requirement not met.
+				DivineSkin: Skin: Divine
+				DemonicSkin: Skin: Demonic
 			}
 
 			InscriptionLevel: Seshat inscription +{0}
@@ -2765,6 +2794,63 @@ Mods: {
 			SparkStage5: Blooming
 			SparkStage6: Celestial
 			SparkStage7: Ascended
+
+			Training: {
+				Level: Level {0}/100 · Points: {1}
+				AnantaProgress: Ananta: {0}/5 progression slots
+				BossProgress: World boss progression
+				Experience: XP {0} / {1}
+				NoRelics: Carry a relic in your inventory to begin.
+				SparkSlots: Spark {0}/7 · Ananta {1}/5
+				SparkHelp: The Spark evolves through world bosses and catalyzes fusions at stage 7. Ananta provides the five extra slots through the existing progression.
+				Upgrades: Upgrades
+				Details: Details
+				Synergies: Synergies
+				Locations: Locations
+				Inherited: Inherited power: {0}
+				Source: Train: {0} · switch
+				TrainingNote: Points improve the Terraria effect adapters. A = automatic allocation; ++ = invest all available points. Values below use effect units (fractions for percentages).
+				Node: "{0}/{1} points · requires level {2}"
+				Preview: ": {0} → {1} · difference {2}"
+				Efficiency: Practice XP: ×{0} → ×{1}
+				UtilityNode: Preserves the utility function; training improves XP gain and reduces manual power cooldowns.
+				Unlock: Level {0}
+				CooldownTime: Cooldown: {0}s
+				Cooldown: Wait for the cooldown.
+				Activate: Activate power
+				BindUniversal: Select for universal key
+				SynergyNote: Authorities inherit component powers and progression. Repeated effects use the strongest equipped source.
+				FusionCost: + {0} Luminite Bars + {1} {2}. Ancient Manipulator; stage 7 Spark (reusable).
+				NoRecipe: This relic has no registered recipe.
+				LocationsNote: Read from the game recipes. Consult the Guide for ingredient groups and full conditions.
+				Research: Research
+				ResearchGoal: Understanding: {0}/5 practices · {1}/10 practice XP.
+				Researched: Understanding completed. Practices: {0} · XP: {1}
+				ResearchResult: Knowledge recorded for this character. Research does not consume the relic.
+				HelpText:
+					'''
+					P opens this journal. V uses the selected manual power; both keys can be changed in controls. Equip the relic to activate powers.
+					Combat, mining, movement and power use grant XP. The server validates multiplayer progression.
+					Each level grants one point. Level requirements unlock branch training. Redistribution preserves level and XP; A controls automatic investment.
+					Evolve spends your practice XP bank. The Spark retains its boss stages. Ananta retains up to five extra slots.
+					Research records understanding after five practices and ten XP. Details provides active powers and effect configuration.
+					Fusions preserve component training. The Train button switches the Authority component.
+					'''
+				Reset: Reset for free
+				Evolve: +1 level ({0} XP)
+				Pool: XP bank: {0}
+				Ready: Ready
+				Success: Done
+				Unavailable: Unavailable
+				EquipRequired: Equip the relic and enable its power.
+				LevelRequired: Level requirement not met.
+				PracticeRequired: Complete the research practices.
+				AirRequired: Use while jumping or flying.
+				WaterRequired: Use in water.
+				Unsafe: Blocked or unsafe destination.
+				OutOfCombatRequired: Requires being out of combat.
+				NoTargets: No target.
+			}
 		}
 
 		Configs: {
@@ -2850,6 +2936,12 @@ Mods: {
 			RelicCompanion.DisplayName: Mythic companion
 			DivineStrike.DisplayName: Authority strike
 			AuthoritySigil.DisplayName: Divine manifestation
+			ArsenalBlade.DisplayName: Gilgamesh blade
+		}
+
+		Keybinds: {
+			UniversalRelicPower.DisplayName: Universal relic power
+			RelicJournal.DisplayName: Relic journal
 		}
 	}
 }

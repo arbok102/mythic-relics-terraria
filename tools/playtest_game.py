@@ -25,7 +25,7 @@ def launch(role, args):
     if role != 'server':
         local_mods = directory / 'Mods'; local_mods.mkdir(exist_ok=True)
         for mod in ['MythicRelicsTerraria', 'PlaytestHarness']:
-            source=AREA/'Mods'/(mod+'.tmod'); destination=local_mods/(mod+'.tmod')
+            source=(AREA/'build/Mods' if role=='solo' and mod=='PlaytestHarness' else AREA/'Mods')/(mod+'.tmod'); destination=local_mods/(mod+'.tmod')
             if not destination.exists() or hashlib.sha256(source.read_bytes()).digest()!=hashlib.sha256(destination.read_bytes()).digest():
                 shutil.copy2(source,destination)
         (local_mods / 'enabled.json').write_text('["MythicRelicsTerraria","PlaytestHarness"]')
@@ -40,7 +40,7 @@ def launch(role, args):
     if role in {'client-a','client-b'} and player_file.exists():
         args = args + ['-join','127.0.0.1','-port',str(PORT),'-player',str(player_file)]
     command = [DOTNET, 'tModLoader.dll', '-nosteam', '-tmlsavedirectory', str(directory),
-        '-modpath', str(AREA / 'Mods'), '-mythicplaytest', role] + args
+        '-modpath', str(directory/'Mods' if role=='solo' else AREA/'Mods'), '-mythicplaytest', role] + args
     with (directory / 'process.log').open('w', encoding='utf-8') as log:
         process = subprocess.Popen(command, cwd=TML, stdin=subprocess.DEVNULL, stdout=log, stderr=subprocess.STDOUT,
             creationflags=subprocess.CREATE_NO_WINDOW if os.name == 'nt' else 0)

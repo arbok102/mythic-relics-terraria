@@ -17,7 +17,6 @@ Mods: {
 					'''
 					+10% de movimento e +20% de aceleração
 					Corrida aprimorada e saltos contínuos
-					Correio dos Deuses ainda em desenvolvimento
 					Baú compartilhado de 20 espaços por mundo; botão direito para abrir.
 					'''
 			}
@@ -2735,6 +2734,35 @@ Mods: {
 				Veins: Escavar veios
 				Limit: Limite de blocos
 				MiningNote: Clique para alterar. A picareta e a proteção do mundo são respeitadas.
+				SlotsAvailable: espaços livres
+				Sort: Ordenar
+				Filter0: Tudo
+				Filter1: Armas
+				Filter2: Armaduras
+				Filter3: Materiais
+				Filter4: Consumíveis
+				QuickTransfer: Shift / botão direito
+				TransferHelp: Selecione e transfira; Shift transfere a pilha, botão direito transfere uma unidade.
+				BladeMode0: Execução Real
+				BladeMode1: Chuva de Espadas
+				BladeMode2: Formação Clássica
+				BladeHelp: Clique para vincular a espada selecionada no armazenamento. Botão direito remove o vínculo.
+				BladeLocked: As cinco espadas orbitais desbloqueiam no nível 100 do Cinto de Gilgamesh.
+				Preview: Prévia
+				PreviewStats: Doador previsto:
+				Defense: Defesa
+				Damage: Dano
+				Critical: Crítico
+				NoTraits: Selecione um doador no inventário, visualize a prévia e confirme. A prévia não consome equipamentos.
+				Active: Ativas
+				Form: Forma
+				Form0: Desperta
+				Form1: Crescente
+				Form2: Exaltada
+				Form3: Suprema
+				LevelRequired: Nível insuficiente.
+				DivineSkin: Visual: Divino
+				DemonicSkin: Visual: Demoníaco
 			}
 
 			InscriptionLevel: Inscrição de Seshat +{0}
@@ -2765,6 +2793,63 @@ Mods: {
 			SparkStage5: Florescente
 			SparkStage6: Celestial
 			SparkStage7: Ascendida
+
+			Training: {
+				Level: Nível {0}/100 · Pontos: {1}
+				AnantaProgress: Ananta: {0}/5 espaços pela progressão
+				BossProgress: Progressão pelos chefes do mundo
+				Experience: XP {0} / {1}
+				NoRelics: Leve uma relíquia no inventário para começar.
+				SparkSlots: Centelha {0}/7 · Ananta {1}/5
+				SparkHelp: A Centelha evolui pelos chefes do mundo e catalisa fusões no estágio 7. Os cinco espaços extras pertencem a Ananta e seguem a progressão existente.
+				Upgrades: Melhorias
+				Details: Detalhes
+				Synergies: Sinergias
+				Locations: Localizações
+				Inherited: Poder herdado: {0}
+				Source: Treinar: {0} · trocar
+				TrainingNote: Pontos melhoram os efeitos adaptados ao Terraria. A = distribuição automática; ++ = investir todos os pontos disponíveis. Valores abaixo usam as unidades do efeito (frações para percentuais).
+				Node: "{0}/{1} pontos · requer nível {2}"
+				Preview: ": {0} → {1} · diferença {2}"
+				Efficiency: XP de prática: ×{0} → ×{1}
+				UtilityNode: Mantém a função utilitária; o treinamento aumenta o ganho de XP e reduz a recarga dos poderes manuais.
+				Unlock: Nível {0}
+				CooldownTime: Recarga: {0}s
+				Cooldown: Aguarde a recarga.
+				Activate: Ativar poder
+				BindUniversal: Selecionar para a tecla universal
+				SynergyNote: Autoridades herdam os poderes e a progressão dos componentes. Efeitos repetidos usam a melhor fonte equipada.
+				FusionCost: + {0} Barras de Luminita + {1} {2}. Manipulador Antigo; Centelha no estágio 7 (reutilizável).
+				NoRecipe: Esta relíquia não possui receita registrada.
+				LocationsNote: Lista calculada das receitas do jogo. Consulte o Guia para grupos de ingredientes e as condições completas.
+				Research: Pesquisa
+				ResearchGoal: Compreensão: {0}/5 práticas · {1}/10 XP de prática.
+				Researched: Compreensão concluída. Práticas: {0} · XP: {1}
+				ResearchResult: Conhecimento registrado para este personagem. A pesquisa não consome a relíquia.
+				HelpText:
+					'''
+					P abre este diário. V usa o poder manual selecionado; ambas as teclas podem ser alteradas nos controles. Equipe a relíquia para ativar seus poderes.
+					Combate, mineração, movimento e uso de poderes concedem XP. O servidor valida a progressão no multiplayer.
+					Cada nível concede um ponto. Requisitos de nível liberam o treinamento de cada ramo. Redistribuir preserva nível e XP; A controla investimentos automáticos.
+					Evoluir usa o seu banco de XP de prática. A Centelha mantém seus estágios por chefes. Ananta mantém até cinco espaços extras.
+					Pesquisa registra a compreensão após cinco práticas e dez XP. Detalhes permite ativar poderes e configurar efeitos.
+					Fusões preservam o treinamento dos componentes. O botão Treinar alterna o componente da Autoridade.
+					'''
+				Reset: Redistribuir grátis
+				Evolve: +1 nível ({0} XP)
+				Pool: Banco de XP: {0}
+				Ready: Pronto
+				Success: Concluído
+				Unavailable: Indisponível
+				EquipRequired: Equipe a relíquia e habilite o poder.
+				LevelRequired: Nível insuficiente.
+				PracticeRequired: Complete as práticas de pesquisa.
+				AirRequired: Use durante um salto ou voo.
+				WaterRequired: Use dentro da água.
+				Unsafe: Destino bloqueado ou inseguro.
+				OutOfCombatRequired: Requer estar fora de combate.
+				NoTargets: Nenhum alvo.
+			}
 		}
 
 		Configs: {
@@ -2850,6 +2935,12 @@ Mods: {
 			RelicCompanion.DisplayName: Companheiro mítico
 			DivineStrike.DisplayName: Ataque de Autoridade
 			AuthoritySigil.DisplayName: Manifestação divina
+			ArsenalBlade.DisplayName: Espada de Gilgamesh
+		}
+
+		Keybinds: {
+			UniversalRelicPower.DisplayName: Poder universal da relíquia
+			RelicJournal.DisplayName: Diário das relíquias
 		}
 	}
 }

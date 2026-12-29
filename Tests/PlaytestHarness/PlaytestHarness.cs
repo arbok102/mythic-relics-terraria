@@ -6,6 +6,8 @@ using System.Reflection;
 using System.Text.Json;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
+using MonoMod.Cil;
+using Mono.Cecil.Cil;
 using MythicRelicsTerraria.Common;
 using MythicRelicsTerraria.Content;
 using MythicRelicsTerraria.Core;
@@ -33,6 +35,7 @@ public sealed class PlaytestSystem : ModSystem
     private readonly List<object> checks = new();
     private int batch = -1, batchFrame;
     private string screenshot;
+    private int screenshotFrames;
     private bool quitAfterResult;
     public bool BatchActive => batch >= 0;
     private bool Enabled => role != null;
@@ -44,7 +47,15 @@ public sealed class PlaytestSystem : ModSystem
         if (!area.Contains(Path.DirectorySeparatorChar + ".artifacts" + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase))
             throw new InvalidOperationException("Playtest requires a disposable .artifacts profile");
         Directory.CreateDirectory(area);
+        if(role=="solo")IL_Main.DoUpdate+=BackgroundSolo;
     }
+    private void BackgroundSolo(ILContext il)
+    {
+        var cursor=new ILCursor(il);
+        if(!cursor.TryGotoNext(MoveType.After,instruction=>instruction.MatchStsfld<Main>(nameof(Main.hasFocus))))throw new InvalidOperationException("Unsupported solo pause hook");
+        cursor.Emit(OpCodes.Ldc_I4_1);cursor.Emit(OpCodes.Stsfld,typeof(Main).GetField(nameof(Main.hasFocus)));
+    }
+    public override void Unload(){if(role=="solo")IL_Main.DoUpdate-=BackgroundSolo;}
     public override void PostSetupContent()
     {
         if (!Enabled) return;
@@ -52,6 +63,21 @@ public sealed class PlaytestSystem : ModSystem
         File.WriteAllText(Path.Combine(area, "api.json"), JsonSerializer.Serialize(types.ToDictionary(t => t.FullName,
             t => t.GetMethods(BindingFlags.Public | BindingFlags.Static | BindingFlags.Instance).Where(m =>
                 m.Name.Contains("Save") || m.Name.Contains("Create") || m.Name.Contains("Craft") || m.Name.Contains("Recipe") || m.Name.Contains("Connect") || m.Name.Contains("Join")).Select(m => m.ToString()).ToArray())));
+    }
+    public override void PostAddRecipes()
+    {
+        if(Enabled&&!Main.dedServ&&!Program.LaunchParameters.ContainsKey("-join"))
+        _=System.Threading.Tasks.Task.Run(async()=>
+        {
+            var loading=typeof(ModLoader).GetField("isLoading",BindingFlags.Static|BindingFlags.NonPublic);
+            for(int i=0;i<600;i++)
+            {
+                if(!(bool)loading.GetValue(null))break;
+                await System.Threading.Tasks.Task.Delay(100);
+            }
+            await System.Threading.Tasks.Task.Delay(1000);
+            Main.QueueMainThreadAction(()=>{if(!booted){booted=true;BootClient();}});
+        });
     }
     private bool booted;
     private int bootTicks;
@@ -137,7 +163,7 @@ public sealed class PlaytestSystem : ModSystem
     {
         string op = Arg("op");
         if (op == "snapshot") return;
-        if (op == "scale") { Main.UIScale = Number("percent", 100) / 100f; return; }
+        if (op == "scale") { typeof(Main).GetField("_uiScaleWanted",BindingFlags.Static|BindingFlags.NonPublic).SetValue(null,Number("percent",100)/100f);Main.FixUIScale(); return; }
         if (op == "combat")
         {
             NPC.NewNPC(new EntitySource_Misc("MythicPlaytest"), Main.spawnTileX * 16 + 220, Main.spawnTileY * 16 - 80, ModContent.NPCType<PlaytestTarget>());
@@ -155,10 +181,31 @@ public sealed class PlaytestSystem : ModSystem
             var element = Descendants((UIElement)menu.menu).OfType<UITextPanel<string>>().First(e => e.Text.Contains(Arg("text"), StringComparison.Ordinal));
             element.LeftClick(new UIMouseEvent(element, element.GetDimensions().Center())); return;
         }
+        if(op=="training")
+        {
+            Item item=Main.LocalPlayer.armor[3];RelicTrainingItem.TryId(item,out var id);
+            RelicTrainingSystem.Request(item,Enum.Parse<TrainingOperation>(Arg("action")),Number("node"),command.TryGetProperty("source",out var source)?Enum.Parse<RelicId>(source.GetString()):id);return;
+        }
+        if(op=="fixture_item")
+        {
+            Player player=Main.dedServ?Main.player.First(p=>p.active&&p.name==Arg("player")):Main.LocalPlayer;
+            int slot=Number("slot",2);player.inventory[slot]=new(ItemID.Search.GetId(Arg("item","Wood")),Number("stack",77));
+            RelicWorkbenchSystem.SyncInventory(player,slot);RelicWorkbenchNetwork.Sync(player);return;
+        }
+        if(op=="fixture_training")
+        {
+            Player player=Main.dedServ?Main.player.First(p=>p.active&&p.name==Arg("player")):Main.LocalPlayer;
+            Item item=player.armor[3];RelicTrainingItem.TryId(item,out var id);var data=item.GetGlobalItem<RelicTrainingItem>();
+            data.Training.Award(Number("xp",4970),TrainingCatalog.All[id]);
+            player.GetModPlayer<RelicTrainingPlayer>().Award(10);RelicTrainingLedger.Remember(item,true);RelicTrainingSystem.Sync(player,item);return;
+        }
+        if(op=="select_inventory")
+        {var menu=Get(ModContent.GetInstance<RelicWorkbenchUI>(),"menu");menu.GetType().GetField("selectedInventory",Members).SetValue(menu,Number("slot"));Call(menu,"Refresh");return;}
         if (op == "batch") { batch = batchFrame = 0; wait = int.MaxValue; return; }
         if (op == "ui")
         {
-            if (Arg("relic") == "Effects")
+            if(Arg("relic")=="Journal"){ModContent.GetInstance<RelicJournalSystem>().Open();}
+            else if (Arg("relic") == "Effects")
             { Main.playerInventory = true; Call(Get(ModContent.GetInstance<EffectMenuSystem>(), "menu"), "Open"); }
             else RelicInteractionSystem.Open(Main.LocalPlayer, Enum.Parse<RelicId>(Arg("relic")));
             screenshot = Arg("capture", "ui"); return;
@@ -226,6 +273,7 @@ public sealed class PlaytestSystem : ModSystem
     }
     private IEnumerable<(string name, object menu)> Menus()
     {
+        yield return ("Journal",Get(ModContent.GetInstance<RelicJournalSystem>(),"menu"));
         yield return ("Effects", Get(ModContent.GetInstance<EffectMenuSystem>(), "menu"));
         yield return ("Workbench", Get(ModContent.GetInstance<RelicWorkbenchUI>(), "menu"));
         yield return ("Selection", Get(ModContent.GetInstance<RelicSelectionSystem>(), "menu"));
@@ -242,6 +290,7 @@ public sealed class PlaytestSystem : ModSystem
         role, ticks, mode = Main.netMode, rendered = frames, viewport = new { width = Main.screenWidth / Main.UIScale, height = Main.screenHeight / Main.UIScale },
         targets = Enumerable.Range(0, Main.maxNPCs).Select(i => Main.npc[i]).Where(n => n.active && n.ModNPC is PlaytestTarget).Select(n => new { hits = ((PlaytestTarget)n.ModNPC).Hits, life = n.life }).ToArray(),
         players = Enumerable.Range(0, Main.maxPlayers).Select(i => Main.player[i]).Where(p => p.active).Select(p => new { index = p.whoAmI, p.name, ready = p.GetModPlayer<RelicPlayer>().NetworkReady,
+            trainingReady=p.GetModPlayer<RelicTrainingPlayer>().TrainingReady,
             identity = p.GetModPlayer<RelicPlayer>().Identity, equipped = p.armor[3].ModItem?.Name,
             effects = p.GetModPlayer<RelicPlayer>().Equipped.Mask.ToString(), disabled = p.GetModPlayer<RelicPlayer>().Preferences.DisabledMask.ToString(),
             bond = p.GetModPlayer<ExpandedRelicPlayer>().BondPartner, offer = p.GetModPlayer<ExpandedRelicPlayer>().PendingOffer,
@@ -249,12 +298,16 @@ public sealed class PlaytestSystem : ModSystem
             phoenix = p.GetModPlayer<RelicSurvivalPlayer>().State.PhoenixTicks,
             inventory = p.inventory.Take(58).Select((item, slot) => new { slot, item.type, item.stack, item.prefix, name = item.ModItem?.Name,
                 inscription = item.TryGetGlobalItem<MythicInscription>(out var upgrade) ? upgrade.Level : 0 }).Where(x => x.type != 0).ToArray(),
+            training=p.GetModPlayer<RelicTrainingPlayer>().AccessibleItems().Select(item=>{RelicTrainingItem.TryId(item,out var id);var data=item.GetGlobalItem<RelicTrainingItem>();return new {id=id.ToString(),identity=data.Identity,level=data.Training.Level,xp=data.Training.Experience,spent=data.Training.Spent,cooldowns=data.Cooldowns,components=data.Components.ToDictionary(pair=>pair.Key.ToString(),pair=>pair.Value.Experience)};}).ToArray(),
+            blades=Main.projectile.Count(projectile=>projectile.active&&projectile.owner==p.whoAmI&&projectile.ModProjectile is MythicRelicsTerraria.Content.Projectiles.ArsenalBlade),
+            pool=p.GetModPlayer<RelicTrainingPlayer>().ExperiencePool, knowledge=p.GetModPlayer<RelicTrainingPlayer>().Knowledge.Select(id=>id.ToString()).ToArray(),
             vaultRevision = RelicWorkbenchSystem.Instance.For(p).Revision,
             vault = RelicWorkbenchSystem.Instance.For(p).Items.Select((item, slot) => new { slot, item.type, item.stack }).Where(x => x.type != 0).ToArray()
         }).ToArray(),
         sharedRevision = RelicWorkbenchSystem.Instance.Shared.Revision,
         shared = RelicWorkbenchSystem.Instance.Shared.Items.Select((item, slot) => new { slot, item.type, item.stack }).Where(x => x.type != 0).ToArray(),
         menus = Main.dedServ ? null : Menus().Select(m => new { m.name, visible = (bool?)(m.menu.GetType().GetProperty("Visible", Members)?.GetValue(m.menu) ?? Get(m.menu, "open")),
+            slots = Descendants((UIElement)m.menu).Count(e=>e.GetType().Name=="RelicItemSlot"),
             panel = (Get(m.menu, "panel") as UIElement)?.GetDimensions().ToRectangle().ToString(),
             rows = Descendants((UIElement)m.menu).OfType<UIList>().Select(list => (Get(list,"_items") as IEnumerable<UIElement>)?.Select(e => e is UITextPanel<string> text ? text.Text : e.GetType().Name).ToArray()).ToArray() }).ToArray()
     };
@@ -265,7 +318,7 @@ public sealed class PlaytestSystem : ModSystem
     {
         if (!Enabled || Main.gameMenu) return;
         frames++;
-        if (screenshot == null) return;
+        if (screenshot == null){screenshotFrames=0;return;}if(++screenshotFrames<4)return;
         // Save a UI render from the game's own graphics device for visual inspection.
         try
         {
@@ -275,7 +328,7 @@ public sealed class PlaytestSystem : ModSystem
             image.SetData(data); using var output = File.Create(Path.Combine(area, screenshot + ".png")); image.SaveAsPng(output, image.Width, image.Height);
         }
         catch (Exception error) { Write("capture-error.json", new { error = error.ToString() }); }
-        screenshot = null;
+        screenshot = null;screenshotFrames=0;
     }
 }
 

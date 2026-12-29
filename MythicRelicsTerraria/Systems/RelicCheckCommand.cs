@@ -143,7 +143,7 @@ public sealed class RelicCheckCommand : ModCommand
             Check(buffPlayer.buffTime[0] == 54000 && buffPlayer.buffTime[1] == 375 && buffPlayer.buffTime[2] == 300, "buff_extension_preserves_long_buffs_and_debuffs");
             buffPlayer.buffType[3] = buffPlayer.buffType[1]; buffPlayer.buffTime[3] = buffPlayer.buffTime[1]; buffPlayer.buffType[1] = 0; buffPlayer.buffTime[1] = 0;
             buffState.PostUpdateBuffs(); Check(buffPlayer.buffTime[3] == 375, "buff_slot_reordering_does_not_reextend");
-            if (Program.LaunchParameters.ContainsKey("-mythicselftest")) { CheckConsent(Check, mod); RelicWorkbenchChecks.Run(Check, mod); AuthorityChecks.Run(Check, mod); }
+            if (Program.LaunchParameters.ContainsKey("-mythicselftest")) { CheckConsent(Check, mod); RelicWorkbenchChecks.Run(Check, mod); AuthorityChecks.Run(Check, mod); RelicTrainingChecks.Run(Check,mod); }
             reply($"MYTHIC_CHECK_OK {checks}");
         }
         catch (Exception exception) { reply("MYTHIC_CHECK_FAIL " + exception); }

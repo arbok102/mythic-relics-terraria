@@ -1,4 +1,7 @@
-# Estado do projeto — 0.4.1
+# Estado do projeto — 0.5.0
+
+Diário com componentes visuais originais, XP, pontos, pesquisa, poderes manuais e teclas P/V.
+Grades de dez colunas, espadas orbitais e fluxo Tsukumogami com prévia e confirmação.
 
 128 relíquias registradas, 298 efeitos configuráveis e dez interfaces por botão direito,
 também disponíveis pelas Autoridades correspondentes. Todas usam as artes fornecidas pelo
@@ -16,25 +19,25 @@ barreiras finitas, novos poderes das sete relíquias iniciais e mecânicas de ec
 Os limites dos adaptadores e poderes ainda simplificados estão em KNOWN_ISSUES.md.
 
 Validação:
-- Suíte configurada: 44 testes aprovados.
+- Suíte configurada: 48 testes aprovados.
 - Empacotamento: zero erros e avisos C#.
-- Servidor isolado: 1311 verificações de API aprovadas e servidor iniciado.
+- Servidor isolado: 1851 verificações de API aprovadas e servidor iniciado.
 - Catálogo: 128 itens, 298 efeitos; 109 IDs de relíquias e 279 IDs de efeitos anteriores preservados.
-- Dois clientes gráficos em servidor local: 888 verificações aprovadas.
-- Cliente gráfico solo: 486 verificações aprovadas.
-- Reconexão real: cinco verificações aprovadas, preservando personagem, inscrição e recarga da Fênix.
+- Dois clientes gráficos em servidor local: 890 verificações aprovadas.
+- Cliente gráfico solo: 488 verificações aprovadas.
+- Reconexão real: oito verificações aprovadas, preservando personagem, inscrição e recarga da Fênix.
 - Cobertos equipamento das 128 relíquias, artes, ataques, menus, transações e fabricação das 18 fusões.
 - Combinações completas, longa duração, controle, modpacks e redes com latência/perda seguem pendentes.
 
 Corrigidos inventário do dono desatualizado nas transações multiplayer, sobreposição de menus e
-ordenação instável das listas. Protocolo v5; clientes e servidor devem atualizar juntos.
+ordenação instável das listas. Protocolo v6; clientes e servidor devem atualizar juntos.
 
-Recibos Arbok: pacote ec29186eaa0b4467819c44eb e servidor f663f16f55ec4805b02ac0f6.
+Recibos Arbok: suíte d749e6d2514c41ae81530111 e servidor da5489a4988042bbb296c1fc.
 Os testes são evidência limitada, não prova de paridade
 com todos os poderes planejados.
 
-Pacote: .artifacts/MythicRelicsTerraria-0.4.1.tmod.
-SHA-256: 79c6058e3b49accc95896c0c28302483e45d58564e56c1e04ddbbb10960359a5.
+Pacote: .artifacts/MythicRelicsTerraria-0.5.0.tmod.
+SHA-256: 7485b19df607f0fab94d88ec2c5830e73d15631a5d7493fd6db28d55a81663c7.
 
 Repositório público: https://github.com/arbok102/mythic-relics-terraria.
 A publicação usa uma cópia de fontes revisada, sem histórico local, logs, saves ou credenciais.

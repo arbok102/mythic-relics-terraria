@@ -1,0 +1,160 @@
+{
+  "source": "Mythic Relics Minecraft Alpha39; user-authorized original resources",
+  "assets": [
+    {
+      "file": "active.png",
+      "sha256": "6ecf75910a166d3ea00cb44212bd639cf08ec92f3a11fbf27c79de6f6c96c822",
+      "scaling": null
+    },
+    {
+      "file": "button.png",
+      "sha256": "f052658a03db7388790a6f4025b41dcd2bb5ac80aa9cd7b615d1660b33424676",
+      "scaling": {
+        "type": "nine_slice",
+        "width": 32,
+        "height": 32,
+        "border": 6
+      }
+    },
+    {
+      "file": "button_disabled.png",
+      "sha256": "dd326ace62c7d532422029407234ba2208a1cf33ad476dc6db7f779c4389169e",
+      "scaling": {
+        "type": "nine_slice",
+        "width": 32,
+        "height": 32,
+        "border": 6
+      }
+    },
+    {
+      "file": "button_hover.png",
+      "sha256": "1df0e7496fcde124e5a1eea5c97dcdfecafa7ff48081e1b657a36951e588b3ee",
+      "scaling": {
+        "type": "nine_slice",
+        "width": 32,
+        "height": 32,
+        "border": 6
+      }
+    },
+    {
+      "file": "card.png",
+      "sha256": "4ddf3ca287029cc96b39e69498e5fb93fa275f8041314246ddf1cea3e22693a1",
+      "scaling": {
+        "type": "nine_slice",
+        "width": 32,
+        "height": 32,
+        "border": 6
+      }
+    },
+    {
+      "file": "crest.png",
+      "sha256": "aa580365920b665cd8fa5ee5e96ce996c65448767e89d281bce65b44518d4f67",
+      "scaling": null
+    },
+    {
+      "file": "details.png",
+      "sha256": "9a5f205f5f102e46111900a249d0603de9f04c71b093fc0c7f050dacec644b71",
+      "scaling": null
+    },
+    {
+      "file": "divider_gem.png",
+      "sha256": "bb02dd1f82544fe7ae46efdabad486d49b82c4e20cc784b7451bc96c5bdf654e",
+      "scaling": null
+    },
+    {
+      "file": "frame.png",
+      "sha256": "8d93b31d0f5deabc79a128bfa9ea1cdd78e57a984ee3d1978599dfb1c124e86b",
+      "scaling": {
+        "type": "nine_slice",
+        "width": 48,
+        "height": 48,
+        "border": 16
+      }
+    },
+    {
+      "file": "gem.png",
+      "sha256": "70a01f4c944650237d065a95e3659ae13937542b8701813809da8cf389f9defc",
+      "scaling": null
+    },
+    {
+      "file": "locations.png",
+      "sha256": "aa58e43cd005bcbe260d168649dc80284809228a46d8da7de7aa85b341a90403",
+      "scaling": null
+    },
+    {
+      "file": "pacts.png",
+      "sha256": "e9490efc9e00f4fae6ff330496d52125b92d3d579d27dae4404a43e7ec7d61d3",
+      "scaling": null
+    },
+    {
+      "file": "panel.png",
+      "sha256": "341f33935f4ee1f8a331f3eec3b2de4eb34bed75bffbd157f4d73c46b1ee85e7",
+      "scaling": {
+        "type": "nine_slice",
+        "width": 32,
+        "height": 32,
+        "border": 6
+      }
+    },
+    {
+      "file": "pending.png",
+      "sha256": "0b01d1f1fc1b3946560a48881bdf0e0eadef1fb7081ca03d006b1a879a762de8",
+      "scaling": null
+    },
+    {
+      "file": "selected.png",
+      "sha256": "12233a93bfd9962885b1874304ad1551db1aa32d1dca4bb5d4cf0bbc04901495",
+      "scaling": {
+        "type": "nine_slice",
+        "width": 32,
+        "height": 32,
+        "border": 6
+      }
+    },
+    {
+      "file": "separator.png",
+      "sha256": "49d6f68c4793dfb52b33a7f20d4973ed112e40a49ce67a5abbe072fca5348298",
+      "scaling": null
+    },
+    {
+      "file": "synergies.png",
+      "sha256": "41807e74df23610803e30a8fb8bdcca02d3ce92e05ae1cf65eadfe44ff39ae9e",
+      "scaling": null
+    },
+    {
+      "file": "tab.png",
+      "sha256": "637eb994851282f98b61ba75f1f0e2b8034952a18d06a0cb5a5d7e3af9e8637e",
+      "scaling": {
+        "type": "nine_slice",
+        "width": 32,
+        "height": 32,
+        "border": 6
+      }
+    },
+    {
+      "file": "unavailable.png",
+      "sha256": "7a79537a7123d09659e3f37cb7106a039a90662fd6aafdd6cacbe102f88f4699",
+      "scaling": null
+    },
+    {
+      "file": "upgrades.png",
+      "sha256": "21a36a7fbcf30cd20ed1b008619930a80894012bf82a034d31366bf9766031d6",
+      "scaling": null
+    },
+    {
+      "file": "xp_fill.png",
+      "sha256": "7d546f36802d007232283e8898c91ce96d70370f7f1a99dbd99d95182b03e30b",
+      "scaling": null
+    },
+    {
+      "file": "xp_frame.png",
+      "sha256": "3ba8b177377236fc4204913f009e3e97a4e0245dc7d986f45e755b907d338dd9",
+      "scaling": {
+        "type": "nine_slice",
+        "width": 32,
+        "height": 32,
+        "border": 6
+      }
+    }
+  ]
+}

@@ -6,7 +6,8 @@ using System.Collections.Generic;
 
 namespace MythicRelicsTerraria.Core;
 
-public enum RelicMessage : byte { Hello, Preferences, Rebirth, BarrierHit, Snapshot, Interaction, TimerUsed, Workbench, VaultChunk }
+public enum RelicMessage : byte { Hello, Preferences, Rebirth, BarrierHit, Snapshot, Interaction, TimerUsed, Workbench, VaultChunk, Training, TrainingSync }
+public enum TrainingOperation : byte { Invest, InvestAll, Reset, Automatic, ConvertExperience, Activate, Select, Research }
 public enum RelicInteraction : byte { Offer, Accept, Cancel, SelectMorph, State, MorphState, Bestiary }
 public sealed record RelicPacket(RelicMessage Kind, byte Player, int Sequence = 0,
     Guid Identity = default, BigInteger DisabledMask = default, SurvivalSnapshot State = default,
@@ -16,7 +17,8 @@ public sealed record RelicPacket(RelicMessage Kind, byte Player, int Sequence = 
 
 public static class RelicWire
 {
-    public const byte Version = 5;
+    private static byte[] ReadExact(BinaryReader reader,int count){byte[] bytes=reader.ReadBytes(count);if(bytes.Length!=count)throw new EndOfStreamException();return bytes;}
+    public const byte Version = 6;
     public static void Write(BinaryWriter writer, RelicPacket packet)
     {
         writer.Write(Version); writer.Write((byte)packet.Kind); writer.Write(packet.Player);
@@ -39,11 +41,16 @@ public static class RelicWire
                 var c = packet.Command;
                 writer.Write((byte)c.Workbench); writer.Write((byte)c.Operation); writer.Write(c.Revision);
                 writer.Write(c.InventorySlot); writer.Write(c.Slot); writer.Write(c.Option);
-                writer.Write(c.ExpectedType); writer.Write(c.ExpectedPrefix); writer.Write(c.ExpectedStack); writer.Write(c.Stamp); break;
+                writer.Write(c.ExpectedType); writer.Write(c.ExpectedPrefix); writer.Write(c.ExpectedStack); writer.Write(c.Stamp);writer.Write(c.LivingIdentity.ToByteArray()); break;
             case RelicMessage.VaultChunk:
                 writer.Write(packet.Sequence); writer.Write(packet.Target); writer.Write(packet.Argument);
                 if (packet.Body == null || packet.Body.Length > 9000) throw new InvalidDataException("Invalid vault chunk.");
                 writer.Write((ushort)packet.Body.Length); writer.Write(packet.Body); break;
+            case RelicMessage.Training:
+                writer.Write(packet.Sequence);writer.Write(packet.Identity.ToByteArray());writer.Write(packet.Target);writer.Write(packet.Argument);writer.Write(packet.Effect);break;
+            case RelicMessage.TrainingSync:
+                if(packet.Body==null||packet.Body.Length>48000)throw new InvalidDataException("Invalid training snapshot");
+                writer.Write((ushort)packet.Body.Length);writer.Write(packet.Body);break;
             default: throw new InvalidDataException("Unknown relic message.");
         }
     }
@@ -161,7 +168,7 @@ public static class RelicWire
                 break;
             case RelicMessage.Workbench:
                 var command = new WorkbenchCommand((RelicWorkbench)reader.ReadByte(), (WorkbenchOperation)reader.ReadByte(),
-                    reader.ReadInt32(), reader.ReadInt32(), reader.ReadInt32(), reader.ReadInt32(), reader.ReadInt32(), reader.ReadInt32(), reader.ReadInt32(), reader.ReadUInt64());
+                    reader.ReadInt32(), reader.ReadInt32(), reader.ReadInt32(), reader.ReadInt32(), reader.ReadInt32(), reader.ReadInt32(), reader.ReadInt32(), reader.ReadUInt64(),new Guid(ReadExact(reader,16)));
                 if (!WorkbenchRules.Valid(command)) throw new InvalidDataException("Invalid workbench command.");
                 packet = new(kind, player, Command: command); break;
             case RelicMessage.VaultChunk:
@@ -169,6 +176,15 @@ public static class RelicWire
                 if (transfer < 0 || chunks < 1 || chunks > 128 || index < 0 || index >= chunks || length > 9000) throw new InvalidDataException("Invalid vault chunk.");
                 byte[] body = reader.ReadBytes(length); if (body.Length != length) throw new EndOfStreamException();
                 packet = new(kind, player, transfer, Target: index, Argument: chunks, Body: body); break;
+            case RelicMessage.Training:
+                int trainingSequence=reader.ReadInt32();byte[] identityBytes=reader.ReadBytes(16);if(identityBytes.Length!=16)throw new EndOfStreamException();
+                var trainingId=new Guid(identityBytes);int operation=reader.ReadInt32(),node=reader.ReadInt32(),source=reader.ReadInt32();
+                if(trainingSequence<=0||trainingId==Guid.Empty||operation<0||operation>(int)TrainingOperation.Research||node<0||node>255||source<0||source>=Enum.GetValues<RelicId>().Length)throw new InvalidDataException("Invalid training request");
+                packet=new(kind,player,Sequence:trainingSequence,Identity:trainingId,Target:operation,Argument:node,Effect:source);break;
+            case RelicMessage.TrainingSync:
+                int payloadLength=reader.ReadUInt16();if(payloadLength>48000)throw new InvalidDataException("Oversized training snapshot");
+                byte[] payload=reader.ReadBytes(payloadLength);if(payload.Length!=payloadLength)throw new EndOfStreamException();
+                packet=new(kind,player,Body:payload);break;
             default: throw new InvalidDataException("Unknown relic message.");
         }
         if (packet.Sequence < 0 || (packet.DisabledMask & ~EffectCatalog.KnownMask) != 0)

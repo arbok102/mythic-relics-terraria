@@ -57,6 +57,8 @@ public sealed partial class ExpandedRelicPlayer : ModPlayer
         sources |= flag;
         rules.AddRange(RelicRuntimeCatalog.ById[relic].Rules);
     }
+    public void ApplyTraining()
+    { var training=Player.GetModPlayer<RelicTrainingPlayer>();for(int i=0;i<rules.Count;i++)rules[i]=training.Adjust(rules[i]); }
     public bool Has(PassiveKind kind)
     {
         foreach (var rule in rules) if (rule.Kind == kind && Relics.Enabled(rule.Id)) return true;

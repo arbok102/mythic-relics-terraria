@@ -46,6 +46,7 @@ public sealed class RelicPlayer : ModPlayer
     public override void UpdateDead() => Equipped.Reset();
     public override void PostUpdateEquips()
     {
+        Player.GetModPlayer<ExpandedRelicPlayer>().ApplyTraining();
         PassiveStats.Apply(Player, this); Player.GetModPlayer<ExpandedRelicPlayer>().ApplyEquipment();
         Player.GetModPlayer<AuthorityPlayer>().ApplyEquipment();
     }
@@ -100,7 +101,7 @@ public sealed class RelicPlayer : ModPlayer
     public override void PlayerDisconnect()
     {
         if (Main.netMode == NetmodeID.Server && NetworkReady)
-            ModContent.GetInstance<RelicWorldSystem>().Capture(Player);
+            {ModContent.GetInstance<RelicWorldSystem>().Capture(Player);RelicTrainingLedger.Capture(Player);}
         NetworkReady = false;
     }
     internal void BindIdentity(Guid identity) => Identity = identity;
