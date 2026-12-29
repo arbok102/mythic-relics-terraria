@@ -15,7 +15,7 @@ UI = {
     "FusionMenuHint": ("Botão direito: configurar os sistemas herdados.", "Right-click: configure inherited systems."),
     "SparkStage": ("Estágio {0}/7 — {1}", "Stage {0}/7 — {1}"),
     "SparkStats": ("+{0} vida, +{1} mana, +{2} defesa e +{3}% de dano", "+{0} life, +{1} mana, +{2} defense and +{3}% damage"),
-    "SparkReady": ("Ascendida: catalisador reutilizável das Autoridades Divinas. Coloque no inventário para fundir.", "Ascended: reusable Divine Authority catalyst. Put in inventory to fuse."),
+    "SparkReady": ("Ascendida: catalisador reutilizável das Autoridades Divinas.\nColoque no inventário para fundir.", "Ascended: reusable Divine Authority catalyst.\nPut in inventory to fuse."),
     "SparkNext0": ("Próximo: derrote King Slime ou Eye of Cthulhu.", "Next: defeat King Slime or Eye of Cthulhu."),
     "SparkNext1": ("Próximo: derrote Eater of Worlds, Brain of Cthulhu ou Skeletron.", "Next: defeat Eater of Worlds, Brain of Cthulhu or Skeletron."),
     "SparkNext2": ("Próximo: entre no Hardmode derrotando Wall of Flesh.", "Next: enter Hardmode by defeating Wall of Flesh."),
@@ -46,8 +46,8 @@ def main():
             mod["Items"][key]={"DisplayName":name,"Tooltip":tooltip}
             mod["Effects"][key+"_AuthoritySynergy"]={"Name":("Sinergia: " if index==0 else "Synergy: ")+name,"Description":description}
         spark=("Centelha Divina","Divine Spark")[index]
-        description=("Evolui em oito estágios pelos chefes do mundo, sem perder estágios conquistados. Concede vida, mana, defesa e dano; do estágio 3 em diante lança pulsos de luz e do estágio 4 em diante cura aliados. No estágio 7 catalisa as fusões sem ser consumida.",
-            "Evolves through eight world-boss stages, retaining earned stages. Grants life, mana, defense and damage; from stage 3 it fires light pulses and from stage 4 heals allies. At stage 7 it catalyzes fusions without being consumed.")[index]
+        description=("Evolui em oito estágios pelos chefes do mundo.\nMantém os estágios já conquistados.\nConcede vida, mana, defesa e dano.\nEstágio 3 em diante: lança pulsos de luz.\nEstágio 4 em diante: cura aliados.\nEstágio 7: catalisa fusões sem ser consumida.",
+            "Evolves through eight world-boss stages.\nRetains earned stages.\nGrants life, mana, defense and damage.\nFrom stage 3: fires light pulses.\nFrom stage 4: heals allies.\nStage 7: catalyzes fusions without being consumed.")[index]
         mod["Items"]["DivineSpark"]={"DisplayName":spark,"Tooltip":description}
         mod["Effects"]["DivineSpark_SparkEvolution"]={"Name":("Evolução divina","Divine evolution")[index],"Description":description}
         config=mod["Configs"]["RelicConfig"]

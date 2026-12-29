@@ -151,7 +151,6 @@ internal sealed class RelicJournal : UIState
         }
         else if(tab==0)
         {
-            Text(T("TrainingNote"),RelicTheme.Muted);
             for(int i=0;i<profile.Nodes.Length;i++)
             {
                 int index=i;var node=profile.Nodes[i];bool unlocked=state.Level>=node.Unlock;

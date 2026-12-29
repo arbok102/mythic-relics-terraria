@@ -1,7 +1,7 @@
 # Mythic Relics — Terraria Edition
 
 Mod de relíquias para tModLoader 2026.10 / .NET 8, em desenvolvimento.
-**Versão 0.6.1: corrigido o travamento do Arsenal ao usar o botão direito.**
+**Versão 0.6.2: painel de melhorias mais limpo e descrição da Centelha ajustada.**
 
 O Arsenal aceita armas não consumíveis. Materiais rejeitados permanecem no cursor; a interface informa o motivo.
 

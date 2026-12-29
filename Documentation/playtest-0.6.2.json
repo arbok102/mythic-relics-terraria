@@ -1,0 +1,28 @@
+{
+  "version": "0.6.2",
+  "artifact_sha256": "b626c305f6d55d6e251e07980d26b7823802ccedbb2c2d14ac0a7f019e11adf8",
+  "checks": 33,
+  "failed": 0,
+  "scope": "native client text layout",
+  "viewports": [
+    {
+      "pixels": [
+        960,
+        720
+      ],
+      "ui_scales": [
+        100,
+        120
+      ]
+    }
+  ],
+  "coverage": [
+    "training banner removed",
+    "native tooltip text bounds for all eight Spark stages"
+  ],
+  "limits": [
+    "focused visual check, not a new power or multiplayer sweep",
+    "isolated profile without the full user modpack"
+  ],
+  "probe": "native tooltip drawing at a fixed valid origin in an unfocused disposable client"
+}

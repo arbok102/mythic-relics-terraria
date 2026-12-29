@@ -1148,7 +1148,15 @@ Mods: {
 
 			DivineSpark: {
 				DisplayName: Divine Spark
-				Tooltip: Evolves through eight world-boss stages, retaining earned stages. Grants life, mana, defense and damage; from stage 3 it fires light pulses and from stage 4 heals allies. At stage 7 it catalyzes fusions without being consumed.
+				Tooltip:
+					'''
+					Evolves through eight world-boss stages.
+					Retains earned stages.
+					Grants life, mana, defense and damage.
+					From stage 3: fires light pulses.
+					From stage 4: heals allies.
+					Stage 7: catalyzes fusions without being consumed.
+					'''
 			}
 
 			DivineFragment: {
@@ -2645,7 +2653,15 @@ Mods: {
 
 			DivineSpark_SparkEvolution: {
 				Name: Divine evolution
-				Description: Evolves through eight world-boss stages, retaining earned stages. Grants life, mana, defense and damage; from stage 3 it fires light pulses and from stage 4 heals allies. At stage 7 it catalyzes fusions without being consumed.
+				Description:
+					'''
+					Evolves through eight world-boss stages.
+					Retains earned stages.
+					Grants life, mana, defense and damage.
+					From stage 3: fires light pulses.
+					From stage 4: heals allies.
+					Stage 7: catalyzes fusions without being consumed.
+					'''
 			}
 		}
 
@@ -2794,7 +2810,11 @@ Mods: {
 			FusionMenuHint: Right-click: configure inherited systems.
 			SparkStage: Stage {0}/7 — {1}
 			SparkStats: +{0} life, +{1} mana, +{2} defense and +{3}% damage
-			SparkReady: Ascended: reusable Divine Authority catalyst. Put in inventory to fuse.
+			SparkReady:
+				'''
+				Ascended: reusable Divine Authority catalyst.
+				Put in inventory to fuse.
+				'''
 			SparkNext0: Next: defeat King Slime or Eye of Cthulhu.
 			SparkNext1: Next: defeat Eater of Worlds, Brain of Cthulhu or Skeletron.
 			SparkNext2: Next: enter Hardmode by defeating Wall of Flesh.
@@ -2966,9 +2986,9 @@ Mods: {
 		Projectiles: {
 			RelicBolt.DisplayName: Relic power
 			RelicCompanion.DisplayName: Mythic companion
+			ArsenalBlade.DisplayName: Gilgamesh blade
 			DivineStrike.DisplayName: Authority strike
 			AuthoritySigil.DisplayName: Divine manifestation
-			ArsenalBlade.DisplayName: Gilgamesh blade
 		}
 
 		Keybinds: {

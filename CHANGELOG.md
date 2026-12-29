@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.2 — limpeza dos textos
+
+- Removido o aviso explicativo fixo acima das melhorias.
+- Descrição da Centelha Divina dividida em linhas curtas nas duas línguas.
+- Informação do catalisador ascendido também separada em linhas.
+
 ## 0.6.1 — correção do travamento no Arsenal
 
 - Corrigida a exceção de coleção modificada ao segurar o botão direito durante a atualização dos espaços.

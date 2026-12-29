@@ -1,4 +1,4 @@
-# Limitações da versão 0.6.1
+# Limitações da versão 0.6.2
 
 Os 128 itens possuem receitas e efeitos. As 18 Autoridades herdam os componentes e suas interfaces,
 com sinergias próprias; a Centelha possui oito estágios persistentes. Isto ainda é uma versão de desenvolvimento, com diferenças em relação

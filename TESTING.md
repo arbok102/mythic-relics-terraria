@@ -1,3 +1,12 @@
+# Apresentação da versão 0.6.2
+
+Verificação focada em cliente gráfico de 960×720, com interface em 100% e 120%:
+33 conferências do painel sem o aviso explicativo e dos limites do texto da Centelha nos oito estágios.
+As posições e dimensões foram observadas no desenho nativo da janela de informações do item.
+O resumo está em [playtest-0.6.2.json](Documentation/playtest-0.6.2.json).
+A atualização trata da apresentação dos textos; as verificações de poderes, interfaces e multiplayer
+anteriores permanecem documentadas abaixo. Os 51 testes locais também foram executados.
+
 # Regressão da versão 0.6.1
 
 A 0.6.0 foi reproduzida com a mesma exceção de coleção modificada do registro do usuário.

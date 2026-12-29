@@ -1147,7 +1147,15 @@ Mods: {
 
 			DivineSpark: {
 				DisplayName: Centelha Divina
-				Tooltip: Evolui em oito estágios pelos chefes do mundo, sem perder estágios conquistados. Concede vida, mana, defesa e dano; do estágio 3 em diante lança pulsos de luz e do estágio 4 em diante cura aliados. No estágio 7 catalisa as fusões sem ser consumida.
+				Tooltip:
+					'''
+					Evolui em oito estágios pelos chefes do mundo.
+					Mantém os estágios já conquistados.
+					Concede vida, mana, defesa e dano.
+					Estágio 3 em diante: lança pulsos de luz.
+					Estágio 4 em diante: cura aliados.
+					Estágio 7: catalisa fusões sem ser consumida.
+					'''
 			}
 
 			DivineFragment: {
@@ -2644,7 +2652,15 @@ Mods: {
 
 			DivineSpark_SparkEvolution: {
 				Name: Evolução divina
-				Description: Evolui em oito estágios pelos chefes do mundo, sem perder estágios conquistados. Concede vida, mana, defesa e dano; do estágio 3 em diante lança pulsos de luz e do estágio 4 em diante cura aliados. No estágio 7 catalisa as fusões sem ser consumida.
+				Description:
+					'''
+					Evolui em oito estágios pelos chefes do mundo.
+					Mantém os estágios já conquistados.
+					Concede vida, mana, defesa e dano.
+					Estágio 3 em diante: lança pulsos de luz.
+					Estágio 4 em diante: cura aliados.
+					Estágio 7: catalisa fusões sem ser consumida.
+					'''
 			}
 		}
 
@@ -2793,7 +2809,11 @@ Mods: {
 			FusionMenuHint: Botão direito: configurar os sistemas herdados.
 			SparkStage: Estágio {0}/7 — {1}
 			SparkStats: +{0} vida, +{1} mana, +{2} defesa e +{3}% de dano
-			SparkReady: Ascendida: catalisador reutilizável das Autoridades Divinas. Coloque no inventário para fundir.
+			SparkReady:
+				'''
+				Ascendida: catalisador reutilizável das Autoridades Divinas.
+				Coloque no inventário para fundir.
+				'''
 			SparkNext0: Próximo: derrote King Slime ou Eye of Cthulhu.
 			SparkNext1: Próximo: derrote Eater of Worlds, Brain of Cthulhu ou Skeletron.
 			SparkNext2: Próximo: entre no Hardmode derrotando Wall of Flesh.
@@ -2965,9 +2985,9 @@ Mods: {
 		Projectiles: {
 			RelicBolt.DisplayName: Poder de relíquia
 			RelicCompanion.DisplayName: Companheiro mítico
+			ArsenalBlade.DisplayName: Espada de Gilgamesh
 			DivineStrike.DisplayName: Ataque de Autoridade
 			AuthoritySigil.DisplayName: Manifestação divina
-			ArsenalBlade.DisplayName: Espada de Gilgamesh
 		}
 
 		Keybinds: {
